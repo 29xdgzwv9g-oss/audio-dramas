@@ -1,16 +1,11 @@
-# Episode Title
+# Episode Folder Template
 
-**Runtime Estimate:** ~30 minutes
+Create `episode-XX/` with the following files:
 
-**Save the Cat Beat Sheet:**
+- `00-episode-meta.md` (use `templates/episode-meta.md`)
+- `01-outline.md` (use `templates/episode-outline.md`)
+- `02-beat-sheet.md` (use `templates/beat-sheet.md`)
+- `03-script.md` (use `templates/episode-script.md`)
+- `04-notes.md` (use `templates/episode-notes.md`)
 
-1. **Opening Image** (Cold Open / Hook)
-2. **Theme Stated**
-3. **Set-Up**
-...
-
-## Script
-
-**NARRATOR:** Who knows what evil lurks in the hearts of men? The Shadow knows...
-
-**SFX:** Eerie laughter echoing.
+Update `episodes/_episodes-index.md` with the new episode entry and next write target.
