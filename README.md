@@ -1,31 +1,19 @@
-# Audio Dramas
+# Audio Dramas — Canon Filing Cabinet
 
-Classic pulp radio-style audio dramas inspired by *The Shadow*, structured with Save the Cat Writes for TV for strong case-of-the-week storytelling.
+Private markdown canon for a **noir case-of-the-week audio procedural** (Shadow-like, Save the Cat Writes for TV). This repo is the source of truth. ChatGPT drafts from **packets**; Showrunner owns structure and paste-ready prompts. Cursor is optional until a locked script needs repo edits.
 
-## Getting Started
-1. Use `series/neo-noir-anime/` as the starter series folder (or copy it to a new series name).
-2. Fill in the series bible first (`bible/00-bible-index.md`).
-3. Use `episodes/_episodes-index.md` to find the `next_file` and `next_section` to write.
+## Non-negotiables
+1. **Never invent canon in chat.** Propose only from packets or locked engine files.
+2. **Layered context, not full-bible dumps.** Each writing pass gets the smallest packet that can do the job.
+3. **Anti-slop = locked franchise engine + tight beat sheets + revision gates** before any weekly draft pipeline.
+4. **Distinct voices.** Every speaking role needs a filled voice card before dialogue drafts.
+5. **Secondary project.** Bellevue DMA / Unreal HUD stays primary; this is a creative outlet.
 
-## AI-Friendly Workflow
-Episode and index files include front matter fields:
-- `next_file`: the file the AI should write next.
-- `next_section`: the section title to continue.
+## Start here
+1. Read `engine/00-franchise-engine.md` (locked once filled).
+2. Read `engine/01-packet-architecture.md` (how AI gets context).
+3. Fill series bible under `series/<slug>/bible/` from elicit packets — not from vibes.
+4. Only then open `episodes/` and advance via `next_file` / `next_section`.
 
-Update both the episode meta file and the index whenever you advance.
-
-## Folder Structure
-
-- `series/` - Main series folders
-  - `neo-noir-anime/` - Starter series (rename or copy)
-    - `bible/` - Series bible, worldbuilding, character sheets
-    - `episodes/` - Seasons and episodes with AI pointers
-      - `season-01/episode-01/`
-        - `00-episode-meta.md`
-        - `01-outline.md`
-        - `02-beat-sheet.md`
-        - `03-script.md`
-        - `04-notes.md`
-- `templates/` - Reusable templates and format guides
-
-Start creating your first series!
+## Status
+Foundation rebuilt after retiring an empty GitHub Copilot test scaffold. Working series slug: `working-title` (rename when the elicit pass names the show).

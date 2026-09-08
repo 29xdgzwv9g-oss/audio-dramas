@@ -1,27 +1,42 @@
 ---
 case_id: ""
-title: ""
 episode: ""
-status: "open"
+title: ""
+status: "idea"
+mystery_question: ""
 ---
 
 # Case File: <Title>
 
-## Hook
-TBD.
+## Stakes
+- Who hurts if this fails:
+- Clock / pressure:
 
-## Victim / Client
-TBD.
+## Mystery Question
+One sentence:
 
-## Truth
-TBD.
+## Players
+- Client / victim:
+- Antagonist of the week (face):
+- Antagonist method:
+- Antagonist lie:
+- Guest voices needed:
 
-## Clues
-- TBD.
+## Investigation Toys Used
+- 
 
-## Red Herrings
-- TBD.
+## Midpoint Turn
+- 
 
-## Resolution
-TBD.
+## Continuity Crumbs (max 2)
+1. 
+2. 
 
+## Theme Echo
+- Theme Stated:
+- How Finale pays it without a speech:
+
+## Packet Checklist
+- [ ] Voices for all speakers attached
+- [ ] Location audio signatures noted
+- [ ] Franchise engine tone locks checked
