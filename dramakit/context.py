@@ -291,7 +291,7 @@ def _narration_doctrine_section(repo: SeriesRepo, stage: str) -> Section:
         narrator_line += f" ({n.narrator_stance})"
     lines = [
         narrator_line,
-        f"INTERIOR — {repo.series.human.character_id}, first person, present tense",
+        f"INTERIOR — {repo.series.lead_character_id}, first person, present tense",
         (
             f"word share: NARRATION {n.narration_word_share.min:.0%}-{n.narration_word_share.max:.0%}, "
             f"INTERIOR up to {n.interior_word_share.max:.0%}"

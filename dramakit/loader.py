@@ -23,6 +23,7 @@ from .schemas import (
     Faction,
     InvariantFile,
     Location,
+    Performer,
     Pronunciation,
     SeasonArc,
     Series,
@@ -178,13 +179,17 @@ class SeriesRepo:
         return load_model(path, Pronunciation) if path.exists() else Pronunciation()
 
     def lead(self) -> Character:
-        cid = self.series.human.character_id
+        cid = self.series.lead_character_id
         try:
             return self.characters[cid]
         except KeyError as exc:
             raise RepoError(
-                f"series.human.character_id {cid!r} has no file in bible/characters/"
+                f"series.lead_character_id {cid!r} has no file in bible/characters/"
             ) from exc
+
+    def human_performed(self) -> list[Character]:
+        """Characters a human performs. Empty for an entirely synthesised cast."""
+        return [c for c in self.characters.values() if c.performer is Performer.HUMAN]
 
     def narrator(self) -> Character:
         cid = self.series.narration.narrator_character_id

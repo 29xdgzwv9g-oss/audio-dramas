@@ -51,6 +51,7 @@ _SERIES = {
         "scene_count": {"min": 3, "max": 6},
         "episodes_per_season": 3,
     },
+    "lead_character_id": "char-mara",
     "narration": {"narrator_character_id": "char-archivist"},
     "human": {"character_id": "char-mara"},
     "reset_contract": {"persists": ["debts owed"], "resets": ["the week's case"]},
@@ -397,3 +398,57 @@ def test_export_is_incremental_across_a_single_line_edit(pipeline_repo: SeriesRe
     second = export_episode(pipeline_repo, "S01E01")
     assert len(second.changed_line_ids) == 1, second.changed_line_ids
     assert len(second.unchanged_line_ids) == first.line_count - 1
+
+
+def _make_all_synthesised(repo: SeriesRepo) -> None:
+    """Recast the lead as synthesised and remove the human performer entirely."""
+    repo.series.human = None
+    lead_path = repo.bible_dir / "characters" / "char-mara.yaml"
+    lead = yaml.safe_load(lead_path.read_text(encoding="utf-8"))
+    lead["performer"] = "ai"
+    lead["voice"] = {"provider": "test", "voice_id": "voice-mara"}
+    lead_path.write_text(yaml.safe_dump(lead, sort_keys=False), encoding="utf-8")
+    repo.invalidate()
+
+
+def test_all_synthesised_cast_is_a_supported_configuration(pipeline_repo: SeriesRepo) -> None:
+    """A series may have no human performer at all, and still narrate in first person."""
+    new_season(pipeline_repo, 1)
+    pipeline_repo.invalidate()
+    _write_episode(pipeline_repo)
+    _make_all_synthesised(pipeline_repo)
+
+    assert not pipeline_repo.series.has_human_performer
+    assert pipeline_repo.lead().performer is Performer.AI
+    assert pipeline_repo.human_performed() == []
+
+    report = validate_episode(pipeline_repo, "S01E01")
+    assert report.ok(), report.render()
+
+    result = export_episode(pipeline_repo, "S01E01")
+    assert result.human_line_count == 0
+    assert result.ai_line_count > 0
+
+    lines = json.loads(result.lines_path.read_text(encoding="utf-8"))
+    spoken = [ln for ln in lines if ln["kind"] in {"narration", "interior", "dialogue"}]
+    assert spoken and all(ln["performer"] == "ai" for ln in spoken)
+
+    record = result.human_record_path.read_text(encoding="utf-8")
+    assert "every voice is synthesised" in record
+
+
+def test_first_person_lead_narration_reaches_the_human_record(pipeline_repo: SeriesRepo) -> None:
+    """The other configuration: the lead narrates and a human performs it."""
+    pipeline_repo.series.narration.narrator_character_id = pipeline_repo.series.lead_character_id
+    new_season(pipeline_repo, 1)
+    pipeline_repo.invalidate()
+    pipeline_repo.series.narration.narrator_character_id = pipeline_repo.series.lead_character_id
+    _write_episode(pipeline_repo)
+
+    assert pipeline_repo.series.narrator_is_lead
+
+    result = export_episode(pipeline_repo, "S01E01")
+    lines = json.loads(result.lines_path.read_text(encoding="utf-8"))
+    narration = [ln for ln in lines if ln["kind"] == "narration"]
+    assert narration and all(ln["performer"] == "human" for ln in narration)
+    assert all(ln["speaker"] == "char-mara" for ln in narration)

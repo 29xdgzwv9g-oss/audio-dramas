@@ -88,14 +88,14 @@ class NarrationConfig(BaseModel):
 
 
 class HumanPerformer(BaseModel):
-    """The one human in the cast."""
+    """A human in the cast. Optional: a series may be performed entirely by synthesis."""
 
     model_config = ConfigDict(extra="forbid")
 
     performer_id: str = "human"
-    #: The character the human plays.
+    #: The character this person plays.
     character_id: str
-    #: Which line kinds the human records.
+    #: Which line kinds they record.
     records: list[LineKind] = Field(
         default_factory=lambda: [LineKind.DIALOGUE, LineKind.INTERIOR]
     )
@@ -188,9 +188,12 @@ class Series(BaseModel):
 
     influences: list[str] = Field(default_factory=list)
 
+    #: The protagonist. Who *performs* them is a separate question: see `human`.
+    lead_character_id: str
     format: FormatConfig = Field(default_factory=FormatConfig)
     narration: NarrationConfig
-    human: HumanPerformer
+    #: The human performer, when there is one. None means an entirely synthesised cast.
+    human: HumanPerformer | None = None
     voice_budget: VoiceBudget = Field(default_factory=VoiceBudget)
     reset_contract: ResetContract = Field(default_factory=ResetContract)
     default_change_budget: ChangeBudget = Field(default_factory=ChangeBudget)
@@ -205,10 +208,19 @@ class Series(BaseModel):
 
     @property
     def narrator_is_lead(self) -> bool:
-        """True when the human lead also narrates, in first person.
+        """True when the protagonist narrates, in first person.
 
-        Both configurations are supported; the trade is documented in
-        ``framework/narration-doctrine.md``. A show whose spine is first-person hardboiled
-        narration wants this one and pays for it in recording load.
+        This is a writing decision — whose head the show lives in — and is independent of who
+        performs the narration. See ``framework/narration-doctrine.md``.
         """
-        return self.narration.narrator_character_id == self.human.character_id
+        return self.narration.narrator_character_id == self.lead_character_id
+
+    @property
+    def has_human_performer(self) -> bool:
+        return self.human is not None
+
+    def records_for(self, character_id: str) -> list[LineKind] | None:
+        """Line kinds a human records for this character, or None if nobody does."""
+        if self.human is not None and self.human.character_id == character_id:
+            return self.human.records
+        return None

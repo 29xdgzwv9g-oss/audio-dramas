@@ -30,6 +30,7 @@ def repo(tmp_path: Path) -> SeriesRepo:
             "series_id": "test-series",
             "title": "The Weight of Small Favours",
             "franchise_type": "person_with_a_plan",
+            "lead_character_id": "char-mara",
             "narration": {"narrator_character_id": "char-archivist"},
             "human": {"character_id": "char-mara"},
         },

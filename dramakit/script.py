@@ -156,8 +156,9 @@ def _make_line_builder(
             narrator = repo.characters.get(speaker)
             performer: Performer | None = narrator.performer if narrator else Performer.AI
         elif kind is LineKind.INTERIOR:
-            speaker = repo.series.human.character_id
-            performer = Performer.HUMAN
+            speaker = repo.series.lead_character_id
+            lead = repo.characters.get(speaker)
+            performer = lead.performer if lead else Performer.HUMAN
         else:
             speaker = None
             performer = None
