@@ -151,7 +151,7 @@ def brief(
         False, "--list-stages", help="Print the available stages and exit."
     ),
 ) -> None:
-    """One pasteable block: the stage prompt plus its context pack, for use outside Cursor."""
+    """One pasteable block: the stage prompt plus its context pack, for ChatGPT or Gemini."""
     from .context import STAGES, build_pack
 
     if list_stages:

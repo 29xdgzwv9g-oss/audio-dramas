@@ -26,11 +26,12 @@ fatale seat, and no irony armour. Read the authorial intent document before writ
 
 ## Two ways to run a stage
 
-**Inside Cursor** — run `drama context <id> --stage <stage>` and work from what it prints.
+**Inside Cursor** — run `drama brief <id> --stage <stage>` (preferred) or `drama context` and work
+from what it prints. Save artifacts in the repo; validate; report back.
 
-**In ChatGPT** — run `drama brief <id> --stage <stage>`, which prepends the stage prompt to the same
-pack and produces one block to paste. `--out FILE` writes it to disk. Accepted text comes back into the
-repo; ChatGPT is a drafting window, not storage.
+**In ChatGPT or Gemini** — run `drama brief <id> --stage <stage>`, which prepends the stage prompt to
+the same pack and produces one block to paste. `--out FILE` writes it to disk. Accepted text comes
+back into the repo; those chats are drafting windows, not storage.
 
 Either way the packet is assembled deterministically, which is what the manual packet discipline in
 `framework/workflow/context-packets.md` was doing by hand.
@@ -48,11 +49,11 @@ desynced immediately.
 `episode.yaml` is the only truth about where it stands. Work happens in one narrow stage at a time,
 each with its own prompt in `prompts/`, each checked before the next one runs.
 
-**Never browse the repository to write.** Run `drama context <episode-id> --stage <stage>` and work
-from the pack it prints. The pack is assembled deterministically, filtered to what the stage needs, and
-sized to a token budget. Browsing does not scale past about thirty episodes, and it is what produces
-continuity errors: a model that reads whatever it happens to find will confidently contradict what it
-did not.
+**Never browse the repository to write.** Run `drama brief <episode-id> --stage <stage>` (or
+`drama context`) and work from the pack it prints. The pack is assembled deterministically, filtered
+to what the stage needs, and sized to a token budget. Browsing does not scale past about thirty
+episodes, and it is what produces continuity errors: a model that reads whatever it happens to find
+will confidently contradict what it did not.
 
 ## The pipeline
 
@@ -85,6 +86,10 @@ Use an interactive agent with repository and terminal access as the operator. Th
 assemble context, validate and export; they do not call an LLM and need no model API credits. The
 creator initiates a bounded task and reviews the result. Prefer `drama brief` even inside an agent
 session, so the stage prompt and its context travel together. Use one editing session at a time.
+ChatGPT and Gemini are paste windows when a second opinion is useful; Cursor writes the files.
+
+Live S01E01 is **Find Midnight** (`slotted`). First command: `drama brief S01E01 --stage premise`.
+The Singer’s Consent package is parked and is not the active episode.
 
 When a second chat cannot edit the repository, give it one generated brief and bring its response
 back to the editing agent. Treat that response as a proposal until checked and saved. Report the
@@ -96,7 +101,8 @@ paid services or unattended scheduling without a separate request.
 
 ```
 drama status                             # the production board
-drama context <id> --stage <stage>       # assemble the pack for a stage
+drama brief <id> --stage <stage>         # stage prompt + pack (Cursor, ChatGPT, Gemini)
+drama context <id> --stage <stage>       # pack only
 drama validate [<id>]                    # every rule; no arguments checks the whole series
 drama stage <id> --to <stage>            # advance, once validation is clean
 drama index                              # regenerate every index and board
@@ -146,9 +152,10 @@ templates/          live scaffold Jinja sources and optional authoring forms
 dramakit/           the tooling
 series/emerald-harbor/
   bible/            prose canon (the authority) plus YAML mirrors (what the tooling reads)
-  canon/            invariants, threads, the usage ledger
+  canon/            invariants, threads (ongoing plots), the usage ledger
   arcs/             series arc, season arcs, endgame
-  episodes/S01E01/  the pipeline artifacts for one episode
+  episodes/S01E01/  pipeline artifacts: 10-premise, 20-beats, 30-scenes,
+                    40-script.audio.md, 50-summary, 60-continuity.delta.yaml
 ```
 
 Creative rules live in the series bible; `framework/` holds shared mechanics and workflow.

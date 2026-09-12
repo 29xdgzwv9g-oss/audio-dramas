@@ -20,3 +20,8 @@
 | locked | 0 |
 | recorded | 0 |
 | mixed | 0 |
+
+## Season memory
+- Season 01 prose authority: `season-01-compact.md`
+- Season 01 tooling mirror: `../arcs/season-01.arc.yaml`
+- Season 01 generated board: `season-01.md` (`drama index` — do not hand-edit)

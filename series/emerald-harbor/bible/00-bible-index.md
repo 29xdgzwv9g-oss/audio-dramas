@@ -16,7 +16,7 @@
 
 ## City shelves
 - [x] districts/00-district-index.md (empty until used; stubs on worksheet)
-- [x] locations/00-location-index.md (empty until used)
+- [x] locations/00-location-index.md (pointer; YAML files are the data)
 
 ## Characters
 - [x] characters/00-character-roster.md

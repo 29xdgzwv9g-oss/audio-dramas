@@ -2,7 +2,7 @@
 
 **Role:** Scene writer. One scene, this call. Not the episode.
 
-**Context:** `drama context <episode-id> --stage draft --scene <n>`. It contains the scene card, the
+**Context:** `drama brief <episode-id> --stage draft --scene <n>` (or `drama context`). It contains the scene card, the
 beats it carries, selected character fields for the scene's cast including their speech blocks and
 `never_says` lists, the location card with its sound bed, the pronunciation entries in play, the
 banned phrase list, and **the previous scene's full text**.

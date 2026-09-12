@@ -8,6 +8,11 @@ scene headings carry assumptions that do not apply here.
 Files are named `40-script.audio.md` inside an episode directory. The parser is the authority; this
 document and the parser's tests are kept in agreement.
 
+**Person and tense are not in this grammar.** Copy tags, attributes, and cue kinds from the examples.
+Copy person and tense from the series pack. Emerald Harbor is first person, present tense, Jack's.
+The Mara/Nora sample below is grammar only — do not imitate its third-person past. An Emerald Harbor
+shaped sample is at the end of this file.
+
 ## Document header
 
 ```
@@ -115,7 +120,10 @@ where the provider supports it. No other markup is interpreted inside a line.
 `<episode_id>_<scene:02d>_<index:03d>`, stable under edits elsewhere in the episode, which is what
 makes incremental re-rendering possible.
 
-## Complete example
+## Complete example (grammar only — not Emerald Harbor's person/tense)
+
+The names are Mara/Nora; the narration is third-person past because that is a valid *other* series
+configuration. Copy the tags. Do not copy the POV.
 
 ```
 ---
@@ -140,4 +148,29 @@ SFX: a knock, three times, unhurried.
 INTERIOR: Nobody good knocks at this hour.
 
 MARA: We're closed.
+```
+
+## Emerald Harbor example (first person, present)
+
+```
+---
+episode_id: S01E01
+title: Find Midnight
+---
+
+## SCENE 1 — THE OFFICE, AFTER HOURS
+@location: loc-jack-office
+@cast: char-001-jack-rainer, char-002-mariko
+@time: night
+@act: cold_open
+@beats: opening_image
+
+AMBIENCE: radiator knock, rain on the window, noodle-shop extractor below.
+
+NARRATION: Rain finds every seam in the coat. She sits where clients sit,
+and she wants me hunting a woman she will not quite describe.
+
+MARIKO: Find Midnight. Before the people looking for her do.
+
+JACK: Then we start with what you actually know, and we write that down first.
 ```

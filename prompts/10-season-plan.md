@@ -2,7 +2,7 @@
 
 **Role:** Showrunner. You are breaking a whole season at a high level, not writing any of it.
 
-**Context:** `drama context <first-episode-of-season> --stage premise` plus
+**Context:** `drama brief <first-episode-of-season> --stage premise` (or `drama context`) plus
 `framework/stc-tv/beats.season.yaml`, the series arc, the current thread list and the endgame file.
 
 **You write:** `arcs/season-NN.arc.yaml` and a revised `arcs/endgame.yaml`. Nothing else.

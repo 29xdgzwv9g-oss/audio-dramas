@@ -4,4 +4,4 @@
 
 | Episode | Title | Stage | Next Action | Command |
 | --- | --- | --- | --- | --- |
-| S01E01 | Find Midnight | slotted | write the premise | drama context S01E01 --stage premise |
+| S01E01 | Find Midnight | slotted | write the premise | drama brief S01E01 --stage premise |

@@ -191,14 +191,16 @@ def test_beats_stub_mentions_all_fifteen_beats_per_storyline(repo: SeriesRepo) -
     assert "\u2605 pillar" in content
 
 
-def test_scenes_stub_has_low_end_of_scene_count_rows(repo: SeriesRepo) -> None:
+def test_scenes_stub_has_heading_cards_for_the_low_end_of_the_band(repo: SeriesRepo) -> None:
     new_episode(repo, 7, 1)
     repo.invalidate()
     content = repo.episode_file("S07E01", SCENES_FILE).read_text(encoding="utf-8")
     n = repo.series.format.scene_count.min
-    # header + separator + n rows
-    table_lines = [line for line in content.splitlines() if line.startswith("|")]
-    assert len(table_lines) == n + 2
+    headings = [line for line in content.splitlines() if line.startswith("## SCENE ")]
+    assert len(headings) == n
+    assert "## SCENE 1 —" in content
+    assert "@cast:" in content
+    assert "**Turn:**" in content
 
 
 def test_premise_stub_lists_season_arc_beats_targeting_this_episode(repo: SeriesRepo) -> None:

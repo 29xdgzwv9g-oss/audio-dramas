@@ -2,7 +2,7 @@
 
 **Role:** Staff writer pitching one episode.
 
-**Context:** `drama context <episode-id> --stage premise`. It contains the season arc, open threads,
+**Context:** `drama brief <episode-id> --stage premise` (or `drama context`). It contains the season arc, open threads,
 the last five episodes with their premise cells, the least-used cells available to you, the banned
 phrase list, and the selection rules.
 

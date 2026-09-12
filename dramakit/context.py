@@ -13,7 +13,7 @@ from dataclasses import dataclass
 from .dedupe import next_cell_suggestions
 from .errors import ParseError
 from .framework import BeatSheet, load_episode_beats, load_story_engines, read_doc
-from .loader import BEATS_FILE, PREMISE_FILE, SCENES_FILE, SeriesRepo
+from .loader import BEATS_FILE, PREMISE_FILE, SCENES_FILE, VOICE_EXCERPTS_FILE, SeriesRepo
 from .schemas import (
     Character,
     ContinuityDelta,
@@ -475,6 +475,13 @@ def _beats_sections(repo: SeriesRepo, episode: Episode) -> list[Section]:
     return sections
 
 
+def _voice_excerpts_section(repo: SeriesRepo, episode_id: str) -> Section | None:
+    text = _read_episode_text(repo, episode_id, VOICE_EXCERPTS_FILE)
+    if not text:
+        return None
+    return Section("Voice Excerpts", text)
+
+
 def _scenes_sections(repo: SeriesRepo, episode: Episode) -> list[Section]:
     sections: list[Section] = []
 
@@ -486,6 +493,10 @@ def _scenes_sections(repo: SeriesRepo, episode: Episode) -> list[Section]:
     beats_text = _read_episode_text(repo, episode.episode_id, BEATS_FILE)
     if beats_text:
         sections.append(Section("Episode Beats", beats_text))
+
+    excerpts = _voice_excerpts_section(repo, episode.episode_id)
+    if excerpts is not None:
+        sections.append(excerpts)
 
     cast_ids = [c.character_id for c in episode.cast]
     cast_text = _cast_cards(repo, cast_ids, full=False)
@@ -520,6 +531,10 @@ def _draft_sections(
     location_id = scene.location if scene else None
     if location_id and location_id in repo.locations:
         sections.append(Section("Location Card", _location_card(repo.locations[location_id])))
+
+    excerpts = _voice_excerpts_section(repo, episode.episode_id)
+    if excerpts is not None:
+        sections.append(excerpts)
 
     scenes_text = _read_episode_text(repo, episode.episode_id, SCENES_FILE)
     if scenes_text:
@@ -558,8 +573,11 @@ def _draft_sections(
     return sections
 
 
-def _voice_sections(repo: SeriesRepo, script: Script | None) -> list[Section]:
+def _voice_sections(repo: SeriesRepo, episode: Episode, script: Script | None) -> list[Section]:
     sections: list[Section] = []
+    excerpts = _voice_excerpts_section(repo, episode.episode_id)
+    if excerpts is not None:
+        sections.append(excerpts)
     if script is None:
         return sections
 
@@ -649,6 +667,10 @@ def build_pack(
             path = repo.bible_dir / filename
             if path.exists():
                 sections.append(Section(title, path.read_text(encoding="utf-8")))
+    if stage == "scenes":
+        outline_format = read_doc(repo.root, "scene-outline-format.md")
+        if outline_format:
+            sections.append(Section("Scene Outline Format", outline_format))
     if stage in {"draft", "voice"}:
         grammar = read_doc(repo.root, "script-format.md")
         if grammar:
@@ -672,7 +694,7 @@ def build_pack(
             entities.add(scene_obj.location)
     elif stage == "voice":
         script = _try_load_script(repo, episode_id)
-        sections.extend(_voice_sections(repo, script))
+        sections.extend(_voice_sections(repo, episode, script))
         anti_slop = _anti_slop_checklist_section(repo)
         if anti_slop is not None:
             sections.append(anti_slop)
