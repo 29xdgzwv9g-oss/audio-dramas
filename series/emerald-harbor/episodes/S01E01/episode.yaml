@@ -25,7 +25,7 @@ cell:
   ending_type: ironic_win
 
 cast:
-  - {character_id: char-001-jack-rainer, speaking: true, performer: ai}
+  - {character_id: char-001-jack-rainer, speaking: true, performer: human}
   - {character_id: char-002-mariko, speaking: true, performer: ai}
 
 locations: [loc-jack-office, loc-nightclub, loc-hired-studio, loc-shuttered-shop, loc-harbor-street]

@@ -4,7 +4,7 @@ A production system for a long-running audio drama written mostly by AI, and the
 
 **Emerald Harbor** is a heroic pulp noir procedural: in a rain-choked megaport where faces can be
 stolen, analog PI Jack Rainer takes the identity cases the Verified world ignores, with dangerous help
-from the information broker who calls herself Midnight. Jack narrates in first person; every voice is
+from the information broker who calls herself Midnight. Jack narrates in first person and is human-performed; every other voice is
 synthesised. The design target is ten or more seasons of the same cast in the same world, with episodes
 that can be heard in any order.
 

@@ -11,9 +11,8 @@ aliases: ["JACK", "RAINER"]
 role: lead
 status: active
 
-# Synthesised. Recast to `human` and add a `human:` block to series.yaml to perform him instead;
-# only his lines re-render.
-performer: ai
+# LOCKED 2026-09-12: human lead VO (creator). Other cast remain AI unless recast.
+performer: human
 
 concept: >
   Analog private investigator in Emerald Harbor who takes identity crimes: stolen faces, forged
@@ -61,10 +60,9 @@ voice:
   voice_id: "TBD"
   settings: {}
   notes: >
-    Deep, measured, warmth buried under gravel and control. Fix this before episode one and never
-    change it: consistency across a decade is the whole advantage of synthesis, and it is forfeited
-    the first time the voice is swapped. Mist or extreme stress may unlock a more ornate,
-    Leiber-adjacent cadence — sparingly, never as the default.
+    Deep, measured human VO; warmth buried under gravel and control. Mist or extreme stress may
+    unlock a more ornate, Leiber-adjacent cadence — sparingly, never as the default. TTS voice_*
+    fields stay TBD only as a contingency export path; production default is human performance.
 
 first_appearance: S01E01
 notes: >

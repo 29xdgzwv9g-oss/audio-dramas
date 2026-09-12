@@ -8,7 +8,7 @@
 
 | Character | Name | Performer | Voice |
 | --- | --- | --- | --- |
-| char-001-jack-rainer | Jack Rainer | ai | TBD |
+| char-001-jack-rainer | Jack Rainer | human | creator |
 
 ### Main
 

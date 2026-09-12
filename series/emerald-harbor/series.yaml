@@ -49,7 +49,7 @@ format:
 lead_character_id: char-001-jack-rainer
 
 # First-person hero VO is the show's spine, locked on Jack's card and in the franchise engine.
-# Person and tense are creative locks. The performer is not; see framework/narration-doctrine.md.
+# Person and tense are creative locks. Performer for Jack locked human 2026-09-12; see framework/narration-doctrine.md.
 narration:
   narrator_character_id: char-001-jack-rainer
   narrator_person: first
@@ -69,13 +69,12 @@ narration:
   long_block_exempt_beats:
     - dark_night_of_the_soul
 
-# No human performer: every voice is synthesised. This is a production decision and it is reversible
-# — recast a character's `performer` to human and add a `human:` block here, and that role's lines
-# move to build/human-record.md without re-rendering anyone else's audio.
-# human:
-#   performer_id: creator
-#   character_id: char-001-jack-rainer
-#   records: [dialogue, narration, interior]
+# LOCKED 2026-09-12: Jack (lead + narrator) is human-performed; all other voices synthesised.
+# Production decision — reversible per character via `performer` on the character YAML.
+human:
+  performer_id: creator
+  character_id: char-001-jack-rainer
+  records: [dialogue, narration, interior]
 
 voice_budget:
   max_ai_voices_per_episode: 5
