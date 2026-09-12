@@ -4,9 +4,13 @@ The production facts that shape this format: one human performer plays the lead,
 synthesised, and the show is meant to run for ten or more seasons with most of the work done by a
 generative writer. Nearly every rule below follows from one of those three facts.
 
+**Emerald Harbor (locked):** Option A. Jack narrates in first person, present tense, without knowing
+how the case ends. The creator records Jack; other roles are synthesised. Do not apply Option B
+rules to this show. Person and tense live in `series.yaml`; this document is the series-agnostic method.
+
 ## Two decisions, not one
 
-These get conflated constantly, and separating them removes most of the apparent conflict:
+These are independent, which is why the method records them separately:
 
 1. **Whose head is the show in?** Does the protagonist narrate in first person, or does a separate
    narrator describe events in third? This is a writing decision. It determines what the show *is*.

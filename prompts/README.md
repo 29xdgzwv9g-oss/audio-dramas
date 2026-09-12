@@ -8,6 +8,9 @@ voice, collapses the middle of the story, ignores canon it was given, and blows 
 as soon as the series has any history. A staged pipeline keeps each call small enough to be good at
 one thing and checkable before the next one depends on it.
 
+Paste the matching `drama brief` into Cursor, ChatGPT, or Gemini. Accepted text is saved in the
+episode folder; the chat is not storage.
+
 ## The room
 
 | Stage | Prompt | Role | Writes | Gate |
@@ -28,9 +31,9 @@ show quietly dies.
 
 ## Protocol
 
-1. Get the context: `drama context <episode-id> --stage <stage>`. Do not read the repository. The
-   pack is assembled deterministically and contains what the stage needs; if something is missing
-   from it, that is a bug in `dramakit/context.py`, not an invitation to browse.
+1. Get the context: `drama brief <episode-id> --stage <stage>` (or `drama context`). Do not read the
+   repository. The pack is assembled deterministically and contains what the stage needs; if something
+   is missing from it, that is a bug in `dramakit/context.py`, not an invitation to browse.
 2. Write only the files the stage owns.
 3. Run `drama validate <episode-id>`. Fix every error. Warnings are judgement calls; say why if you
    leave one.

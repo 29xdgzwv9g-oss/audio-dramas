@@ -1,21 +1,28 @@
 # Working state
 
-I am revising open PR #6 on its existing branch; main is unchanged until the creator merges it.
-The creator accepted purchased privacy through physical bearer certificates and a first meeting
-built on Mariko’s lie. Rules live in `bible/bearer-certificates.md` and reach generated writing briefs.
-Jack discovers she is Midnight by the end of episode one. Later secrets concern her actions.
-Jack remains the sole active first-person viewpoint; Mariko narration is deferred without a debut date.
+S01E01 is **Find Midnight**, stage **slotted**. Working title. Premise direction is in
+`episodes/S01E01/10-premise.md` and is not yet approved. Jack starts unaware that Mariko is Midnight
+and discovers it by the finale through fair, corroborated clues. Later secrets concern her actions,
+not a withheld identity.
 
-S01E01 is now **slotted**, with replacement premise direction in `10-premise.md`, working title
-Find Midnight. The former singer-case approval and beats do not apply. Its complete package is
-preserved in `development/parked/the-singers-consent/`, unassigned and outside active continuity.
-No script is approved. I cleared the superseded usage entry and old pilot thread-opening claims.
+The Singer’s Consent is parked under `development/parked/the-singers-consent/`. It is unassigned and
+outside active continuity. Do not promote its guests into `bible/characters/`. Do not reuse its
+beats, finale, or approval. It may be deleted later.
 
-Next I complete the new pilot’s causal chain and fair reveal clues, choose its guest cast and
-locations, and prepare the premise for review. Then I build a new beat sheet. I do not reuse the
-singer finale or silently move its approval. I also reconcile the season’s opening beats with the
-replacement before scripting. The certificate’s exact balance, holder and issuer names remain open;
-its core benefits and limits are settled. No acquisition of Mariko’s target in season one.
+Canon lives only in this repository (`bible/`, `canon/`, `arcs/`, episode files). Do not store it in
+ChatGPT Projects, Gemini Gems, or chat history. Procedures live in `framework/workflow/`. The taste
+lock is `bible/authorial-intent.md`. Bearer rules live in `bible/bearer-certificates.md` and already
+reach writing packs. `engine/` is not a live directory; do not bring those files back.
 
-I use subscription agent sessions; tooling needs no model API credits. I report the branch, stage,
-checks and next action, regenerate indexes and record only actual approvals.
+Next action: finish the Find Midnight premise — captive, courier, fair clues, guest roles, locations,
+ledger cell — then premise review. Command:
+
+```
+drama brief S01E01 --stage premise
+```
+
+Do not board scenes yet. Do not write the parked singer episode.
+
+Cursor writes the files. ChatGPT and Gemini are paste windows. Prefer `drama brief` so the stage
+prompt and pack travel together. Report branch, episode, stage, checks and next action. Record only
+approvals the creator actually gave.

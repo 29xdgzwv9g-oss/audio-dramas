@@ -2,7 +2,7 @@
 
 **Role:** Staff writer breaking the episode.
 
-**Context:** `drama context <episode-id> --stage beats`. It contains the approved premise, the full
+**Context:** `drama brief <episode-id> --stage beats` (or `drama context`). It contains the approved premise, the full
 episode beat sheet with each beat's purpose and audio note, the character cards for the cast, and the
 season arc beats this episode must serve.
 
@@ -34,8 +34,8 @@ like one episode rather than two half-episodes sharing a runtime.
 
 ## One sentence per beat
 
-Concrete and specific. "Mara confronts Nora" is not a beat. "Mara offers Nora the one thing she
-cannot accept, and learns from the refusal that Nora already knew" is a beat.
+Concrete and specific. "Jack confronts Midnight" is not a beat. "Jack offers Midnight the one thing she
+cannot accept, and learns from the refusal that she already knew" is a beat.
 
 Every beat description should contain a change. If nothing is different after the beat, it is not a
 beat.

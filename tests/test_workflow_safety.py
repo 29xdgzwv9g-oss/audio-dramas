@@ -130,3 +130,40 @@ def test_real_harbor_can_suggest_next_episode_with_its_core_duo():
     assert len(suggestions) == 5
     assert all(c.pairing == ["char-001-jack-rainer", "char-002-mariko"] for c in suggestions)
     assert len({c.story_engine for c in suggestions}) > 1
+
+
+def test_real_harbor_first_run_is_find_midnight_premise():
+    root = Path(__file__).resolve().parents[1]
+    repo = SeriesRepo.load(root / "series" / "emerald-harbor", root=root)
+    episode = repo.episode("S01E01")
+    assert episode.title == "Find Midnight"
+    assert episode.stage is Stage.SLOTTED
+    assert "char-s01e01-singer" not in repo.characters
+    assert "char-s01e01-contractor" not in repo.characters
+
+    packet = build_pack(repo, "S01E01", "premise").render()
+    assert "Find Midnight" in packet
+    assert "## Bearer Certificates" in packet
+    assert "discovers it by the end of episode one" in packet
+    assert "char-s01e01-singer" not in packet
+    assert "Do not reveal Midnight as Mariko" not in packet
+
+    readme = (root / "README.md").read_text()
+    assert "Locked for this show" in readme
+    assert "drama brief S01E01 --stage premise" in readme
+    assert "conflating them causes most of the confusion" not in readme
+    assert "engine/" not in readme
+
+    agents = (root / "AGENTS.md").read_text()
+    assert "engine/" not in agents
+    assert not (root / "engine").exists()
+
+
+def test_real_harbor_scenes_pack_does_not_require_parked_singer_guests():
+    root = Path(__file__).resolve().parents[1]
+    repo = SeriesRepo.load(root / "series" / "emerald-harbor", root=root)
+    packet = build_pack(repo, "S01E01", "scenes").render()
+    assert "## Scene Outline Format" in packet
+    assert "char-s01e01-singer" not in packet
+    assert "narrator knows outcome: False; performer: human" in packet
+    assert "conflating them causes most of the confusion" not in packet

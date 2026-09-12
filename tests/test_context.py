@@ -234,6 +234,65 @@ def test_draft_pack_without_script_degrades_gracefully(repo):
     assert "Previous Scene" not in names
 
 
+def test_draft_pack_extracts_only_the_requested_heading_card(repo):
+    _make_episode(repo, "S01E01")
+    repo.episode_file("S01E01", "30-scenes.md").write_text(
+        "# S01E01 — Scene Cards\n\n"
+        "## SCENE 1 — THE OFFICE\n"
+        "@location: loc-office\n"
+        "@cast: char-mara\n\n"
+        "- **Conflict:** A knock.\n"
+        "- **Turn:** -/+\n\n"
+        "## SCENE 2 — ELSEWHERE\n"
+        "@location: loc-tenements\n"
+        "@cast: char-mara\n\n"
+        "- **Conflict:** Rain.\n"
+        "- **Turn:** +/-\n",
+        encoding="utf-8",
+    )
+    pack = build_pack(repo, "S01E01", "draft", scene=1)
+    card = next(s for s in pack.sections if s.name == "Scene Card")
+    assert "THE OFFICE" in card.body
+    assert "ELSEWHERE" not in card.body
+
+
+def test_scenes_pack_includes_outline_format(repo):
+    _make_episode(repo, "S01E01")
+    pack = build_pack(repo, "S01E01", "scenes")
+    assert "Scene Outline Format" in [s.name for s in pack.sections]
+
+
+def test_draft_pack_includes_voice_excerpts_when_present(repo):
+    _make_episode(repo, "S01E01")
+    repo.episode_file("S01E01", "15-voice-excerpts.md").write_text(
+        "# Voice excerpts\n\nMara is dry.\n", encoding="utf-8"
+    )
+    pack = build_pack(repo, "S01E01", "draft", scene=1)
+    excerpts = next(s for s in pack.sections if s.name == "Voice Excerpts")
+    assert "Mara is dry." in excerpts.body
+
+
+def test_character_yaml_under_guests_subdirectory_resolves(repo):
+    path = repo.bible_dir / "characters" / "guests" / "char-courier.yaml"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        "schema_version: 1\n"
+        "character_id: char-courier\n"
+        "name: Courier\n"
+        "aliases: [THE COURIER]\n"
+        "role: guest\n"
+        "performer: ai\n"
+        "voice:\n"
+        "  provider: elevenlabs\n"
+        "  voice_id: voice-courier\n",
+        encoding="utf-8",
+    )
+    repo.invalidate()
+    assert repo.resolve_speaker("COURIER") == "char-courier"
+    assert repo.resolve_speaker("THE COURIER") == "char-courier"
+    assert repo.characters["char-courier"].role.value == "guest"
+
+
 # ------------------------------------------------------------------------ relevant canon
 
 
@@ -323,7 +382,7 @@ def test_premise_stage_has_no_recent_episodes_section(repo):
     assert "Recent Episodes" not in [s.name for s in pack.sections]
 
 
-# ------------------------------------------------------------------------ engine/ documents
+# --------------------------------------------------------------- authorial-intent documents
 
 _AUTHORIAL_INTENT_TEXT = """# Authorial Intent
 

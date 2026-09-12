@@ -63,6 +63,9 @@ def test_render_episodes_index_contains_episode_rows(repo: SeriesRepo) -> None:
     assert "slotted" in text
     # stage summary
     assert "| slotted | 3 |" in text
+    assert "## Season memory" in text
+    assert "season-01.arc.yaml" in text
+    assert "do not hand-edit" in text
 
 
 def test_render_season_index_shows_beats_and_density(repo: SeriesRepo) -> None:
@@ -105,7 +108,7 @@ def test_render_board_orders_by_stage_and_names_next_action(repo: SeriesRepo) ->
 
     text = render_board(repo)
     assert "write the premise" in text
-    assert "drama context S01E01 --stage premise" in text
+    assert "drama brief S01E01 --stage premise" in text
 
 
 # ------------------------------------------------------------------------------ render_all

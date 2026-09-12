@@ -26,5 +26,5 @@ Run this **before** marking any episode section `locked`. Fail any item → rewr
 
 ## Process
 - [ ] Draft came from a named packet, not a vibes chat
-- [ ] Accepted text landed in the repo file named by `next_file`
+- [ ] Accepted text landed in the episode file this stage owns
 

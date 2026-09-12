@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
+from textwrap import dedent
 
 import jinja2
 
@@ -80,15 +81,6 @@ def _template(root: Path, name: str) -> jinja2.Template:
         return environment.get_template(name + ".md.j2")
     except jinja2.TemplateNotFound as exc:
         raise RepoError(f"missing scaffold template: templates/scaffold/{name}.md.j2") from exc
-
-
-def _markdown_table(headers: list[str], rows: list[list[str]]) -> str:
-    def render_row(cells: list[str]) -> str:
-        return "| " + " | ".join(cell if cell else " " for cell in cells) + " |"
-
-    lines = [render_row(headers), render_row(["---"] * len(headers))]
-    lines.extend(render_row(row) for row in rows)
-    return "\n".join(lines)
 
 
 # ------------------------------------------------------------------------------ series
@@ -266,10 +258,26 @@ def _render_beats(repo: SeriesRepo, episode: Episode, sheet) -> str:
 
 def _render_scenes(repo: SeriesRepo, episode: Episode) -> str:
     n = repo.series.format.scene_count.min
-    headers = ["#", "Location", "Cast", "Act", "Beats", "Conflict", "Turn (+/-)"]
-    rows = [[str(i), "", "", "", "", "", ""] for i in range(1, n + 1)]
-    table = _markdown_table(headers, rows)
-    return _template(repo.root, "scenes").render(episode_id=episode.episode_id, table=table)
+    lead_id = repo.series.lead_character_id
+    cards = []
+    for i in range(1, n + 1):
+        cards.append(
+            dedent(
+                f"""\
+                ## SCENE {i} —
+                @location:
+                @cast: {lead_id}
+                @time: night
+                @act:
+                @beats:
+                @storyline: A
+
+                - **Conflict:**
+                - **Turn:**
+                """
+            ).strip()
+        )
+    return _template(repo.root, "scenes").render(episode_id=episode.episode_id, cards="\n\n".join(cards))
 
 
 def _render_script(repo: SeriesRepo, episode: Episode, lead: Character, sheet) -> str:

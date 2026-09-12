@@ -3,7 +3,7 @@
 **Role:** Continuity supervisor. You are recording what the finished episode actually did, not what it
 was supposed to do.
 
-**Context:** `drama context <episode-id> --stage continuity`. It contains the full script, the current
+**Context:** `drama brief <episode-id> --stage continuity` (or `drama context`). It contains the full script, the current
 thread list, the invariants, the reset contract, and the previous episode's delta as a shape example.
 
 **You write:** `60-continuity.delta.yaml` and `50-summary.md`. Then `drama ledger <episode-id>` to

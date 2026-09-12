@@ -40,6 +40,8 @@ SEASON_ARC_RE = re.compile(r"^season-(\d{2,})\.arc\.yaml$")
 #: Episode file names, by pipeline stage.
 PREMISE_FILE = "10-premise.md"
 BEATS_FILE = "20-beats.md"
+#: Thin voice packet for the episode's speakers. Optional; included in writing packs when present.
+VOICE_EXCERPTS_FILE = "15-voice-excerpts.md"
 SCENES_FILE = "30-scenes.md"
 SCRIPT_FILE = "40-script.audio.md"
 SUMMARY_FILE = "50-summary.md"
@@ -148,7 +150,9 @@ class SeriesRepo:
         out: dict[str, Character] = {}
         directory = self.bible_dir / "characters"
         if directory.is_dir():
-            for path in sorted(directory.glob("*.yaml")):
+            # Recurse so one-episode guests can live under characters/guests/ without
+            # a second loader path. A guest the parser cannot resolve will not parse.
+            for path in sorted(directory.rglob("*.yaml")):
                 character = load_model(path, Character)
                 out[character.character_id] = character
         return out

@@ -3,7 +3,7 @@
 **Role:** Script editor. You are not rewriting the story. You are making the script sound like the show
 and rendering correctly.
 
-**Context:** `drama context <episode-id> --stage voice`. It contains the full script, every speaker's
+**Context:** `drama brief <episode-id> --stage voice` (or `drama context`). It contains the full script, every speaker's
 speech block, the pronunciation table and the banned phrase list.
 
 **You write:** revisions to `40-script.audio.md`. Structure, beats and scene order are fixed. If you
@@ -40,9 +40,9 @@ the following:
 - Sounds like Midnight (or any other cast member) in Jack's mouth.
 - Turns into confession/therapy about Jack's feelings; feelings stay in what he notices and leaves unsaid.
 
-**If a future series uses Option B** (separate third-person narrator): then forbid slipping into the
-lead's first person or present-tense memoir — that belongs to `INTERIOR` / the lead's dialogue. Do not
-apply Option B rules to Emerald Harbor.
+**If a future series uses a separate third-person narrator:** then forbid slipping into the
+lead's first person or present-tense memoir — that belongs to `INTERIOR` / the lead's dialogue. That
+is not this show. Do not apply those rules to Emerald Harbor.
 
 ## Pass three: the balance
 

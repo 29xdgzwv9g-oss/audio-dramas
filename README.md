@@ -4,9 +4,10 @@ A production system for a long-running audio drama written mostly by AI, and the
 
 **Emerald Harbor** is a heroic pulp noir procedural: in a rain-choked megaport where faces can be
 stolen, analog PI Jack Rainer takes the dangerous cases the Verified world ignores, with dangerous help
-from the information broker who calls herself Midnight. Jack narrates in first person and is human-performed; every other voice is
-synthesised. The design target is ten or more seasons of the same cast in the same world, with episodes
-that resolve their cases while relationships and season stories accumulate.
+from the information broker who calls herself Midnight. Jack narrates in first person, present tense.
+The creator performs Jack; every other voice is synthesised (ElevenLabs at export). The design target
+is ten or more seasons of the same cast in the same world, with episodes that resolve their cases
+while relationships and season stories accumulate.
 
 The art direction is deliberately counter to contemporary prestige-TV storytelling — early-pulp
 sincerity, hardboiled compression, moral clarity, no irony armour — and that direction is enforced
@@ -16,7 +17,8 @@ instincts, and it is injected into every drafting context pack automatically.
 ## Source of truth
 
 **This repository is the working SoT** for Emerald Harbor (canon + tooling), locked 2026-09-12.
-`noir-procedural` is the pre-tooling archive — do not dual-edit.
+`noir-procedural` is the pre-tooling archive — do not dual-edit. Do not store canon in ChatGPT
+Projects, Gemini Gems, or chat history.
 
 ## How it works
 
@@ -56,21 +58,58 @@ underneath — a self-contained problem each week, a two-hander carrying the the
 lightly enough that the ending stays compressible. The reasoning, and the ratings for all eight franchise
 types, are in `framework/stc-tv/franchise-types.yaml`.
 
-## Narration
+## Locked for this show
 
-Two separate decisions, and conflating them causes most of the confusion. **Whose head the show is in**
-is a writing decision: Emerald Harbor is first person, present tense, Jack's. **Who speaks the words** is
-a production decision: Jack is human-performed by the creator; all other roles are synthesised.
-The first is a lock; the second is one field
-per character and is reversible without re-rendering anyone else's audio, because the export manifest
-carries a content hash per line. `framework/narration-doctrine.md` has the full reasoning.
+Jack narrates. First person, present tense, no foreknowledge of how the case ends. That is the writing
+lock; do not reopen it in a brief.
+
+The creator records Jack (dialogue, narration, interior). Other roles go to ElevenLabs at export.
+That is one `performer` field per character, and it can be recast later because `drama export` hashes
+each line. `framework/narration-doctrine.md` is the series-agnostic method; Emerald Harbor's live
+settings are `series.yaml` plus Jack's character file.
+
+S01E01 is **Find Midnight**, stage `slotted`. Jack starts unaware that Mariko is Midnight and discovers
+it by the finale through fair clues. The Singer’s Consent package is parked and is not this episode.
+
+## Where the work lives
+
+| What | Where | How a later episode sees it |
+| --- | --- | --- |
+| This week's script | `series/emerald-harbor/episodes/SxxEyy/40-script.audio.md` | Not re-read. After lock, later packs get the summary + facts instead. |
+| Scene board | `…/30-scenes.md` | Used while drafting this episode; not canon. |
+| Beats / premise | `…/20-beats.md`, `…/10-premise.md` | Intent for this episode. Continuity records what the *script* did. |
+| Weekly case brief | `bible/cases/` | Reference. Mystery question lives here and in the premise. |
+| Ongoing plots | `canon/threads.yaml` | Injected into premise and continuity packs as open threads. |
+| Facts later writers must not contradict | `…/60-continuity.delta.yaml` after the episode is locked | Context packs filter these by the characters and locations in play. |
+| Rolling memory | `…/50-summary.md` (~150 words) | Last few *locked* episodes only. |
+| Season question + crumb budget | `episodes/season-01-compact.md` and `arcs/season-01.arc.yaml` | Premise packs include the season beats. |
+| Never-break rules | `canon/invariants.yaml` plus `bible/authorial-intent.md` | Injected into every writing pack. |
+| Bearer-certificate physics | `bible/bearer-certificates.md` | Injected into writing packs. |
+
+Do not store canon in ChatGPT Projects, Gemini Gems, or chat history. The repo is the memory.
+
+## Writing an episode (Cursor, ChatGPT, Gemini)
+
+The Python tools do not call a model and need no API credits. Subscription chat is the writer.
+
+1. `drama status` — the board. S01E01's next action is currently **write the premise**.
+2. **In Cursor** (repo access): `drama brief S01E01 --stage premise`, continue `10-premise.md` from
+   that pack (captive, courier, fair clues, guests, locations, ledger cell), `drama validate S01E01`,
+   and stop for premise review. Do not board the parked singer episode.
+3. **In ChatGPT or Gemini** (paste window): run the same `drama brief` command, paste the block,
+   bring the reply back to Cursor. Chat is not storage.
+4. After the premise is approved: `drama stage S01E01 --to premised`, then beats, then scenes.
+   Draft **one scene at a time** with `drama brief S01E01 --stage draft --scene N`.
+
+`AGENTS.md` is the working protocol. `series/emerald-harbor/WORKING-STATE.md` is the current
+checkpoint. `framework/scene-outline-format.md` is the card grammar the drafter will extract later.
 
 ## Getting started
 
 ```bash
 pip install -e ".[dev]"
 drama status                              # what needs doing, per episode
-drama brief S01E01 --stage scenes         # one block to paste into ChatGPT
+drama brief S01E01 --stage premise        # one block: stage prompt + pack
 drama validate                            # every rule
 ```
 

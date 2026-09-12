@@ -17,6 +17,4 @@ What became true after this episode. Keep to a half page.
 -
 ## Do not invent later
 -
-## next_file / next_section advanced to
--
 
