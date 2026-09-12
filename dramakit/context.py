@@ -645,7 +645,7 @@ def build_pack(
             sections.append(Section("Invariants", "\n".join(
                 f"- {inv.invariant_id}: {inv.rule}" for inv in invariants
             )))
-        for filename, title in (("series-foundation.md", "Series Foundation"), ("mist-rules.md", "Mist Rules"), ("city-snapshot.md", "City Snapshot")):
+        for filename, title in (("series-foundation.md", "Series Foundation"), ("bearer-certificates.md", "Bearer Certificates"), ("mist-rules.md", "Mist Rules"), ("city-snapshot.md", "City Snapshot")):
             path = repo.bible_dir / filename
             if path.exists():
                 sections.append(Section(title, path.read_text(encoding="utf-8")))

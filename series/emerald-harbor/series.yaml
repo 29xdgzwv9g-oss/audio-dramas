@@ -87,7 +87,7 @@ voice_budget:
 
 reset_contract:
   persists:
-    - "Jack already knows Mariko works as Midnight; secrets concern her actions"
+    - "Jack learns Mariko works as Midnight in the pilot; that knowledge persists afterward"
     - "earned trust, resentment, debts and changed relationships between Jack and Mariko"
     - "the longer case Jack is assembling against identity traffickers"
     - "anything recorded as a permanent change in a continuity delta"

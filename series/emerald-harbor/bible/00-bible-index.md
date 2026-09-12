@@ -1,6 +1,7 @@
 # Series Bible Index — Emerald Harbor
 
 ## Core
+- [Bearer certificates](bearer-certificates.md) — value, ownership, privacy and tracking limits
 - [Series foundation](series-foundation.md) — current case, viewpoint and certificate decisions
 - [Authorial intent](authorial-intent.md) — taste and moral throughline
 - [Character arc principles](character-arc-principles.md) — wound, season facet and episode want

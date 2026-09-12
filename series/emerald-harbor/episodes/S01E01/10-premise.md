@@ -1,52 +1,43 @@
-# S01E01 — Premise
+# S01E01 — Find Midnight (working title)
 
-**Case file (authority):** [`../../bible/cases/case-s01e01-singer-consent.md`](../../bible/cases/case-s01e01-singer-consent.md)
-**Locked seed:** `1C 2E 3B 4A 5D 6A 7A`
+## Accepted direction
+I begin with Mariko hiring Jack to find or protect Midnight. She presents Midnight as a separate
+woman in danger. In fact Midnight is her established professional persona, and she needs Jack’s
+visible questions to draw attention and force a courier carrying her target bearer certificate to move.
 
-## Logline
-A nightclub singer hires Jack Rainer when nearby businesses receive extortion calls in her speaking
-voice. A bargain with Midnight buys him access to the original recording — but proving what she
-actually said is only half the job.
+Someone who helped Midnight has been taken. Mariko withholds that involvement because disclosure
+would compromise her operation. Jack uncovers the real captive and makes their rescue his priority.
+Mariko must choose between intercepting the certificate and helping save the person her scheme
+endangered. She chooses the rescue and loses the chance at the fortune. Jack discovers that she is
+Midnight through fair, corroborated clues by the finale. Saving the captive is a real victory;
+Mariko’s choice does not cancel the harm of her deception.
 
-## Story DNA — A storyline
-- **Hero:** Jack Rainer
-- **Goal:** Establish the boundary of what the singer actually said, before a proprietor takes her name to the law.
-- **Obstacle:** The voice is genuinely hers; the evidence is in someone else's custody, and the person holding it wants the whole reel.
-- **Stakes:** The singer's livelihood and name; and Jack's standing as the man who can prove things.
+I end with the captive safe, the lie exposed and unfinished business between the leads. Their next
+question is why they would work together again. I do not end with only an unexplained identity tease.
 
-## Story DNA — B storyline
-- **Hero:** Midnight
-- **Goal:** Take possession of the reel, including the unrelated material she was hired to retrieve.
-- **Obstacle:** Jack needs the same object and will not concede authority over anyone else's recording.
-- **Stakes:** A working relationship with the one investigator she would rather keep independent.
+## Story DNA
+- Hero: Jack Rainer.
+- Goal: Find the supposedly missing Midnight; then rescue a real captive.
+- Obstacle: His client designed the evidence trail to manipulate his investigation, while dangerous
+  people control the captive and the courier’s movements.
+- Stakes: A person’s life, Jack’s responsibility for where his questions lead, and Mariko’s chance
+  to finance lasting independence.
 
-## Premise cell
-Chosen against `canon/ledger.usage.yaml`; the tuple of engine, pairing and ending must never repeat.
+## Viewpoint and fairness
+I stay entirely with Jack in first person, present tense. Mariko’s plan is author knowledge, not
+permission for private cutaways. I plant clues before the reveal, including knowledge only Midnight
+could possess and independent physical corroboration. Neither an unseeded confession nor voice
+recognition alone solves it. Jack follows a plausible initial trail; he is deceived, not foolish.
 
-| Axis | Value |
-| --- | --- |
-| Story engine | `forbidden_knowledge` — Jack learns what the recording actually proves |
-| Cold open shape | `crime_in_progress` — the extortion message is playing when we arrive |
-| Pairing | Jack + Midnight |
-| Primary location | The hired studio |
-| Escalation | `unravelling` — the case's premise comes apart, not its stakes |
-| Theme facet | Consent and the boundary of what was actually said |
-| Ending | `ironic_win` — proved by establishing what she *didn't* say |
+## Certificate use
+The target carries enough wealth for a secure home, independent transport and years without dangerous
+commissions. It also permits bearer asset ownership. Original custody matters. The ledger does not
+identify the human holder automatically, but vehicles and transaction patterns remain trackable.
+I follow `bible/bearer-certificates.md`; the certificate does not erase evidence or disable cameras.
 
-## Theme
-Consent, and ownership of one's own voice. Paid without sermon: the case is solved by proving the
-boundary of what she actually said. Jack's help buys him no claim on her; Midnight's help has terms.
-
-## Continuity crumb (1 of max 2)
-After the local case resolves, the victim receives a routine recovery-service offer whose terms
-include continuing use of her identity. Jack keeps the offer. No corporate name; no proven link to the
-antagonist of the week. Plants `thr-recovery-apparatus`.
-
-## Reset
-The case closes. The singer keeps her name. Jack keeps the offer and his solitude. Midnight keeps the
-unrelated material and is owed to.
-
-## Out of bounds this episode
-Season antagonist defeat; the bearer certificate; Katsura; the girl-kin / fallen-family material; Mist
-as a spell engine; a Mariko/Midnight identity-reveal twist (Jack already knows).
-
+## Required development before premise approval
+I specify the captive’s relationship to Mariko, who holds them and why, the courier’s reason to move,
+why Jack’s questions trigger that movement, and how the rescue competes with the interception.
+I design the clues and their order, register guest roles and locations, and select the premise-ledger
+cell only once the actual investigation works. I connect to the season plan without making every
+antagonist part of the recovery apparatus. No full beat sheet or dialogue has been approved yet.

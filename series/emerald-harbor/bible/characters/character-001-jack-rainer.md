@@ -155,4 +155,4 @@ Growth direction (authorial, not a speech): learn that non-duty attachment is no
 I write Jack as a cynical idealist and sole active first-person narrator. His analog methods
 can catch what a system misses, but reliable technology can catch what he misses. His distrust
 can cost time, unfairly distance an ally or refuse effective help. Learning discernment does not
-require implants. Jack knows Mariko works as Midnight; her actions can remain unknown to him.
+require implants. Jack discovers Mariko works as Midnight at the pilot’s end; later actions can remain unknown to him.

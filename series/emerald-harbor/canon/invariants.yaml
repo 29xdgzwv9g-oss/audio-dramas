@@ -29,8 +29,8 @@ invariants:
     kind: always
     severity: error
     tripwires: ["androgynous", "not really a femme fatale"]
-  - invariant_id: inv-midnight-known
-    rule: "Jack already knows Mariko works as Midnight; secrets concern her actions, not the connection."
+  - invariant_id: inv-midnight-pilot-reveal
+    rule: "Jack starts unaware that Mariko is Midnight, discovers it by the end of episode one; later secrets concern her actions."
     kind: always
     severity: error
     tripwires: []
@@ -44,8 +44,8 @@ invariants:
     kind: always
     severity: error
     tripwires: []
-  - invariant_id: inv-certificate-unresolved
-    rule: "The certificate is physical and sought for independence/control. Exact benefits are unresolved; define a property before a plot depends on it. No invented immunity."
+  - invariant_id: inv-bearer-certificate-rules
+    rule: "Bearer originals authorize transferable wealth and asset ownership without naming a human holder. Ledgers track instruments; cameras, witnesses and use patterns still expose holders. No immunity or remote-copy control."
     kind: always
     severity: error
     tripwires: []
@@ -56,7 +56,7 @@ invariants:
     severity: error
     tripwires: ["Katsura"]
   - invariant_id: inv-no-certificate-in-s1
-    rule: "Mariko does not acquire the bearer certificate in season one."
+    rule: "Mariko does not acquire her target fortune-bearing certificate in season one; this does not ban ordinary bearer transactions."
     kind: not_before
     until_season: 2
     severity: error

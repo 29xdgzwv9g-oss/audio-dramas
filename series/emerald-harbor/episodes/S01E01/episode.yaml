@@ -2,78 +2,23 @@ schema_version: 1
 episode_id: S01E01
 season: 1
 episode: 1
-title: "The Singer's Consent"
-stage: beated
+title: "Find Midnight"
+stage: slotted
 logline: >
-  A nightclub singer hires Jack Rainer when nearby businesses receive extortion calls in her speaking
-  voice. A bargain with Midnight buys him access to the original recording, but proving what she
-  actually said is only half the job.
-
-# Standalone: relies on nothing established this season and restores the reset by the Final Image.
-# The recovery-service offer is a crumb, not a dependency.
-standalone: true
+  Hired by Mariko to find a missing woman called Midnight, Jack follows a trail designed to flush
+  out a bearer-certificate courier, then discovers a real captive and the lie behind his commission.
+standalone: false
 arc_beats: []
-threads: [thr-recovery-apparatus, thr-jack-longer-case]
-
-cell:
-  story_engine: forbidden_knowledge
-  cold_open_shape: crime_in_progress
-  pairing: [char-001-jack-rainer, char-002-mariko]
-  primary_location: loc-hired-studio
-  escalation_shape: unravelling
-  theme_facet: "consent and the boundary of what was actually said"
-  ending_type: ironic_win
-
+threads: [thr-bearer-certificate, thr-mariko-private-agenda]
 cast:
   - {character_id: char-001-jack-rainer, speaking: true, performer: human}
   - {character_id: char-002-mariko, speaking: true, performer: ai}
-
-locations: [loc-jack-office, loc-nightclub, loc-hired-studio, loc-shuttered-shop, loc-harbor-street]
-
-storylines:
-  - letter: A
-    dna:
-      hero: "Jack Rainer"
-      goal: "Establish the boundary of what the singer actually said, before a proprietor takes her name to the law."
-      obstacle: "The voice is genuinely hers, and the evidence sits in someone else's custody."
-      stakes: "The singer's livelihood and name, and Jack's standing as the man who can prove things."
-    cast: [char-001-jack-rainer, char-002-mariko]
-    beats:
-      opening_image: "A recorded woman's voice demands payment while the shutter comes down over it."
-      theme_stated: "The singer states exactly what she agreed to record, and Jack writes the limit under her name."
-      set_up: "Her working life in bookings and rehearsal times; a hired studio and a publicity contractor as ordinary parts of it."
-      catalyst: "A second proprietor brings a fresh demand and a deadline, and threatens to take her name to the authorities."
-      debate: "Jack tests whether recognition alone proves anything, and finds it does not."
-      break_into_2: "He takes Midnight's bargain to get the reel."
-      b_story: "Midnight makes presence part of the price; Jack refuses authority over anyone else's recording."
-      fun_and_games: "Working the session against the contractor's smooth claim, recording his wording rather than accepting it."
-      midpoint: "The voice is genuine and the consent is false: real words rearranged, the restriction removed."
-      bad_guys_close_in: "The contractor circulates edited consent, the club cancels her appearance, and the proprietor abandons the collection watch."
-      all_is_lost: "The Singer asks Jack to stop; the original session proves its limits but not who made the demands, and the collection watch has collapsed."
-      dark_night_of_the_soul: "Jack sits with the Singer and returns to her actual permission; Midnight distinguishes evidence possessed from proof still needed."
-      break_into_3: "With her freely chosen participation, the Singer requests an accounting from the contractor while Jack observes and Midnight records."
-      finale: "The witnessed accounting exposes the contractor's collection materials; Jack stops his attempted escape and Midnight preserves the recording."
-      final_image: "Jack retains the recovery-service offer; Midnight settles their exchange and takes only the unrelated material; the Singer leaves with evidence to contest the accusations."
-  - letter: B
-    dna:
-      hero: "Midnight"
-      goal: "Take possession of the reel, including the unrelated material she was hired to retrieve."
-      obstacle: "Jack needs the same object and will not concede authority over what is not his to hear."
-      stakes: "A working relationship with the one investigator she would rather keep independent."
-    cast: [char-002-mariko, char-001-jack-rainer]
-    beats:
-      opening_image: "Midnight already negotiating when Jack arrives; she was here first."
-      catalyst: "Jack arrives needing the same reel she was hired to retrieve."
-      break_into_2: "They bargain to examine only the Singer's session while Midnight retains custody of unrelated private material."
-      midpoint: "Her literacy in forged personas is what makes the edit legible at all."
-      all_is_lost: "The collection watch collapses and the Singer asks Jack to stop; the original recording alone cannot identify the extortionist."
-      break_into_3: "She supplies a discreet recording arrangement for the Singer's voluntary accounting meeting."
-      final_image: "She settles the immediate exchange and retrieves only the unrelated material; no ongoing debt or identity reveal is established."
-
+locations: [loc-jack-office, loc-harbor-street]
+storylines: []
 runtime_target_minutes: 24
-approvals:
-  - {stage: premised, by: "Christopher", at: "2026-09-08T00:00:00+00:00", note: "Case seed locked 1C 2E 3B 4A 5D 6A 7A"}
+approvals: []
 notes: >
-  Beat sheet promoted from a ChatGPT draft on 2026-09-08 and preserved at 20-beats.md. Thin voice
-  excerpts for next passes: 15-voice-excerpts.md. Guest singer name is not locked (call her the Singer).
-  Next stage is the scene outline.
+  Creator accepted the replacement story direction in conversation. Full premise mechanics and
+  beat sheet still need development; no prior singer-case approval transfers to this episode.
+  Working title only. Complete the premise review before entering premised, then build new beats.
+  Guest identities, fair clues, courier motive and rescue geography remain to be designed.

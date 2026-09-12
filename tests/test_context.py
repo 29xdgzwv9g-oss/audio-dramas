@@ -450,3 +450,11 @@ def test_series_foundation_reaches_writing_pack(repo):
     (repo.bible_dir / 'series-foundation.md').write_text(text)
     pack = build_pack(repo, 'S01E01', 'premise')
     assert next(s.body for s in pack.sections if s.name == 'Series Foundation') == text
+
+
+def test_bearer_rules_reach_writing_pack(repo):
+    _make_episode(repo, 'S01E01')
+    text = '# Bearer rules\nOwnership privacy does not prevent physical tracking.\n'
+    (repo.bible_dir / 'bearer-certificates.md').write_text(text)
+    pack = build_pack(repo, 'S01E01', 'premise')
+    assert next(s.body for s in pack.sections if s.name == 'Bearer Certificates') == text

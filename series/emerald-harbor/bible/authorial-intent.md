@@ -82,11 +82,10 @@ technology has genuine benefits and his distrust is a weakness as well as a defe
 analog character without making him invariably right about modern methods.
 
 I keep Jack as the sole active first-person viewpoint, potentially for multiple seasons. Mariko is
-my second protagonist; her first-person sections are deferred with no debut date. Jack already knows
-Midnight is Mariko. Secrets concern her actions; her surname remains separately protected.
+my second protagonist; her first-person sections are deferred with no debut date. Jack discovers Midnight is Mariko by the end of episode one. Secrets concern her actions; her surname remains separately protected.
 
 I preserve earned relationship changes between cases. Mariko's glamour and moral center coexist;
 coercion of innocents has consequences, and attraction does not excuse harm. The physical bearer
-certificate promises her independence and control, but its precise properties remain unresolved.
-I define any property before a plot outcome depends on it. Earlier founding-issue privileges are
-superseded proposals. These decisions govern older examples throughout the bible.
+certificate holds wealth and permits private bearer ownership as defined in `bearer-certificates.md`.
+I preserve physical tracking and transaction-pattern risks; wealth buys independence, not immunity.
+Earlier founding-issue privileges are superseded proposals. These decisions govern older examples throughout the bible.

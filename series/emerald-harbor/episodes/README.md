@@ -4,15 +4,15 @@
 
 | Season | Episode | Title | Stage | Standalone | Story Engine | Pairing | Ending Type | Arc Beats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | S01E01 | The Singer's Consent | beated | yes | forbidden_knowledge | char-001-jack-rainer, char-002-mariko | ironic_win |   |
+| 1 | S01E01 | Find Midnight | slotted | no |   |   |   |   |
 
 ## By Stage
 
 | Stage | Count |
 | --- | --- |
-| slotted | 0 |
+| slotted | 1 |
 | premised | 0 |
-| beated | 1 |
+| beated | 0 |
 | outlined | 0 |
 | drafted | 0 |
 | voiced | 0 |

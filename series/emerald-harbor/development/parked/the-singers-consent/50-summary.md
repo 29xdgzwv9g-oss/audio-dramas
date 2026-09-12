@@ -5,3 +5,4 @@ context packs use this instead of the script, which is what keeps the packet bou
 grows._
 
 **Status:** intentionally empty until scenes → script → continuity. Do not invent a summary from beats alone.
+

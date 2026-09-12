@@ -20,7 +20,7 @@ change_budget:
   character_deaths: 0
 beats:
   - {beat_id: opening_image, description: "Jack alone and analog; the Harbor in rain.", target_episode: 1, status: planned}
-  - {beat_id: theme_stated, description: "Consent and ownership of one's own voice, spoken lightly.", target_episode: 1, status: planned}
+  - {beat_id: theme_stated, description: "Help obtained through deception; privacy and freedom available at a price.", target_episode: 1, status: planned}
   - {beat_id: set_up, description: "The identity economy as ordinary working life.", target_episode: 2, status: planned}
   - {beat_id: catalyst, description: "A recovery-service offer whose terms include continuing use of an identity.", target_episode: 2, status: planned}
   - {beat_id: debate, description: "Jack works cases while refusing to see the pattern behind them.", target_episode: 3, status: planned}
@@ -36,5 +36,6 @@ beats:
   - {beat_id: final_image, description: "Jack takes one further connection the finished case does not require.", target_episode: 13, status: planned}
 threads_opened: [thr-recovery-apparatus, thr-jack-longer-case]
 threads_closed: []
-approved_by: "Christopher"
-approved_at: "2026-09-08"
+approved_by: ""
+approved_at: ""
+

@@ -6,14 +6,14 @@
 
 | Episode | Title | Stage | Arc Beats |
 | --- | --- | --- | --- |
-| S01E01 | The Singer's Consent | beated |   |
+| S01E01 | Find Midnight | slotted |   |
 
 ## Season Arc Beats
 
 | Beat | Description | Target Episode | Status | Delivered In |
 | --- | --- | --- | --- | --- |
 | opening_image | Jack alone and analog; the Harbor in rain. | 1 | planned |   |
-| theme_stated | Consent and ownership of one's own voice, spoken lightly. | 1 | planned |   |
+| theme_stated | Help obtained through deception; privacy and freedom available at a price. | 1 | planned |   |
 | set_up | The identity economy as ordinary working life. | 2 | planned |   |
 | catalyst | A recovery-service offer whose terms include continuing use of an identity. | 2 | planned |   |
 | debate | Jack works cases while refusing to see the pattern behind them. | 3 | planned |   |

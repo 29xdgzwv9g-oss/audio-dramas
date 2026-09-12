@@ -41,10 +41,17 @@ knowledge tracking together. This permission in principle does not enable viewpo
 When enabled, a switch belongs at an unmistakable act or episode boundary, with one viewpoint per
 section and no head-hopping.
 
-Jack knows Mariko works as Midnight from the outset. Midnight is her glamorous professional
-presentation, not a secret second person. Dramatic irony concerns what she has done, arranged or
-withheld. While Jack alone narrates, the listener may interpret clues better than he does; later
-Mariko viewpoints can disclose actions he has not witnessed. Her family name remains separately gated.
+I begin their relationship with a deceptive commission. Mariko hires Jack to find or protect a
+woman called Midnight, concealing that Midnight is her own professional persona. She intends his
+visible investigation to distract watchers and flush out a courier carrying her target certificate.
+A real captive endangered by her scheme gives Jack a rescue to pursue. Mariko forfeits her chance
+at the prize to help save that person. Jack uncovers the connection by the end of episode one through
+fair evidence, not an unexplained intuition or a copied-voice trick. The reveal answers the opening
+mystery; the cost and deception create the next question: why work together again?
+
+After that reveal, secrets concern her particular actions, not endless concealment of the same alias.
+Her surname remains separately gated. I keep the entire pilot in Jack's first-person viewpoint:
+her off-screen plan reaches the audience through clues, confrontation and witnessed choices.
 
 ## Emotional engine
 I let Jack and Mariko become important to each other without curing them in a single case. Case
@@ -58,24 +65,21 @@ If fear drives her across a line, the story recognizes the harm and requires con
 Jack's attraction does not excuse it. She can enjoy beauty, wit and desire without every gesture
 being a trap. Their competence and pleasure together matter as much as their wounds.
 
-## The bearer certificate — deliberately unresolved
-I retain a physical, possessable object in a heavily digital world. Mariko believes securing it
-would give her substantial independence and control, making closeness feel less dangerous. That
-belief motivates pursuit; possession is not a cure for her fear of intimacy.
+## Bearer certificates — purchased privacy
+I use `bearer-certificates.md` as the mechanical authority. Bearer instruments hold transferable
+wealth and registered assets without automatically naming their human holder. The original conveys
+control; the ledger follows instruments and assets. This buys privacy from routine personal-account
+and ownership searches, not invisibility from cameras, witnesses, telemetry or physical investigation.
+Repeated use creates patterns. Brokers and discreet services make privacy expensive.
 
-I have not defined its issuer, mechanism, transfer rules, precise benefit or limits. A blank founding
-issue and an irrevocable, uncopyable identity are earlier proposals, not current facts. Characters
-may understand more than the audience without explaining it on arrival. I do not promise a cosmic
-answer or keep adding clues to an answer I have not chosen.
-
-Before the certificate determines a bargain, theft plan, betrayal or solution, I define the practical
-property that decision relies on and give the listener enough evidence to follow it. Until then it
-can motivate a search and costly choices; it cannot supply invented privileges, immunity or a last
-minute escape. Season one's existing no-acquisition limit remains. Its final payoff is unscheduled.
+Mariko pursues a particularly valuable instrument worth a secure home, independent transport and
+years without dangerous commissions. It cannot erase records or supply immunity. Money can give her
+a real exit without curing fear of intimacy. Exact balance, holder and transaction-specific details
+remain to be chosen; no acquisition of the target in season one.
 
 ## Season and production shape
-I retain the current identity-focused pilot and season-one recovery apparatus as particular stories
-within this broader show. The antagonist genuinely helps people and then exploits that dependence.
+I replace the pilot with Mariko’s deceptive commission and park The Singer’s Consent for possible
+later use. I retain the season-one recovery apparatus as a particular story within this broader show. The antagonist genuinely helps people and then exploits that dependence.
 I use the season compact and `series.yaml` for episode count, runtime, change budgets and arc slots.
 I do not make every case secretly part of one conspiracy.
 

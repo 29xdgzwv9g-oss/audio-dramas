@@ -39,7 +39,7 @@ Rename note: Claude keepers used Miyuki / Nao; canon public mononym is **Mariko*
 - **Public role / cover:** Information broker and identity architect. Clients buy Midnight’s results; few meet Mariko in meatspace. No corporate loyalty badge.
 - **Private wound (LOCKED):** She once made a private declaration of love (intimate recording / unguarded self); later she heard that voice — or a persona forged from it — selling fake devotion to strangers. Identity-commodification horror; not platform-lecture, not VTuber-core.
 - **Need (LOCKED):** To ask someone to stay without forging a dependency — no leverage, debt, trap, or manufactured reason they cannot leave.
-- **Want / agenda prize (LOCKED):** A physical bearer certificate she believes offers substantial independence and control. Its exact benefit and mechanism remain unresolved; see `../series-foundation.md`. (Weekly case wants still ride on case files; this is her longer prize.)
+- **Want / agenda prize (LOCKED):** A physical bearer certificate she believes offers substantial independence and control. It holds substantial transferable wealth and permits bearer asset ownership; see `../bearer-certificates.md`. (Weekly case wants still ride on case files; this is her longer prize.)
 - **Strength:** Social engineering, systems fluency, calm under masks, strategic femininity, reading rooms two moves ahead.
 - **Flaw:** Cannot stop performing; intimacy feels like exposure; will choose control over honesty when scared.
 - **Lie she believes (LOCKED):** Every intimate truth becomes a weapon once another person possesses it.
@@ -144,17 +144,17 @@ Rename note: Claude keepers used Miyuki / Nao; canon public mononym is **Mariko*
 - Ban: androgyny-as-mystique; “not a femme fatale”; VTuber-core recentering; parasocial thinkpiece dialogue; stripping allure as “progress.”
 
 ## Open questions (forbidden to invent in drafts)
-- Which particular actions Mariko conceals from Jack; the Mariko/Midnight connection is already known to him.
+- The fair clues by which Jack uncovers her Midnight persona in episode one, and the actions she conceals afterward.
 - When anyone learns Katsura.
-- The certificate’s issuer, mechanism, benefit and limits (all unresolved).
+- The target certificate’s current holder, exact balance and issuer name; general rules are locked in `../bearer-certificates.md`.
 - Whether the stolen love-voice was a literal recording, a forged persona, or both.
 - Origin story beats (family / flight / Stacks years) — texture available from keepers, not locked chronology.
 - Full contact web and safehouse address — add when used.
 
 
 ## Current foundation
-I treat Mariko as the second protagonist, with independent choices and stakes. Jack already knows
-Midnight is her professional persona; the audience need not wait for an identity reveal. I keep her
+I treat Mariko as the second protagonist, with independent choices and stakes. Jack discovers by the end of episode one that
+Midnight is her professional persona; the identity reveal resolves in the pilot. I keep her
 first-person viewpoint deferred, without a debut date. Under Jack-only narration I reveal her actions
 through evidence available to him, not omniscient cutaways. Her surname remains separately gated.
 

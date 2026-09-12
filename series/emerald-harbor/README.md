@@ -19,7 +19,7 @@
 
 ## Reset Contract
 
-**Persists:** Jack already knows Mariko works as Midnight; secrets concern her actions, earned trust, resentment, debts and changed relationships between Jack and Mariko, the longer case Jack is assembling against identity traffickers, anything recorded as a permanent change in a continuity delta
+**Persists:** Jack learns Mariko works as Midnight in the pilot; that knowledge persists afterward, earned trust, resentment, debts and changed relationships between Jack and Mariko, the longer case Jack is assembling against identity traffickers, anything recorded as a permanent change in a continuity delta
 
 **Resets:** the week's case, closed or abandoned by the Final Image, guest characters, who leave unless promoted to recurring
 
