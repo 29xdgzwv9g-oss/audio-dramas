@@ -44,8 +44,8 @@ the most recognisable tell of a formulaic procedural, and it is the one a listen
 
 ## 3. Season Arc Compact Form
 Keep season memory **short enough to paste**. Season one is locked at
-`series/emerald-harbor/episodes/season-01/_season-compact.md` and mirrored as structured data at
-`series/emerald-harbor/arcs/season-01.arc.yaml`.
+`series/emerald-harbor/episodes/season-01-compact.md` (prose authority) and mirrored as structured data at
+`series/emerald-harbor/arcs/season-01.arc.yaml`. Generated board: `episodes/season-01.md` (do not hand-edit).
 
 - Season question: **locked** — can Jack and Mariko defeat those who trade in human identities
   without making ownership the price of their own partnership?

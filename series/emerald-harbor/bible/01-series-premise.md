@@ -7,7 +7,7 @@ In Emerald Harbor, a rain-choked megaport where faces can be stolen, analog PI J
 Identity crime + physical legwork + mist pressure; mystery question paid by Final Image; ≤2 season crumbs.
 
 ## Season 1 Arc
-See `episodes/season-01/_season-compact.md` (empty until elicit).
+See `episodes/season-01-compact.md` (**locked**). Tooling mirror: `arcs/season-01.arc.yaml`.
 
 ## Themes (max 3)
 1. Who owns a self?

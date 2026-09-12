@@ -4,7 +4,7 @@ Goal: the AI never needs the whole bible in one context window. Showrunner (or C
 
 ## Layers (always this order of authority)
 1. **Franchise engine** (`engine/00-franchise-engine.md`) — locked rules  
-2. **Season compact** (`series/<slug>/episodes/season-XX/_season-compact.md`) — season question + crumb ledger  
+2. **Season compact** (`series/<slug>/episodes/season-XX-compact.md`, or `…/season-XX/_season-compact.md` in older layouts) — season question + crumb ledger. Prose compact is authority; `arcs/season-XX.arc.yaml` is the tooling mirror; generated season boards are not hand-edited.  
 3. **Episode packet** — meta + beats + active voice cards + case brief  
 4. **On-demand lore** — one character / location / faction / prior-case summary pulled only if the beat needs it  
 
