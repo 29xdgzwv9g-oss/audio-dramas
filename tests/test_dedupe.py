@@ -36,6 +36,7 @@ def _cell(
     shape: EscalationShape = EscalationShape.SNOWBALL,
     facet: str = "trust",
     ending: EndingType = EndingType.WASH,
+    cold_open_shape: str | None = None,
 ) -> LedgerCell:
     return LedgerCell(
         story_engine=engine,
@@ -44,6 +45,7 @@ def _cell(
         escalation_shape=shape,
         theme_facet=facet,
         ending_type=ending,
+        cold_open_shape=cold_open_shape,
     )
 
 
@@ -232,6 +234,106 @@ def test_cell_is_available_accepts_a_clean_cell(repo):
     ok, reason = cell_is_available(repo, candidate)
     assert ok is True
     assert reason == ""
+
+
+def test_cell_is_available_rejects_cold_open_shape_repeating_previous_episode(repo):
+    previous = _cell(
+        engine="rivalry",
+        pairing=["char-mara", "char-vidal"],
+        ending=EndingType.WIN,
+        cold_open_shape="client_arrives",
+    )
+    repo.ledger = UsageLedger(entries=[LedgerEntry(episode_id="S01E01", cell=previous)])
+    candidate = _cell(
+        engine="the_hunt",
+        pairing=["char-mara", "char-nora"],
+        ending=EndingType.WASH,
+        shape=EscalationShape.SPIRAL,
+        cold_open_shape="client_arrives",
+    )
+    ok, reason = cell_is_available(repo, candidate)
+    assert ok is False
+    assert "cold_open_shape" in reason
+    assert "S01E01" in reason
+
+
+def test_cell_is_available_rejects_cold_open_shape_repeating_two_episodes_back(repo):
+    older = _cell(
+        engine="rivalry",
+        pairing=["char-mara", "char-vidal"],
+        ending=EndingType.WIN,
+        cold_open_shape="sound_only",
+    )
+    previous = _cell(
+        engine="the_wager",
+        pairing=["char-nora", "char-vidal"],
+        ending=EndingType.LOSE,
+        shape=EscalationShape.BOOMERANG,
+        cold_open_shape="aftermath",
+    )
+    repo.ledger = UsageLedger(
+        entries=[
+            LedgerEntry(episode_id="S01E01", cell=older),
+            LedgerEntry(episode_id="S01E02", cell=previous),
+        ]
+    )
+    candidate = _cell(
+        engine="the_hunt",
+        pairing=["char-mara", "char-nora"],
+        ending=EndingType.WASH,
+        shape=EscalationShape.SPIRAL,
+        cold_open_shape="sound_only",
+    )
+    ok, reason = cell_is_available(repo, candidate)
+    assert ok is False
+    assert "cold_open_shape" in reason
+    assert "S01E01" in reason
+
+
+def test_cell_is_available_accepts_different_cold_open_shape(repo):
+    previous = _cell(
+        engine="rivalry",
+        pairing=["char-mara", "char-vidal"],
+        ending=EndingType.WIN,
+        cold_open_shape="client_arrives",
+    )
+    repo.ledger = UsageLedger(entries=[LedgerEntry(episode_id="S01E01", cell=previous)])
+    candidate = _cell(
+        engine="the_hunt",
+        pairing=["char-mara", "char-nora"],
+        ending=EndingType.WASH,
+        shape=EscalationShape.SPIRAL,
+        cold_open_shape="wrong_detail",
+    )
+    ok, reason = cell_is_available(repo, candidate)
+    assert ok is True
+    assert reason == ""
+
+
+def test_cell_is_available_unaffected_by_none_cold_open_shape(repo):
+    previous = _cell(
+        engine="rivalry",
+        pairing=["char-mara", "char-vidal"],
+        ending=EndingType.WIN,
+        cold_open_shape="client_arrives",
+    )
+    repo.ledger = UsageLedger(entries=[LedgerEntry(episode_id="S01E01", cell=previous)])
+    candidate = _cell(
+        engine="the_hunt",
+        pairing=["char-mara", "char-nora"],
+        ending=EndingType.WASH,
+        shape=EscalationShape.SPIRAL,
+        cold_open_shape=None,
+    )
+    ok, reason = cell_is_available(repo, candidate)
+    assert ok is True
+    assert reason == ""
+
+
+def test_ledger_cell_key_unaffected_by_cold_open_shape():
+    a = _cell(cold_open_shape="client_arrives")
+    b = _cell(cold_open_shape="aftermath")
+    assert a.key() == b.key()
 
 
 # ------------------------------------------------------------------------- rank_cells

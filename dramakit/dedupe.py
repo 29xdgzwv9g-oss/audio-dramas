@@ -106,6 +106,14 @@ def cell_is_available(repo: SeriesRepo, cell: LedgerCell) -> tuple[bool, str]:
                 f"in {entry.episode_id}"
             )
 
+    if cell.cold_open_shape is not None:
+        for entry in ledger.entries[-2:]:
+            if entry.cell.cold_open_shape == cell.cold_open_shape:
+                return False, (
+                    f"cold_open_shape {cell.cold_open_shape!r} repeats one of the previous "
+                    f"two episodes' openings, in {entry.episode_id}"
+                )
+
     return True, ""
 
 
@@ -142,8 +150,9 @@ def next_cell_suggestions(repo: SeriesRepo, n: int = 5) -> list[LedgerCell]:
     endings = list(engines.ending_types)
     facets = list(repo.series.theme_facets)
     locations = sorted(repo.locations)
+    cold_opens = list(engines.axis_values("cold_open_shape"))
 
-    axes = (story_engines, shapes, endings, facets, locations, pairings)
+    axes = (story_engines, shapes, endings, facets, locations, pairings, cold_opens)
     if any(not axis for axis in axes):
         return []
 
@@ -151,7 +160,7 @@ def next_cell_suggestions(repo: SeriesRepo, n: int = 5) -> list[LedgerCell]:
         rng.shuffle(pool)
 
     candidates: list[LedgerCell] = []
-    for engine, shape, ending, facet, location, pairing in itertools.product(*axes):
+    for engine, shape, ending, facet, location, pairing, cold_open in itertools.product(*axes):
         candidates.append(
             LedgerCell(
                 story_engine=engine,
@@ -160,6 +169,7 @@ def next_cell_suggestions(repo: SeriesRepo, n: int = 5) -> list[LedgerCell]:
                 theme_facet=facet,
                 primary_location=location,
                 pairing=list(pairing),
+                cold_open_shape=cold_open,
             )
         )
         if len(candidates) >= _CANDIDATE_CAP:
@@ -177,6 +187,7 @@ def _axis_values(cell: LedgerCell) -> tuple[str, ...]:
         cell.theme_facet,
         cell.primary_location,
         ",".join(cell.pairing),
+        cell.cold_open_shape or "",
     )
 
 

@@ -77,6 +77,9 @@ class NarrationConfig(BaseModel):
     long_block_exempt_beats: list[str] = Field(
         default_factory=lambda: ["dark_night_of_the_soul"]
     )
+    #: Ceiling on narration as a fraction of any single act's words. Catches front-loading,
+    #: which the whole-episode share cannot see.
+    max_act_narration_share: float = 0.55
 
     @model_validator(mode="after")
     def _person_and_tense(self) -> "NarrationConfig":
@@ -202,6 +205,8 @@ class Series(BaseModel):
 
     #: Phrases the linter rejects anywhere in a script. Seeded with common generated-prose tells.
     banned_phrases: list[str] = Field(default_factory=list)
+    #: Modern idiom and therapy/corporate register that breaks a period-flavoured house voice.
+    banned_register: list[str] = Field(default_factory=list)
 
     #: Token budget for an assembled context pack.
     context_token_budget: int = 25_000

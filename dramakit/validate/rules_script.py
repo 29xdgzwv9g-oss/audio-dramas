@@ -5,6 +5,7 @@ See `framework/narration-doctrine.md`.
 
 from __future__ import annotations
 
+import re
 import string
 from collections.abc import Iterable
 from typing import TYPE_CHECKING
@@ -322,3 +323,60 @@ def narrator_only_narrates(ctx: "RuleContext") -> Iterable[Finding]:
                     ),
                     location=_location(scene, line),
                 )
+
+
+def register_discipline(ctx: "RuleContext") -> Iterable[Finding]:
+    if ctx.episode is None or ctx.script is None:
+        return
+    terms = ctx.repo.series.banned_register
+    if not terms:
+        return
+    for scene in ctx.script.scenes:
+        for line in scene.lines:
+            if not line.kind.is_spoken():
+                continue
+            seen: set[str] = set()
+            for term in terms:
+                if term in seen:
+                    continue
+                if re.search(r"\b" + re.escape(term) + r"\b", line.text, re.I):
+                    seen.add(term)
+                    yield Finding(
+                        rule=register_discipline.__name__,
+                        severity=Severity.WARNING,
+                        message=(
+                            f"{term!r} breaks the house register; see bible/02-tone-style.md"
+                        ),
+                        location=_location(scene, line),
+                    )
+
+
+def narration_distribution(ctx: "RuleContext") -> Iterable[Finding]:
+    if ctx.episode is None or ctx.script is None:
+        return
+    ceiling = ctx.repo.series.narration.max_act_narration_share
+    #: A cold open under this many spoken words is legitimately narration-heavy.
+    minimum_words = 150
+    acts: dict[str, list["Scene"]] = {}
+    for scene in ctx.script.scenes:
+        acts.setdefault(scene.act, []).append(scene)
+    for act, scenes in acts.items():
+        spoken_words = sum(scene.word_count() for scene in scenes)
+        if spoken_words < minimum_words:
+            continue
+        narration_words = sum(
+            line.word_count
+            for scene in scenes
+            for line in scene.lines
+            if line.kind is LineKind.NARRATION
+        )
+        share = narration_words / spoken_words
+        if share > ceiling:
+            yield Finding(
+                rule=narration_distribution.__name__,
+                severity=Severity.WARNING,
+                message=(
+                    f"act {act!r} is {share:.1%} NARRATION, over the "
+                    f"{ceiling:.0%} per-act ceiling; narration is front-loaded"
+                ),
+            )

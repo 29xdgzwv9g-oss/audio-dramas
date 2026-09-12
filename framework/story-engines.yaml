@@ -59,6 +59,17 @@ axes:
       - {id: pyrrhic,    name: Pyrrhic Win,   note: "The goal is achieved at a cost that outweighs it."}
       - {id: deferred,   name: Deferred,      note: "Closed for the week, with the real question left standing. The arc-episode default."}
 
+  cold_open_shape:
+    description: The shape of the episode's opening moment, rotated so no two openings in a row read the same.
+    values:
+      - {id: client_arrives,      name: The Client Arrives,   note: "The case walks in the door."}
+      - {id: crime_in_progress,   name: Crime in Progress,    note: "Open inside the wrong thing already happening."}
+      - {id: aftermath,           name: Aftermath,            note: "Open on what is already ruined."}
+      - {id: sound_only,          name: Sound Only,           note: "No dialogue at all until the scene turns."}
+      - {id: mid_conversation,    name: Mid-Conversation,     note: "Open with the listener behind, catching up."}
+      - {id: ending_first,        name: Ending First,         note: "Open on a fragment of the end, then go back."}
+      - {id: wrong_detail,        name: The Wrong Detail,     note: "Open on something ordinary that is subtly incorrect."}
+
   theme_facet:
     description: >
       Which face of the series theme this episode argues. Defined per series in
