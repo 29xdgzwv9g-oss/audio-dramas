@@ -23,6 +23,9 @@ _CANDIDATE_CAP = 3000
 
 _SCALAR_AXES = ("story_engine", "theme_facet", "primary_location")
 _ENUM_AXES = ("escalation_shape", "ending_type")
+#: Axes a cell may legitimately leave unset. Scored when present, ignored when not, so an
+#: unspecified value neither counts against a candidate nor escapes balancing once chosen.
+_NULLABLE_AXES = ("cold_open_shape",)
 
 _NON_WORD_RE = re.compile(r"[^a-z0-9 ]")
 _WHITESPACE_RE = re.compile(r"\s+")
@@ -70,7 +73,7 @@ def axis_usage(repo: SeriesRepo) -> dict[str, dict[str, int]]:
     ledger = repo.ledger
     return {
         axis: ledger.axis_counts(axis)
-        for axis in (*_SCALAR_AXES, *_ENUM_AXES, "pairing")
+        for axis in (*_SCALAR_AXES, *_ENUM_AXES, *_NULLABLE_AXES, "pairing")
     }
 
 
@@ -121,6 +124,12 @@ def _cell_score(usage: dict[str, dict[str, int]], cell: LedgerCell) -> int:
     total = sum(usage[axis].get(getattr(cell, axis), 0) for axis in _SCALAR_AXES)
     total += sum(usage[axis].get(getattr(cell, axis).value, 0) for axis in _ENUM_AXES)
     total += sum(usage["pairing"].get(member, 0) for member in cell.pairing)
+    # Blocking consecutive repeats stops adjacent sameness; balancing usage is what stops the run
+    # leaning on two of seven shapes for a decade.
+    for axis in _NULLABLE_AXES:
+        value = getattr(cell, axis)
+        if value is not None:
+            total += usage[axis].get(value, 0)
     return total
 
 

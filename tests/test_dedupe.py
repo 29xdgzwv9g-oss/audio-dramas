@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from dramakit.dedupe import (
+    _cell_score,
     append_to_ledger,
     axis_usage,
     cell_is_available,
@@ -499,3 +500,45 @@ def test_suggestions_are_distinct_from_each_other(repo):
 def test_suggestions_are_deterministic(repo):
     repo.series.theme_facets = ["being owed", "being protected"]
     assert next_cell_suggestions(repo, 3) == next_cell_suggestions(repo, 3)
+
+
+def test_cold_open_shape_usage_is_balanced_not_merely_deduplicated(repo):
+    """Blocking consecutive repeats is not the same as balancing across a long run.
+
+    With seven shapes and a two-episode cooldown, a generator can still lean on two of them
+    for a decade. Ranking has to prefer the under-used ones.
+    """
+    skew = ["client_arrives"] * 8 + ["crime_in_progress"] * 7 + ["aftermath"]
+    repo.ledger = UsageLedger(
+        entries=[
+            LedgerEntry(
+                episode_id=f"S01E{i + 1:02d}",
+                cell=_cell(cold_open_shape=shape),
+            )
+            for i, shape in enumerate(skew)
+        ]
+    )
+    usage = axis_usage(repo)
+
+    assert usage["cold_open_shape"] == {
+        "client_arrives": 8,
+        "crime_in_progress": 7,
+        "aftermath": 1,
+    }
+
+    unused = _cell_score(usage, _cell(cold_open_shape="sound_only"))
+    once = _cell_score(usage, _cell(cold_open_shape="aftermath"))
+    heavy = _cell_score(usage, _cell(cold_open_shape="client_arrives"))
+    assert unused < once < heavy
+
+
+def test_unset_cold_open_shape_is_neutral_in_scoring(repo):
+    """A cell with no shape must be neither penalised nor rewarded for the omission."""
+    repo.ledger = UsageLedger(
+        entries=[LedgerEntry(episode_id="S01E01", cell=_cell(cold_open_shape="client_arrives"))]
+    )
+    usage = axis_usage(repo)
+
+    assert _cell_score(usage, _cell(cold_open_shape=None)) == _cell_score(
+        usage, _cell(cold_open_shape="never_used_shape")
+    )
