@@ -1,0 +1,140 @@
+schema_version: 1
+name: "Franchise Types (Save the Cat! Writes for TV)"
+
+source_note: >
+  The eight franchise types are Jamie Nash's, from "Save the Cat! Writes for TV" (2021). A
+  franchise is the story engine: the thing that generates a fresh conflict every week so the show
+  has somewhere to go after the pilot. A world is not a story and a premise is not an engine.
+  Type names are the book's; the notes below are this project's, and the ai_tractability and
+  audio_fit ratings are this project's judgement, not the book's.
+
+rating_key:
+  ai_tractability: >
+    How well a generative writer sustains this engine over 200 episodes. High means episodes can be
+    generated largely independently from a stable state. Low means each episode depends on a large,
+    shifting body of prior narrative that must be held in context.
+  audio_fit: >
+    How well the engine works in audio with one human performer and synthesised support voices.
+    Penalises large simultaneous ensembles and heavy visual spectacle.
+
+types:
+  - id: blank_of_the_week
+    name: Blank of the Week
+    summary: A new problem, case, or client arrives each episode and is resolved by the end of it.
+    examples: [Law & Order, The X-Files, CSI, House]
+    ai_tractability: high
+    audio_fit: high
+    engine: >
+      The weekly container is fixed, so the generator only has to invent the contents. Arc material
+      layers on top at whatever density the season calls for.
+    strengths:
+      - Episodes are genuinely order-independent, which is the stated goal.
+      - Each episode is a nearly stateless function of (problem, pairing, theme facet).
+      - Mythology can be seeded lightly and compressed into an ending on demand.
+      - Naturally suits a retrospective narrator framing each week as a recounted case.
+    risks:
+      - Sameness. The weekly container makes repetition invisible to the writer and obvious to the listener.
+      - The lead can become a procedure rather than a person if no arc pressure reaches them.
+    mitigations:
+      - Enforce the usage ledger so no two episodes occupy the same premise cell.
+      - Require every episode to name a theme facet and put the lead's flaw under pressure.
+
+  - id: trapped_together
+    name: Trapped Together
+    summary: A fixed group cannot escape one another, and friction generates the stories.
+    examples: [The Office, Modern Family, Cheers, Friends]
+    ai_tractability: medium_high
+    audio_fit: medium
+    engine: >
+      Conflict comes from the permutations of the cast rather than from an external problem. The
+      engine is the relationship web, so the web itself has to be modelled and rotated.
+    strengths:
+      - Effectively unlimited episodes from a small cast, which is what a decade-long run needs.
+      - Cheap production: few locations, stable voices.
+    risks:
+      - Requires many distinct voices in the same scene, which is where synthesised speech is weakest.
+      - Without pairing rotation the generator will default to the same two characters forever.
+    mitigations:
+      - Cap simultaneous speakers per scene.
+      - Track pairings in the usage ledger and select the least-used viable pairing.
+
+  - id: person_with_a_plan
+    name: (Wo)Man with a Plan
+    summary: The lead pursues a long-term mission, and each episode is a step or a setback.
+    examples: [Mr. Robot, Mindhunter, Ocean's-style capers]
+    ai_tractability: low_medium
+    audio_fit: medium
+    engine: The plan's next step generates the episode, which means episodes are ordered by construction.
+    strengths: [Strong momentum, clear causality, satisfying long arcs.]
+    risks:
+      - Episodes are not order-independent, which conflicts with the goal.
+      - Every episode depends on the full prior plan state, so context grows without bound.
+
+  - id: season_long_problem
+    name: Dude with a Season-Long Problem
+    summary: One overwhelming problem dominates a season and the lead cannot get out from under it.
+    examples: [Breaking Bad, 24, The Handmaid's Tale]
+    ai_tractability: low
+    audio_fit: medium
+    engine: Escalating pressure on a single situation.
+    risks:
+      - Demands continuous escalation, which is the failure mode generative writers already have.
+      - Nearly incompatible with standalone episodes.
+
+  - id: whydunit
+    name: Whydunit
+    summary: One mystery unfolds across a season; the question is motive rather than mechanism.
+    examples: [Broadchurch, The Killing]
+    ai_tractability: low
+    audio_fit: high
+    engine: Controlled release of information about a single case.
+    risks:
+      - Requires the answer to be fixed in advance and every episode to be consistent with it.
+      - Extremely unforgiving of continuity error, which is the hardest thing to guarantee at scale.
+
+  - id: im_no_fool
+    name: I'm No Fool
+    summary: An underestimated lead is dismissed by everyone and proves otherwise, weekly.
+    examples: [I Love Lucy, Broad City, Columbo]
+    ai_tractability: high
+    audio_fit: high
+    engine: >
+      The gap between how the world reads the lead and what the lead can actually do. Renewable
+      indefinitely because the world's contempt resets for free.
+    strengths:
+      - Pairs unusually well with Blank of the Week as a secondary type.
+      - Gives the narrator a reason to exist: the record being set straight.
+
+  - id: buddy_love
+    name: Buddy Love
+    summary: A central relationship, romantic or not, is the show. Episodes test it.
+    examples: [Gilmore Girls, Catastrophe, True Detective S1]
+    ai_tractability: medium
+    audio_fit: high
+    engine: Two-hander friction. Ideal for audio because two voices are easy to distinguish.
+    strengths:
+      - Excellent secondary type: supplies the B storyline for a procedural.
+      - Only two voices needed for most scenes, one of which can be the human performer.
+
+  - id: mad_mad_world
+    name: Mad, Mad World
+    summary: A large ensemble in a sprawling world, with many parallel threads and no single centre.
+    examples: [Game of Thrones, The Wire]
+    ai_tractability: very_low
+    audio_fit: low
+    engine: Many simultaneous storylines intersecting at intervals.
+    risks:
+      - The hardest type to execute even with a writers' room.
+      - Requires holding enormous state; listeners cannot track many voices without faces.
+      - Do not choose this.
+
+recommended_for_this_project:
+  primary: blank_of_the_week
+  secondary: buddy_love
+  tertiary_flavour: im_no_fool
+  rationale: >
+    Blank of the Week is the only type that delivers order-independent episodes, bounded context per
+    episode, and an endgame that can be compressed on demand. Buddy Love as the secondary type gives
+    every episode a two-voice B storyline that carries the theme, which is both the strongest audio
+    configuration available and the cheapest to produce. The I'm No Fool flavour gives the narrator
+    a reason to be telling these stories at all.

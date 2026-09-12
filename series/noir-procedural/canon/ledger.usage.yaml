@@ -1,0 +1,10 @@
+schema_version: 1
+
+# What has already been used. Written by `drama ledger <episode-id>` at the end of each
+# episode; read by `drama suggest` when choosing the next premise.
+#
+# This file is the anti-repetition guarantee. Untracked, the effective premise space of a
+# fixed-cast show is about a dozen episodes endlessly re-skinned, and the repetition is
+# invisible from inside any single episode. Tracked, it is larger than a ten-season run.
+
+entries: []

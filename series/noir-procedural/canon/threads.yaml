@@ -1,0 +1,9 @@
+schema_version: 1
+
+# Arc threads. Open fewer than you think you need: a season that opens six and closes two has
+# quietly become a serial, and a serial cannot be heard in any order.
+#
+# `target_close` is what the validator uses to warn you about threads drifting past their
+# planned resolution, which is how shows accumulate debts they never pay.
+
+threads: []

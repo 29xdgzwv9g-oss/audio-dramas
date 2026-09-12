@@ -1,0 +1,62 @@
+schema_version: 1
+
+# The brake on unattended escalation, which is the failure mode that ends generated shows: left
+# alone, a writer raises the stakes every week until the city has burned down in season two and
+# there is nothing left to reset to.
+#
+# Write the boring rules as well as the interesting ones. Tripwires are substrings the validator
+# looks for in an episode's continuity delta; they are a blunt instrument and the continuity
+# stage is the real check, but they catch the obvious violations for free.
+
+invariants:
+  - invariant_id: inv-no-deaths
+    rule: >
+      No member of the main cast dies. Injury, disgrace and disappearance are available and
+      cheaper.
+    kind: never
+    severity: error
+    tripwires:
+      - dies
+      - death of
+      - killed
+      - is dead
+
+  - invariant_id: inv-city-stands
+    rule: >
+      The city is never permanently altered by a week's case. It can be damaged; it cannot be
+      changed. The weekly reset depends on it.
+    kind: never
+    severity: error
+    tripwires:
+      - destroyed
+      - levelled
+      - evacuated
+      - burned down
+
+  - invariant_id: inv-lead-stays
+    rule: The lead never leaves the city, and never retires.
+    kind: never
+    severity: error
+    tripwires:
+      - leaves the city
+      - retires
+      - moves away
+
+  - invariant_id: inv-identity-secret
+    rule: >
+      TBD — the central secret, and the season before which it cannot surface. This is the kind
+      of invariant that makes a long run possible: a generative writer will otherwise spend the
+      show's biggest card in the first season it becomes convenient.
+    kind: not_before
+    until_season: 5
+    severity: error
+    tripwires:
+      - "TBD"
+
+  - invariant_id: inv-no-supernatural
+    rule: >
+      TBD — the world's hard rule about what is and is not possible. Decide it now; the cost of
+      deciding it in season three is every episode before it.
+    kind: always
+    severity: warning
+    tripwires: []

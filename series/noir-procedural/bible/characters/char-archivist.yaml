@@ -1,0 +1,51 @@
+schema_version: 1
+character_id: char-archivist
+name: "The Archivist"
+aliases: []
+role: narrator
+status: active
+performer: ai
+
+# A diegetic narrator: an entity inside the world with a reason to be assembling this record.
+# That buys three things a disembodied voice does not. It can carry a slow arc of its own
+# across ten seasons. Its retrospective stance licenses foreshadowing, because it knows how
+# each case ended. And it can front other stories set in this world without the human
+# performer recording a line, which is what makes the setting expandable rather than one show.
+concept: >
+  TBD. Whatever it is, it should have access to the record and a motive for compiling it.
+flaw: "TBD"
+want: "TBD"
+need: "TBD"
+broken_compass: >
+  TBD. The narrator's blind spot is the most useful long-game tool in the series: what it
+  omits, and when the listener starts noticing the omissions.
+
+transformation_map:
+  "1": "TBD — what the listener learns about why this record exists"
+
+relationships:
+  char-lead: "TBD"
+
+speech:
+  diction: "TBD — third person, past tense, and it already knows the ending"
+  rhythm: "TBD"
+  sentence_length: "TBD"
+  verbal_tics: []
+  signature_phrases: []
+  never_says:
+    - "first person about itself before the season the reveal is planned for"
+    - "the theme, stated outright; theme goes in a character's mouth"
+
+voice:
+  provider: "TBD"
+  voice_id: "TBD"
+  settings: {}
+  notes: >
+    Fix this voice before the first episode and never change it. Consistency across a decade
+    is the main advantage a synthesised narrator has over a human one, and it is forfeited the
+    first time the voice is swapped.
+
+first_appearance: S01E01
+notes: >
+  Never speaks dialogue in a scene. The validator enforces this, because the split between
+  narrator and lead is the decision the whole format rests on.
