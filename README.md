@@ -13,6 +13,11 @@ sincerity, hardboiled compression, moral clarity, no irony armour — and that d
 rather than hoped for. `engine/05-authorial-intent.md` is the taste lock, it outranks any model's
 instincts, and it is injected into every drafting context pack automatically.
 
+## Source of truth
+
+**This repository is the working SoT** for Emerald Harbor (canon + tooling), locked 2026-09-12.
+`noir-procedural` is the pre-tooling archive — do not dual-edit.
+
 ## How it works
 
 Three ideas carry the whole thing.
