@@ -1,16 +1,11 @@
 # Templates
 
-Blank forms. **Copy** into `series/emerald-harbor/…`, then fill. Never turn a template file into story canon.
+`scaffold/*.md.j2` are the live Jinja sources used by `drama new-series` and `drama new-episode`.
+The tooling supplies schema-validated data and framework beat definitions. Editing these files changes
+future scaffolds; it does not rewrite existing episodes. Missing templates fail with a named error.
 
-| Template | Use when |
-| --- | --- |
-| `character-sheet.md` | Series regular (full voice + W/N/L + physical/gear + examples) |
-| `guest-card.md` | One-episode / thin recurring (keep thin) |
-| `city-snapshot.md` | Once per series — 1-page ep01 teach; points to worksheet |
-| `worldbuilding-worksheet.md` | Primary world consistency sheet (~150–200 lines) |
-| `district-card.md` | A case lands in a new district |
-| `location-card.md` | A specific place gets reused |
-| `case-file.md` | Before beats (mystery question + stakes) |
-| `beat-sheet.md` | STC audio beats (one pass) |
-| `season-compact.md` | Start of season / after finale upgrade |
-| `continuity-delta.md` | End of episode — what locked |
+`authoring/*.md` are optional forms for an agent creating or enriching bible documents. They are not
+another episode pipeline. For episodes I use the generated artifacts and `prompts/` stage instructions;
+the authoring beat and continuity forms are reference worksheets, not parallel production records.
+
+I keep canon out of shared templates and place show-specific rules in the series bible.

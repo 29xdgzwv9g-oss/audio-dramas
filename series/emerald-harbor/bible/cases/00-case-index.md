@@ -1,5 +1,7 @@
-# Case Index
+# Case index
 
-| Case ID | Ep | Title | Mystery question | Status |
-| --- | --- | --- | --- | --- |
-| S01E01 | 01 | The Singer's Consent (working) | Which harmless encounter gave enough of her to manufacture consent? | beats |
+| Episode | Working title | Status | Source |
+| --- | --- | --- | --- |
+| S01E01 | Find Midnight | Premise development; prior beats superseded | case-s01e01-find-midnight.md |
+
+The Singer’s Consent is parked under `development/parked/the-singers-consent/` for possible later use.

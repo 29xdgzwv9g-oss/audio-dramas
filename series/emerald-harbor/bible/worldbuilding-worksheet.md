@@ -26,7 +26,7 @@ Mist ontology/limits: **`mist-rules.md` (locked)** — do not rewrite or contrad
 ## 3. Tech & society — identity economy
 - **Ceiling:** Neural personas, AR “Spectrum,” holography, cybernetics, mega-corps — present. Not every citizen is wired; unaugmented life exists.
 - **Verified status:** Elite / institutional identity trust. Major cases bend around corporate counsel and Verified privilege.
-- **Identity crimes (A-plot engine):** Stolen faces, forged personas, overwritten selves, black-market identity goods, people dissolved behind masks. Harbor produces these the way other cities produce dock theft.
+- **Identity crimes (one case family):** Stolen faces, forged personas, overwritten selves, black-market identity goods, people dissolved behind masks. Harbor produces these the way other cities produce dock theft.
 - **Persona projection:** Crafting/inhabiting digital selves that touch meatspace via AR/holo/neural interface. **Paprika / GitS lane — not VTuber-core.** Influencer/VTuber culture may appear as optional guest color only.
 - **Risk language (use carefully):** Identity dissolution, permanence risk, Echo-like fragments — horror flavor, not weekly spell list. Exact research programs parked.
 - **Social strata (stub):** Spire class; Verified professionals; Stacks/immigrant grit; Digitals/refugees; Independents (Mariko’s lane); unaugmented holdouts (Jack’s aesthetic kinship).
@@ -38,7 +38,7 @@ Full rules: `mist-rules.md`.
 Quick AI reminder only:
 - Soft **mannequin** weird — odd, persistent, slightly wrong; never tidy ontology speech.
 - Weather + signal + nerve; perception warp; tech/organic interface; city pressure.
-- Street *mist* folklore vs deep *Mist*; Mist flavors cases — does not replace identity-crime A-plot; no spell/mana system; not a chatty ally.
+- Street *mist* folklore vs deep *Mist*; Mist flavors cases — does not replace crime-and-intrigue A-plot; no spell/mana system; not a chatty ally.
 
 ## 5. District stub list
 Add district cards only when a case needs them (`districts/`). Names below are **mood stubs**, not locked gazetteer.
@@ -79,7 +79,7 @@ Companion products (cute/uncanny bonded pets) = optional later color per mist-ru
 - Primary voices: **Anglo-American pulp-noir** + **Japanese** aesthetic, manners, street texture, names.
 - Blend is treated as normal in-world; origin mysterious — do not explain the crash in a lecture.
 - Do not require French/Italian (or other) accent showcases for AI cast v1.
-- Politics *feeling*: individual liberty / owning your mind and face vs systems that commodify identity. No anti-West / anti-male / “audience must unlearn” framing (`engine/05-authorial-intent.md`).
+- Politics *feeling*: individual liberty / owning your mind and face vs systems that commodify identity. No anti-West / anti-male / “audience must unlearn” framing (`series/emerald-harbor/bible/authorial-intent.md`).
 - Slang (sprinkle, don’t dictionary-dump): Mist-addled; Echoing (persona without owner — soft); Spectrum static; Going Submerged; Chasing Ghosts (Mist diving); Verified; Meatspace. Avoid centering “pixel-face” VTuber pejoratives as series dialect.
 
 ## 9. Themes (max weave)
@@ -95,7 +95,7 @@ Also available: reality vs perception; memory/trauma; body as interface; strateg
 - **Pulp sincerity:** Early-Shadow adventure literacy; Leiber-sharp wit allowed; MCU irony banned (`02-tone-style.md`, authorial intent).
 
 ## 11. Narrative engine reminder
-- Case-of-the-week identity crime + physical legwork + mist pressure.
+- Case-of-the-week crime and intrigue + physical legwork + mist pressure.
 - Mystery question paid by Final Image; ≤2 season crumbs per episode.
 - Heroic throughline: good man under pressure; femme fatale seat stays feminine-glam.
 
@@ -119,7 +119,7 @@ Also available: reality vs perception; memory/trauma; body as interface; strateg
 Before drafting a scene, confirm:
 - [ ] No real-world nation / war / peak labels on-mic
 - [ ] Mist used as pressure/flavor, not spell solution or lecture
-- [ ] Identity crime remains intelligible A-plot
+- [ ] The crime or intrigue remains an intelligible A-plot
 - [ ] Jack stays heroic (flawed ≠ nihilist); analog kit intact
 - [ ] Midnight stays glam feminine; no androgyny rewrite
 - [ ] Katsura / bearer-certificate / war-wound details not invented past cards
@@ -141,7 +141,7 @@ Prefer Fallout-mannequin unease over mythos dumps. One uncanny beat well placed 
 ## Lead cast anchors (pointer only)
 - Jack Rainer — full card `characters/character-001-jack-rainer.md`
 - Mariko / Midnight — full card `characters/character-002-mariko.md`
-- Episode packets carry **thin excerpts**; do not paste entire cards into weekly context (`engine/08-bible-vs-packet.md`).
+- Episode packets carry **thin excerpts**; do not paste entire cards into weekly context (`framework/workflow/bible-and-packets.md`).
 
 ## Doc map
 | Doc | Job |
@@ -150,3 +150,15 @@ Prefer Fallout-mannequin unease over mythos dumps. One uncanny beat well placed 
 | `city-snapshot.md` | 1-page ep01 teach / quick start → points here |
 | `mist-rules.md` | Locked Mist fences |
 | `01-series-premise.md` / `02-tone-style.md` | Logline + tone pointers |
+
+
+## Foundation update
+I use `series-foundation.md` for case scope, viewpoint and certificate policy. I allow murder,
+disappearance, blackmail, fraud, sabotage, protection and espionage as well as identity crime.
+I show useful technology in ordinary life; abuse comes from particular choices and incentives.
+Jack can misjudge a beneficial system. No episode needs to prove that all technology is dangerous.
+
+## Purchased privacy
+I use `bearer-certificates.md`: physical instruments hold wealth and assets without naming their
+human holders. Wealthy clients buy privacy; poorer residents cannot routinely afford equivalent
+services. Instruments leave transaction patterns and vehicles remain physically trackable.

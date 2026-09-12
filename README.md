@@ -3,14 +3,14 @@
 A production system for a long-running audio drama written mostly by AI, and the show it produces.
 
 **Emerald Harbor** is a heroic pulp noir procedural: in a rain-choked megaport where faces can be
-stolen, analog PI Jack Rainer takes the identity cases the Verified world ignores, with dangerous help
+stolen, analog PI Jack Rainer takes the dangerous cases the Verified world ignores, with dangerous help
 from the information broker who calls herself Midnight. Jack narrates in first person and is human-performed; every other voice is
 synthesised. The design target is ten or more seasons of the same cast in the same world, with episodes
-that can be heard in any order.
+that resolve their cases while relationships and season stories accumulate.
 
 The art direction is deliberately counter to contemporary prestige-TV storytelling — early-pulp
 sincerity, hardboiled compression, moral clarity, no irony armour — and that direction is enforced
-rather than hoped for. `engine/05-authorial-intent.md` is the taste lock, it outranks any model's
+rather than hoped for. `series/emerald-harbor/bible/authorial-intent.md` is the taste lock, it outranks any model's
 instincts, and it is injected into every drafting context pack automatically.
 
 ## Source of truth
@@ -89,7 +89,8 @@ episode and stage. `AGENTS.md` describes the review gates and session checkpoint
 
 | Path | Contents |
 | --- | --- |
-| `engine/` | The show's laws: authorial intent, franchise engine, voice lock, episode pipeline, arc layers |
+| `series/emerald-harbor/bible/` | Series foundation, authorial intent, character arcs and world canon |
+| `framework/workflow/` | Shared context, review and production procedures |
 | `packets/` | Dated record of how the show got decided. An archive |
 | `framework/` | The method as data: beat sheets, franchise types, premise taxonomy, narration doctrine, script grammar, review rubric |
 | `prompts/` | One prompt per pipeline stage |

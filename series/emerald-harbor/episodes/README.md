@@ -4,15 +4,15 @@
 
 | Season | Episode | Title | Stage | Standalone | Story Engine | Pairing | Ending Type | Arc Beats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | S01E01 | The Singer's Consent | beated | yes | forbidden_knowledge | char-001-jack-rainer, char-002-mariko | ironic_win |   |
+| 1 | S01E01 | Find Midnight | slotted | no |   |   |   |   |
 
 ## By Stage
 
 | Stage | Count |
 | --- | --- |
-| slotted | 0 |
+| slotted | 1 |
 | premised | 0 |
-| beated | 1 |
+| beated | 0 |
 | outlined | 0 |
 | drafted | 0 |
 | voiced | 0 |
@@ -20,8 +20,3 @@
 | locked | 0 |
 | recorded | 0 |
 | mixed | 0 |
-
-## Season memory
-- Prose authority: `season-01-compact.md` (locked)
-- Tooling mirror: `../arcs/season-01.arc.yaml`
-- Generated board: `season-01.md` (`drama index` — do not hand-edit)

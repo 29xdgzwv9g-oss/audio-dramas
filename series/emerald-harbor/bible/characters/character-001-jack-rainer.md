@@ -13,10 +13,10 @@ secret_names: []
 
 # Character Sheet: Jack Rainer
 
-Series regular. Full bible card for AI consistency. Episode packets use thin excerpts only — see `engine/08-bible-vs-packet.md`.
+Series regular. Full bible card for AI consistency. Episode packets use thin excerpts only — see `framework/workflow/bible-and-packets.md`.
 
 ## Core W/N/L
-- **Concept:** Analog private investigator in Emerald Harbor who takes identity crimes — stolen faces, forged personas, people erased behind masks.
+- **Concept:** Analog private investigator in Emerald Harbor who takes dangerous crimes and private intrigues, including identity crimes.
 - **Public role / cover:** Discredited-but-still-working PI; the man you hire when the Verified world won’t help. Office in the city’s margins (Stacks-adjacent; exact address per episode).
 - **Private wound (LOCKED):** He promised men under his care they would live; some died believing him.
 - **Need (LOCKED):** To allow attachments that are not only duty, protection, or a wrong to fix.
@@ -113,7 +113,7 @@ Growth direction (authorial, not a speech): learn that non-duty attachment is no
   - Human lead VO; first-person narration spine.
   - Wound / Need / Lie as above.
   - Analog signature kit: trench coat, 1911, whiskey, cigarettes, paper notebook.
-  - Identity-crime PI lane.
+  - Crime-and-intrigue PI lane; identity cases remain a specialty.
   - WWI-*textured* unnamed war vet — no real-world war names, dates, or sides on-mic.
   - Heroic lead: flawed, lonely, stubborn — not nihilistic antihero.
   - Mist stress may unlock ornate cadence sparingly (`mist-rules.md`).
@@ -130,7 +130,7 @@ Growth direction (authorial, not a speech): learn that non-duty attachment is no
 
 ## Series function
 - Audience surrogate body in the Harbor: we hear rain, Mist wrongness, and moral cost through him.
-- Weekly procedural engine: identity crime in, analog legwork through, Final Image out.
+- Weekly procedural engine: human case in, fallible analog legwork through, Final Image out.
 - Long-arc pressure: Lie vs Need, with Mariko as the person who makes distance look like cowardice instead of mercy.
 - Contrast engine opposite Mariko: fixed self as armor vs fluid selves as power.
 
@@ -149,3 +149,10 @@ Growth direction (authorial, not a speech): learn that non-duty attachment is no
 - Full contact web (medic, informant, EHPD name) — add when cast.
 - Season want beyond weekly cases.
 - Whether he has ever Mist-dived for a case (allowed as rare crisis — not a weekly toy).
+
+
+## Current foundation
+I write Jack as a cynical idealist and sole active first-person narrator. His analog methods
+can catch what a system misses, but reliable technology can catch what he misses. His distrust
+can cost time, unfairly distance an ally or refuse effective help. Learning discernment does not
+require implants. Jack discovers Mariko works as Midnight at the pilot’s end; later actions can remain unknown to him.

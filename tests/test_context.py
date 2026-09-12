@@ -344,11 +344,11 @@ _ANTI_SLOP_TEXT = """# Anti-Slop Checklist
 
 def _write_engine_docs(repo, *, intent: bool = True, anti_slop: bool = True) -> None:
     if intent:
-        path = repo.root / "engine" / "05-authorial-intent.md"
+        path = repo.bible_dir / "authorial-intent.md"
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(_AUTHORIAL_INTENT_TEXT, encoding="utf-8")
     if anti_slop:
-        path = repo.root / "engine" / "02-anti-slop-checklist.md"
+        path = repo.root / "framework" / "workflow" / "draft-checklist.md"
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(_ANTI_SLOP_TEXT, encoding="utf-8")
 
@@ -430,10 +430,11 @@ def test_anti_slop_checklist_present_for_voice_with_full_text(repo, monkeypatch)
 
 
 @pytest.mark.parametrize("stage", STAGES)
-def test_engine_sections_silently_absent_when_engine_dir_missing(repo, monkeypatch, stage):
+def test_optional_documents_absent_when_files_missing(repo, monkeypatch, stage):
     _make_episode(repo, "S01E01")
     _install_fake_script(monkeypatch, _two_scene_script())
-    assert not (repo.root / "engine").exists()
+    (repo.root / "framework" / "workflow" / "draft-checklist.md").unlink()
+    assert not (repo.bible_dir / "authorial-intent.md").exists()
 
     kwargs = {"scene": 1} if stage == "draft" else {}
     pack = build_pack(repo, "S01E01", stage, **kwargs)
@@ -441,3 +442,19 @@ def test_engine_sections_silently_absent_when_engine_dir_missing(repo, monkeypat
     names = [s.name for s in pack.sections]
     assert "Authorial Intent" not in names
     assert "Anti-Slop Checklist" not in names
+
+
+def test_series_foundation_reaches_writing_pack(repo):
+    _make_episode(repo, 'S01E01')
+    text = '# Foundation\nMurder and intrigue; the secondary viewpoint is deferred.\n'
+    (repo.bible_dir / 'series-foundation.md').write_text(text)
+    pack = build_pack(repo, 'S01E01', 'premise')
+    assert next(s.body for s in pack.sections if s.name == 'Series Foundation') == text
+
+
+def test_bearer_rules_reach_writing_pack(repo):
+    _make_episode(repo, 'S01E01')
+    text = '# Bearer rules\nOwnership privacy does not prevent physical tracking.\n'
+    (repo.bible_dir / 'bearer-certificates.md').write_text(text)
+    pack = build_pack(repo, 'S01E01', 'premise')
+    assert next(s.body for s in pack.sections if s.name == 'Bearer Certificates') == text

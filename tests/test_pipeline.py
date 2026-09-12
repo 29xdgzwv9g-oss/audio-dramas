@@ -221,6 +221,7 @@ _BEATS_B = {
 @pytest.fixture
 def pipeline_repo(tmp_path: Path) -> SeriesRepo:
     shutil.copytree(_FRAMEWORK_SRC, tmp_path / "framework")
+    shutil.copytree(_FRAMEWORK_SRC.parent / "templates", tmp_path / "templates")
     series_dir = tmp_path / "series" / "pipeline-series"
 
     def dump(path: Path, data: dict) -> None:
@@ -452,3 +453,4 @@ def test_first_person_lead_narration_reaches_the_human_record(pipeline_repo: Ser
     narration = [ln for ln in lines if ln["kind"] == "narration"]
     assert narration and all(ln["performer"] == "human" for ln in narration)
     assert all(ln["speaker"] == "char-mara" for ln in narration)
+

@@ -34,8 +34,7 @@ _RECENT_EPISODES = 3
 
 #: Stages that must see the creator's taste lock. Continuity does not draft prose.
 _AUTHORIAL_INTENT_STAGES = frozenset({"premise", "beats", "scenes", "draft", "voice"})
-_AUTHORIAL_INTENT_DOC = "engine/05-authorial-intent.md"
-_ANTI_SLOP_CHECKLIST_DOC = "engine/02-anti-slop-checklist.md"
+_ANTI_SLOP_CHECKLIST_DOC = "framework/workflow/draft-checklist.md"
 
 
 @dataclass(frozen=True)
@@ -273,7 +272,7 @@ def _continuity_delta_shape(delta: ContinuityDelta) -> str:
 def _read_repo_doc(repo: SeriesRepo, relative: str) -> str | None:
     """A path under `repo.root`; `None` when it is not there yet.
 
-    `engine/` is owned by a separate process and may not exist at all, so every
+    Optional authoring documents may not exist for a new series, so every
     caller of this must treat absence as ordinary, not as an error.
     """
     path = repo.root / relative
@@ -281,7 +280,8 @@ def _read_repo_doc(repo: SeriesRepo, relative: str) -> str | None:
 
 
 def _authorial_intent_section(repo: SeriesRepo) -> Section | None:
-    text = _read_repo_doc(repo, _AUTHORIAL_INTENT_DOC)
+    path = repo.bible_dir / "authorial-intent.md"
+    text = path.read_text(encoding="utf-8") if path.exists() else None
     if text is None:
         return None
     lead_in = (
@@ -645,7 +645,7 @@ def build_pack(
             sections.append(Section("Invariants", "\n".join(
                 f"- {inv.invariant_id}: {inv.rule}" for inv in invariants
             )))
-        for filename, title in (("mist-rules.md", "Mist Rules"), ("city-snapshot.md", "City Snapshot")):
+        for filename, title in (("series-foundation.md", "Series Foundation"), ("bearer-certificates.md", "Bearer Certificates"), ("mist-rules.md", "Mist Rules"), ("city-snapshot.md", "City Snapshot")):
             path = repo.bible_dir / filename
             if path.exists():
                 sections.append(Section(title, path.read_text(encoding="utf-8")))

@@ -1,29 +1,3 @@
 schema_version: 1
-
-# What has already been used. Written by `drama ledger <episode-id>`; read by `drama suggest` when
-# choosing the next premise. The engine, pairing and ending triple may never repeat; engine, escalation,
-# ending and cold-open shape may not repeat consecutively; pairings have a two-episode cooldown.
-#
-# This file is the anti-repetition guarantee, and it is the control the manual workflow had no
-# equivalent for. Untracked, the effective premise space of a fixed-cast show is about a dozen episodes
-# endlessly re-skinned, and the sameness is invisible from inside any single episode.
-
-entries:
-  - episode_id: S01E01
-    title: "The Singer's Consent"
-    logline: >
-      A nightclub singer hires Jack when nearby businesses receive extortion calls in her speaking
-      voice; a bargain with Midnight buys the original recording, but proving what she actually said
-      is only half the job.
-    cell:
-      story_engine: forbidden_knowledge
-      cold_open_shape: crime_in_progress
-      pairing: [char-001-jack-rainer, char-002-mariko]
-      primary_location: loc-hired-studio
-      escalation_shape: unravelling
-      theme_facet: "consent and the boundary of what was actually said"
-      ending_type: ironic_win
-    motifs:
-      - "the mannequin nearer the glass than he remembers"
-      - "paper that does not rewrite itself"
-    gags: []
+# The former pilot cell is parked with its development package, not consumed by an active episode.
+entries: []

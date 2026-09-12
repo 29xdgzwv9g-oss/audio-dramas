@@ -7,7 +7,7 @@
 | Field | Value |
 | --- | --- |
 | Title | Emerald Harbor |
-| Logline | In Emerald Harbor, a rain-choked megaport where faces can be stolen, analog PI Jack Rainer takes the identity cases the Verified world ignores, with dangerous help from the glamorous information broker who calls herself Midnight. |
+| Logline | In Emerald Harbor, a rain-choked megaport where faces can be stolen, analog PI Jack Rainer takes the dangerous cases the Verified world ignores, with dangerous help from the glamorous information broker who calls herself Midnight. |
 | Theme | Who owns a self? |
 | Franchise Type | blank_of_the_week |
 
@@ -19,9 +19,9 @@
 
 ## Reset Contract
 
-**Persists:** who knows that Midnight is Mariko, debts owed between Jack and Mariko, the longer case Jack is assembling against identity traffickers, anything recorded as a permanent change in a continuity delta
+**Persists:** Jack learns Mariko works as Midnight in the pilot; that knowledge persists afterward, earned trust, resentment, debts and changed relationships between Jack and Mariko, the longer case Jack is assembling against identity traffickers, anything recorded as a permanent change in a continuity delta
 
-**Resets:** the week's case, closed or abandoned by the Final Image, Jack's solitude, Jack's finances, always precarious, never resolved, guest characters, who leave unless promoted to recurring
+**Resets:** the week's case, closed or abandoned by the Final Image, guest characters, who leave unless promoted to recurring
 
 ## Indexes
 

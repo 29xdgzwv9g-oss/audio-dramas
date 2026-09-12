@@ -4,8 +4,9 @@ revised_after_season: 0
 seasons_to_land: 2
 steps:
   - {order: 1, season_offset: 0, description: "Bring the recovery apparatus's owner into the open."}
-  - {order: 2, season_offset: 1, description: "The certificate and the apparatus prove to be the same lever."}
+  - {order: 2, season_offset: 1, description: "Mariko chooses freely offered attachment over control; the certificate provides wealth and private asset ownership, while its final payoff remains unscheduled."}
   - {order: 3, season_offset: 1, description: "Jack chooses reliance over distance where it costs him most; Mariko is seen and survives it."}
-required_threads: [thr-recovery-apparatus, thr-bearer-certificate, thr-midnight-identity]
-abandonable_threads: [thr-jack-longer-case]
+required_threads: [thr-recovery-apparatus, thr-mariko-private-agenda]
+abandonable_threads: [thr-jack-longer-case, thr-bearer-certificate]
 final_image: "Jack not alone, in the same office, in the same rain."
+

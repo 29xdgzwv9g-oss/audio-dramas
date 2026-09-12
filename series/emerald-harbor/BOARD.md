@@ -4,4 +4,4 @@
 
 | Episode | Title | Stage | Next Action | Command |
 | --- | --- | --- | --- | --- |
-| S01E01 | The Singer's Consent | beated | board the scenes | drama context S01E01 --stage scenes |
+| S01E01 | Find Midnight | slotted | write the premise | drama context S01E01 --stage premise |

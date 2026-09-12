@@ -31,7 +31,7 @@ Can Jack and Mariko defeat those who trade in human identities without making ow
 | Who | Season want |
 | --- | --- |
 | Jack | Assemble a provable case against the corporate operation profiting from identity crimes and **stop its current operation**. |
-| Mariko | Preserve Jack as an **independent** investigator she can still work with — even when binding him would make the certificate hunt easier. (Locked agenda prize remains the blank bearer certificate; S1 must not complete it.) |
+| Mariko | Preserve Jack as an **independent** investigator she can still work with — even when binding him would make the certificate hunt easier. (Locked agenda prize remains the fortune-bearing certificate (wealth and private asset ownership; see bible/bearer-certificates.md); S1 must not complete it.) |
 
 ## Lie facets under pressure
 Applications of locked lies — not replacements.
@@ -57,8 +57,15 @@ Jack secures a concrete defeat of the **season** identity operation; Mariko acce
 ## Episodes at a glance
 | Ep | Case title | Mystery question (short) | Status |
 | --- | --- | --- | --- |
-| 01 | The Singer's Consent (working) | Harmless encounter → manufactured consent? | beats |
+| 01 | Find Midnight (working) | Who is Mariko actually asking Jack to save? | premise development |
 
 ## Parked (NOT canon — see proposals packet)
 - Innocent-girl last-second save as finale shape
 - Mariko fallen/estranged high family; young kin as hinge/finale landmine
+
+
+## Opening revision
+I begin with Mariko’s deceptive commission and the Midnight reveal in episode one. Purchased privacy
+and help obtained through deception introduce the season’s ownership theme. The former singer
+pilot is parked; its approvals do not transfer. The revised season opening needs review alongside
+the completed replacement premise; later recovery-apparatus beats remain the working plan.

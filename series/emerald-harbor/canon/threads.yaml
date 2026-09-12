@@ -8,22 +8,20 @@ threads:
       A rescue and recovery operation that genuinely restores broken lives, then converts
       gratitude and contractual debt into obedience. Its lie: if we gave your life back, you owe
       us its use.
-    opened_in: S01E01
     target_close: "1"
   - thread_id: thr-bearer-certificate
-    title: "Mariko's blank bearer certificate"
+    title: "Mariko's physical bearer certificate"
     scope: series
     status: open
-    summary: "Mariko's locked agenda prize. Not acquired in season one."
-    target_close: "4"
-  - thread_id: thr-midnight-identity
-    title: "Midnight and Mariko are the same woman"
+    summary: "Mariko seeks a physical bearer fortune that can finance private asset ownership and independence. Tracking remains possible. No target acquisition in season one; payoff unscheduled."
+  - thread_id: thr-mariko-private-agenda
+    title: "Mariko's undisclosed actions"
     scope: series
     status: dormant
-    summary: "Unrevealed to Jack. Gated behind approval."
+    summary: "The pilot reveals her Midnight persona to Jack through her deceptive commission; later secrets concern specific withheld actions."
   - thread_id: thr-jack-longer-case
     title: "Jack's longer case against identity traffickers"
     scope: series
     status: advancing
     summary: "The private hunt Jack assembles case by case."
-    opened_in: S01E01
+

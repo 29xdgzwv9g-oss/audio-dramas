@@ -59,3 +59,15 @@ Rain on different surfaces, foghorns, tram/rail hum, neon buzz, distant harbor c
 - Why the Anglo-Japanese crash happened
 
 → Expand on [`worldbuilding-worksheet.md`](worldbuilding-worksheet.md).
+
+
+## Foundation update
+I use `series-foundation.md` for case scope, viewpoint and certificate policy. I allow murder,
+disappearance, blackmail, fraud, sabotage, protection and espionage as well as identity crime.
+I show useful technology in ordinary life; abuse comes from particular choices and incentives.
+Jack can misjudge a beneficial system. No episode needs to prove that all technology is dangerous.
+
+## Purchased privacy
+I use `bearer-certificates.md`: physical instruments hold wealth and assets without naming their
+human holders. Wealthy clients buy privacy; poorer residents cannot routinely afford equivalent
+services. Instruments leave transaction patterns and vehicles remain physically trackable.
