@@ -1,6 +1,7 @@
 # S01E01 — Find Midnight
 
-I use `episodes/S01E01/10-premise.md` (relative to the series root) as the active premise document.
-The case begins with Mariko’s deceptive commission, resolves a real captive’s rescue and reveals
-her Midnight persona to Jack by the finale. Mechanics are under development; this is not a beat lock.
-The former singer case is parked in `development/parked/the-singers-consent/`, with no episode slot.
+**Status:** premise + beats **proposed** (not locked). See `episodes/S01E01/10-premise.md` and `20-beats.md`.
+
+Mystery (working): Who is Midnight to the client — and can Jack save the captive before the lie finishes its work?
+
+Captive (working): Ren Hale. Holder (working): Cole Reeves’ crew. Prize: fortune-bearing bearer certificate (no S1 acquisition). Reveal: Mariko is Midnight by fair clues at finale.

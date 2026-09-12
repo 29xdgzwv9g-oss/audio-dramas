@@ -1,0 +1,8 @@
+schema_version: 1
+location_id: loc-rain-pier
+name: "Private rain pier"
+district: waterfront
+status: active
+audio_id: "Water slap, mooring lines, idling boat, distant foghorn"
+notes: >
+  Certificate courier's move window. Same clock as the warehouse threat.

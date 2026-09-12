@@ -47,7 +47,7 @@ Jack secures a concrete defeat of the **season** identity operation; Mariko acce
 ## Crumb ledger
 | Ep | Crumb spent | Resulting lock |
 | --- | --- | --- |
-| 01 | Recovery-service offer retained (identity-use terms; unnamed) | Season antagonist silhouette planted |
+| 01 | Name-free recovery-service flyer/phrase via Ren/Reeves orbit (unnamed corp) | Season antagonist silhouette planted |
 | 02 |  |  |
 | 03 |  |  |
 | 04 |  |  |

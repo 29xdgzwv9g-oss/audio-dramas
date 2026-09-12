@@ -1,0 +1,8 @@
+schema_version: 1
+location_id: loc-broker-lounge
+name: "Quiet broker lounge"
+district: midtown
+status: active
+audio_id: "Soft synth, ice, low voices, door that seals out street rain"
+notes: >
+  Place people talk about Midnight and bearer moves without shouting. Jack is visible heat here.
