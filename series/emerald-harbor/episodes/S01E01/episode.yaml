@@ -1,0 +1,78 @@
+schema_version: 1
+episode_id: S01E01
+season: 1
+episode: 1
+title: "The Singer's Consent"
+stage: beated
+logline: >
+  A nightclub singer hires Jack Rainer when nearby businesses receive extortion calls in her speaking
+  voice. A bargain with Midnight buys him access to the original recording, but proving what she
+  actually said is only half the job.
+
+# Standalone: relies on nothing established this season and restores the reset by the Final Image.
+# The recovery-service offer is a crumb, not a dependency.
+standalone: true
+arc_beats: []
+threads: [thr-recovery-apparatus, thr-jack-longer-case]
+
+cell:
+  story_engine: forbidden_knowledge
+  cold_open_shape: crime_in_progress
+  pairing: [char-001-jack-rainer, char-002-mariko]
+  primary_location: loc-hired-studio
+  escalation_shape: unravelling
+  theme_facet: "consent and the boundary of what was actually said"
+  ending_type: ironic_win
+
+cast:
+  - {character_id: char-001-jack-rainer, speaking: true, performer: ai}
+  - {character_id: char-002-mariko, speaking: true, performer: ai}
+
+locations: [loc-jack-office, loc-nightclub, loc-hired-studio, loc-shuttered-shop, loc-harbor-street]
+
+storylines:
+  - letter: A
+    dna:
+      hero: "Jack Rainer"
+      goal: "Establish the boundary of what the singer actually said, before a proprietor takes her name to the law."
+      obstacle: "The voice is genuinely hers, and the evidence sits in someone else's custody."
+      stakes: "The singer's livelihood and name, and Jack's standing as the man who can prove things."
+    cast: [char-001-jack-rainer, char-002-mariko]
+    beats:
+      opening_image: "A recorded woman's voice demands payment while the shutter comes down over it."
+      theme_stated: "The singer states exactly what she agreed to record, and Jack writes the limit under her name."
+      set_up: "Her working life in bookings and rehearsal times; a hired studio and a publicity contractor as ordinary parts of it."
+      catalyst: "A second proprietor brings a fresh demand and a deadline, and threatens to take her name to the authorities."
+      debate: "Jack tests whether recognition alone proves anything, and finds it does not."
+      break_into_2: "He takes Midnight's bargain to get the reel."
+      b_story: "Midnight makes presence part of the price; Jack refuses authority over anyone else's recording."
+      fun_and_games: "Working the session against the contractor's smooth claim, recording his wording rather than accepting it."
+      midpoint: "The voice is genuine and the consent is false: real words rearranged, the restriction removed."
+      bad_guys_close_in: "The assembler has more of her than one session, and the deadline is still running."
+      all_is_lost: "What proves her innocent also proves how little of her own voice she controls."
+      dark_night_of_the_soul: "Jack sits with having been able to prove only a boundary, not a wrong."
+      break_into_3: "Midnight's own terms show him the argument: prove the limit, not the crime."
+      finale: "He establishes what she did not say, and the collection collapses."
+      final_image: "The office as it was, the offer in his pocket, the rain unchanged."
+  - letter: B
+    dna:
+      hero: "Midnight"
+      goal: "Take possession of the reel, including the unrelated material she was hired to retrieve."
+      obstacle: "Jack needs the same object and will not concede authority over what is not his to hear."
+      stakes: "A working relationship with the one investigator she would rather keep independent."
+    cast: [char-002-mariko, char-001-jack-rainer]
+    beats:
+      opening_image: "Midnight already negotiating when Jack arrives; she was here first."
+      catalyst: "She spends a favour she cannot comfortably afford."
+      break_into_2: "She lets him take the job knowing what it will cost her timeline."
+      midpoint: "Her literacy in forged personas is what makes the edit legible at all."
+      all_is_lost: "Helping him has cost her the clean version of her own errand."
+      break_into_3: "She states her terms without softening them, and the plainness is the gift."
+      final_image: "Gone, and owed to."
+
+runtime_target_minutes: 24
+approvals:
+  - {stage: premised, by: "Christopher", at: "2026-09-08T00:00:00+00:00", note: "Case seed locked 1C 2E 3B 4A 5D 6A 7A"}
+notes: >
+  Beat sheet promoted from a ChatGPT draft on 2026-09-08 and preserved at 20-beats.md. Guest singer
+  name is not locked. Next stage is the scene outline.

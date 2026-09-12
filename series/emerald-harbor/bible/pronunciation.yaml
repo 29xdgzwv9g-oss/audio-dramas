@@ -1,0 +1,16 @@
+schema_version: 1
+
+# Every proper noun that appears in a script must have an entry. Over ten seasons a name pronounced
+# two ways is a continuity error listeners notice faster than a plot hole, and it cannot be fixed
+# afterwards without re-rendering every episode that used it.
+
+entries:
+  Rainer: "RAY-ner"
+  Jack: "JAK"
+  Mariko: "MAH-ree-koh"
+  Midnight: "MID-nite"
+  Katsura: "kaht-SOO-rah"
+  Harbor: "HAR-ber"
+  Spectrum: "SPEK-trum"
+  Verified: "VEH-rih-fyed"
+  Stacks: "STAKS"

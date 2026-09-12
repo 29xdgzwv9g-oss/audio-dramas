@@ -1,0 +1,14 @@
+schema_version: 1
+location_id: loc-hired-studio
+name: "The Hired Studio"
+type: interior
+status: active
+description: >
+  A small publicity recording room let by the hour. Dead acoustic, cooling equipment.
+story_use: >
+  Where recordings are made and therefore where they can be cut. The natural home of an identity-crime procedural.
+# In audio a location is its sound bed. Rotating locations rotates the bed, which is what makes
+# episodes sound different rather than merely read differently.
+sound_bed: >
+  cooling equipment hum, reel transport, dead room, a door that seals
+first_appearance: S01E01

@@ -1,9 +1,0 @@
-schema_version: 1
-
-# Every proper noun that appears in a script must have an entry here. Over ten seasons a name
-# pronounced two ways is a continuity error listeners notice faster than a plot hole, and it is
-# not fixable after the fact without re-rendering every episode that used it.
-#
-# Keys are the spelling used in scripts; values are how the synthesiser should say them. Use
-# whatever notation your provider accepts — a respelling is usually clearer than IPA.
-entries: {}

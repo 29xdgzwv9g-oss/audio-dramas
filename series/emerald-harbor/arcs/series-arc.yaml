@@ -1,0 +1,24 @@
+schema_version: 1
+title: "Emerald Harbor"
+premise: "One honest man against a system that sells faces."
+theme: "Who owns a self?"
+planned_seasons: 10
+beats:
+  - {beat_id: opening_image, description: "Jack analog and alone in a city that trades in faces.", target_season: 1, status: planned}
+  - {beat_id: theme_stated, description: "Who owns a self?", target_season: 1, status: planned}
+  - {beat_id: set_up, description: "The Harbor, the identity economy, Midnight.", target_season: 1, status: planned}
+  - {beat_id: catalyst, description: "TBD - the wound that makes the whole run necessary.", target_season: 1, status: planned}
+  - {beat_id: debate, description: "TBD", target_season: 2, status: planned}
+  - {beat_id: break_into_2, description: "TBD", target_season: 3, status: planned}
+  - {beat_id: b_story, description: "Jack and Mariko: partnership without ownership.", target_season: 3, status: planned}
+  - {beat_id: fun_and_games, description: "TBD", target_season: 5, status: planned}
+  - {beat_id: midpoint, description: "TBD", target_season: 5, status: planned}
+  - {beat_id: bad_guys_close_in, description: "TBD", target_season: 7, status: planned}
+  - {beat_id: all_is_lost, description: "TBD", target_season: 8, status: planned}
+  - {beat_id: dark_night_of_the_soul, description: "TBD", target_season: 9, status: planned}
+  - {beat_id: break_into_3, description: "TBD", target_season: 9, status: planned}
+  - {beat_id: finale, description: "TBD", target_season: 10, status: planned}
+  - {beat_id: final_image, description: "TBD", target_season: 10, status: planned}
+flaw_erosion_plan:
+  "1": "Distance-as-mercy is tested by needing help he did not ask for."
+  "2": "TBD"

@@ -1,0 +1,11 @@
+schema_version: 1
+revised_at: "2026-09-12"
+revised_after_season: 0
+seasons_to_land: 2
+steps:
+  - {order: 1, season_offset: 0, description: "Bring the recovery apparatus's owner into the open."}
+  - {order: 2, season_offset: 1, description: "The certificate and the apparatus prove to be the same lever."}
+  - {order: 3, season_offset: 1, description: "Jack chooses reliance over distance where it costs him most; Mariko is seen and survives it."}
+required_threads: [thr-recovery-apparatus, thr-bearer-certificate, thr-midnight-identity]
+abandonable_threads: [thr-jack-longer-case]
+final_image: "Jack not alone, in the same office, in the same rain."

@@ -1,0 +1,29 @@
+schema_version: 1
+threads:
+  - thread_id: thr-recovery-apparatus
+    title: "The corporate recovery apparatus"
+    scope: series
+    status: open
+    summary: >
+      A rescue and recovery operation that genuinely restores broken lives, then converts
+      gratitude and contractual debt into obedience. Its lie: if we gave your life back, you owe
+      us its use.
+    opened_in: S01E01
+    target_close: "1"
+  - thread_id: thr-bearer-certificate
+    title: "Mariko's blank bearer certificate"
+    scope: series
+    status: open
+    summary: "Mariko's locked agenda prize. Not acquired in season one."
+    target_close: "4"
+  - thread_id: thr-midnight-identity
+    title: "Midnight and Mariko are the same woman"
+    scope: series
+    status: dormant
+    summary: "Unrevealed to Jack. Gated behind approval."
+  - thread_id: thr-jack-longer-case
+    title: "Jack's longer case against identity traffickers"
+    scope: series
+    status: advancing
+    summary: "The private hunt Jack assembles case by case."
+    opened_in: S01E01
