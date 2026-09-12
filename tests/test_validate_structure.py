@@ -8,6 +8,7 @@ from dramakit.loader import DELTA_FILE, EPISODE_META_FILE
 from dramakit.schemas import (
     CastEntry,
     ChangeBudget,
+    ChangeCategory,
     CharacterChange,
     ContinuityDelta,
     Episode,
@@ -498,7 +499,17 @@ def test_change_budget_not_applicable_within_single_episode(repo):
 
 
 def test_change_budget_uses_season_arc_budget_when_present(repo):
-    arc = SeasonArc(season=1, episode_count=4, change_budget=ChangeBudget(relationship_changes=0, permanent_world_changes=0, character_deaths=0, new_recurring_characters=0))
+    arc = SeasonArc(
+        season=1,
+        episode_count=4,
+        change_budget=ChangeBudget(
+            relationship_changes=0,
+            status_changes=0,
+            permanent_world_changes=0,
+            character_deaths=0,
+            new_recurring_characters=0,
+        ),
+    )
     write_yaml(repo.season_arc_path(1), arc)
     write_episode(repo, Episode(episode_id="S01E01", season=1, episode=1))
     write_delta(
@@ -510,3 +521,38 @@ def test_change_budget_uses_season_arc_budget_when_present(repo):
     )
     findings = list(change_budget(make_series_ctx(repo)))
     assert any(f.rule == "change_budget" and f.severity is Severity.ERROR for f in findings)
+
+
+def test_change_budget_does_not_let_one_category_pay_for_another(repo):
+    """A death must not pass because the relationship allowance was unspent."""
+    arc = SeasonArc(
+        season=1,
+        episode_count=4,
+        change_budget=ChangeBudget(
+            relationship_changes=3,
+            status_changes=3,
+            permanent_world_changes=3,
+            character_deaths=0,
+            new_recurring_characters=0,
+        ),
+    )
+    write_yaml(repo.season_arc_path(1), arc)
+    write_episode(repo, Episode(episode_id="S01E01", season=1, episode=1))
+    write_delta(
+        repo,
+        ContinuityDelta(
+            episode_id="S01E01",
+            character_changes=[
+                CharacterChange(
+                    character_id="char-vidal",
+                    change="killed offscreen",
+                    permanent=True,
+                    category=ChangeCategory.DEATH,
+                )
+            ],
+        ),
+    )
+
+    findings = list(change_budget(make_series_ctx(repo)))
+    assert [f.severity for f in findings] == [Severity.ERROR]
+    assert "death" in findings[0].message

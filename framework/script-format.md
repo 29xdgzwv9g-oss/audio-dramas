@@ -80,7 +80,7 @@ SILENCE: 1200
 | `<CHARACTER NAME>` | dialogue | resolved from the character file | Must resolve to a character in `@cast`. |
 | `SFX` | sfx | — | A discrete sound event. |
 | `MUSIC` | music | — | A music cue. Include an out as well as an in. |
-| `AMBIENCE` | ambience | — | A sustained bed. Persists until replaced or the scene ends. |
+| `AMBIENCE` | ambience | — | A sustained bed, which plays until another `AMBIENCE` line replaces it or the scene ends. Always carries content; there is no bare `AMBIENCE:` meaning "keep going", because a bed continues by default. |
 | `SILENCE` | silence | — | A deliberate pause, in milliseconds. |
 
 Character tags are upper-case display names, mapped to ids through each character file's `name` and

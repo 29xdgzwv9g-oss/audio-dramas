@@ -29,9 +29,11 @@ disagree, the script is canon and the delta records the script.
   never do it.
 - **`threads_opened` / `advanced` / `closed`** — thread ids only, all of which must already exist in
   `canon/threads.yaml`. If the episode opened something genuinely new, add the thread there first.
-- **`character_changes`** — per character, what changed and whether it is permanent. Be strict about
-  `permanent`. Permanent changes come out of the season's change budget and the validator enforces the
-  cap; that cap is the brake that stops the premise being spent by the second season.
+- **`character_changes`** — per character: what changed, whether it is `permanent`, and its
+  `category` (`relationship`, `status`, `world` or `death`). Be strict about `permanent`, and get the
+  category right, because each one is capped separately. A season cannot pay for a death out of an
+  unspent relationship allowance, which is the point: that cap is the brake that stops the premise
+  being spent by the second season.
 - **`motifs_used` / `gags_used`** — images, phrases, runners. This is what stops the show reusing the
   same three images for a decade.
 - **`new_recurring_characters`** — anyone introduced who is meant to come back. Also budgeted.

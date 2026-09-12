@@ -9,7 +9,7 @@ from __future__ import annotations
 from collections.abc import Iterable
 from typing import TYPE_CHECKING
 
-from dramakit.schemas import GATED_STAGES, Severity, Stage
+from dramakit.schemas import GATED_STAGES, ChangeCategory, Severity, Stage
 
 from . import Finding
 
@@ -301,19 +301,24 @@ def change_budget(ctx: "RuleContext") -> Iterable[Finding]:
             for e in ctx.repo.episodes(season=season)
         ]
         deltas = [d for d in deltas if d is not None]
-        permanent_total = sum(d.permanent_change_count() for d in deltas)
-        permanent_cap = (
-            budget.relationship_changes + budget.permanent_world_changes + budget.character_deaths
-        )
-        if permanent_total > permanent_cap:
-            yield Finding(
-                rule=change_budget.__name__,
-                severity=Severity.ERROR,
-                message=(
-                    f"season {season} logged {permanent_total} permanent character changes "
-                    f"against a budget of {permanent_cap}"
-                ),
-            )
+        # Each category is capped separately. Checking the sum against a combined cap would let
+        # an unspent relationship allowance pay for a death, and character_deaths is usually 0.
+        spent: dict[ChangeCategory, int] = {}
+        for delta in deltas:
+            for category, count in delta.permanent_changes_by_category().items():
+                spent[category] = spent.get(category, 0) + count
+        for category in ChangeCategory:
+            used = spent.get(category, 0)
+            cap = budget.cap_for(category)
+            if used > cap:
+                yield Finding(
+                    rule=change_budget.__name__,
+                    severity=Severity.ERROR,
+                    message=(
+                        f"season {season} logged {used} permanent {category.value} change(s) "
+                        f"against a budget of {cap}"
+                    ),
+                )
         recurring_total = sum(len(d.new_recurring_characters) for d in deltas)
         if recurring_total > budget.new_recurring_characters:
             yield Finding(

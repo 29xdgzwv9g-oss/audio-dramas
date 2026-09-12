@@ -91,8 +91,11 @@ reset_contract:
     - "guest characters, who leave unless promoted to recurring"
     - "the lead's financial position, always precarious, never resolved"
 
+# Each category is capped separately, so an unspent relationship allowance cannot pay for a
+# death. Spend it deliberately at the Break into 2 and All Is Lost beats.
 default_change_budget:
   relationship_changes: 2
+  status_changes: 2
   new_recurring_characters: 1
   permanent_world_changes: 1
   character_deaths: 0

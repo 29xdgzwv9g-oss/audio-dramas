@@ -33,6 +33,7 @@ from .character import (
 )
 from .enums import (
     GATED_STAGES,
+    ChangeCategory,
     CharacterRole,
     CueKind,
     EndingType,
@@ -80,6 +81,7 @@ __all__ = [
     "Band",
     "CastEntry",
     "ChangeBudget",
+    "ChangeCategory",
     "Character",
     "CharacterChange",
     "CharacterRole",

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
-from .enums import FranchiseType, LineKind
+from .enums import ChangeCategory, FranchiseType, LineKind
 
 
 class Band(BaseModel):
@@ -134,9 +134,19 @@ class ChangeBudget(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     relationship_changes: int = 2
+    #: Changes to a character's job, standing or circumstances.
+    status_changes: int = 2
     new_recurring_characters: int = 1
     permanent_world_changes: int = 1
     character_deaths: int = 0
+
+    def cap_for(self, category: ChangeCategory) -> int:
+        return {
+            ChangeCategory.RELATIONSHIP: self.relationship_changes,
+            ChangeCategory.STATUS: self.status_changes,
+            ChangeCategory.WORLD: self.permanent_world_changes,
+            ChangeCategory.DEATH: self.character_deaths,
+        }[category]
 
 
 class WordsPerMinute(BaseModel):

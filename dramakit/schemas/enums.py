@@ -142,6 +142,21 @@ class Severity(str, Enum):
     WARNING = "warning"
 
 
+class ChangeCategory(str, Enum):
+    """What kind of permanent change a continuity delta recorded.
+
+    The change budget caps each category separately. Without the category the budgets can
+    only be checked as a lump sum, which lets an overspend in one kind be absorbed by an
+    unspent allowance in another — and `character_deaths: 0` stops meaning anything.
+    """
+
+    RELATIONSHIP = "relationship"
+    #: A character's job, standing or circumstances.
+    STATUS = "status"
+    WORLD = "world"
+    DEATH = "death"
+
+
 class TimeOfDay(str, Enum):
     DAWN = "dawn"
     MORNING = "morning"

@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
-from .enums import InvariantKind, Severity
+from .enums import ChangeCategory, InvariantKind, Severity
 from .episode import LedgerCell
 
 
@@ -70,6 +70,7 @@ class CharacterChange(BaseModel):
     character_id: str
     change: str
     permanent: bool = False
+    category: ChangeCategory = ChangeCategory.STATUS
 
 
 class ContinuityDelta(BaseModel):
@@ -97,6 +98,13 @@ class ContinuityDelta(BaseModel):
 
     def permanent_change_count(self) -> int:
         return sum(1 for c in self.character_changes if c.permanent)
+
+    def permanent_changes_by_category(self) -> dict[ChangeCategory, int]:
+        counts: dict[ChangeCategory, int] = {}
+        for change in self.character_changes:
+            if change.permanent:
+                counts[change.category] = counts.get(change.category, 0) + 1
+        return counts
 
 
 class LedgerEntry(BaseModel):
