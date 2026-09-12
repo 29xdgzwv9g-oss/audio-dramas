@@ -309,3 +309,123 @@ def test_premise_stage_has_no_recent_episodes_section(repo):
     _make_episode(repo, "S01E01")
     pack = build_pack(repo, "S01E01", "premise")
     assert "Recent Episodes" not in [s.name for s in pack.sections]
+
+
+# ------------------------------------------------------------------------ engine/ documents
+
+_AUTHORIAL_INTENT_TEXT = """# Authorial Intent
+
+Line one of the taste lock.
+Line two, with a specific instruction the model must not paraphrase away.
+
+- bullet one
+- bullet two, the last line of the file.
+"""
+
+_ANTI_SLOP_TEXT = """# Anti-Slop Checklist
+
+- no throat-clearing openers
+- no unearned em-dashes
+- the final rule, verbatim.
+"""
+
+
+def _write_engine_docs(repo, *, intent: bool = True, anti_slop: bool = True) -> None:
+    if intent:
+        path = repo.root / "engine" / "05-authorial-intent.md"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(_AUTHORIAL_INTENT_TEXT, encoding="utf-8")
+    if anti_slop:
+        path = repo.root / "engine" / "02-anti-slop-checklist.md"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(_ANTI_SLOP_TEXT, encoding="utf-8")
+
+
+@pytest.mark.parametrize("stage", ["premise", "beats", "scenes", "draft", "voice"])
+def test_authorial_intent_present_for_writing_stages(repo, monkeypatch, stage):
+    _make_episode(repo, "S01E01")
+    _install_fake_script(monkeypatch, _two_scene_script())
+    _write_engine_docs(repo, anti_slop=False)
+
+    kwargs = {"scene": 1} if stage == "draft" else {}
+    pack = build_pack(repo, "S01E01", stage, **kwargs)
+
+    names = [s.name for s in pack.sections]
+    assert "Authorial Intent" in names
+
+
+def test_authorial_intent_absent_for_continuity(repo, monkeypatch):
+    _make_episode(repo, "S01E01")
+    _install_fake_script(monkeypatch, _two_scene_script())
+    _write_engine_docs(repo, anti_slop=False)
+
+    pack = build_pack(repo, "S01E01", "continuity")
+    assert "Authorial Intent" not in [s.name for s in pack.sections]
+
+
+def test_authorial_intent_immediately_follows_series(repo, monkeypatch):
+    _make_episode(repo, "S01E01")
+    _install_fake_script(monkeypatch, _two_scene_script())
+    _write_engine_docs(repo, anti_slop=False)
+
+    pack = build_pack(repo, "S01E01", "beats")
+    names = [s.name for s in pack.sections]
+    series_index = names.index("Series")
+    assert names[series_index + 1] == "Authorial Intent"
+
+
+def test_authorial_intent_contains_full_text_not_a_truncation(repo):
+    _make_episode(repo, "S01E01")
+    _write_engine_docs(repo, anti_slop=False)
+
+    pack = build_pack(repo, "S01E01", "beats")
+    section = next(s for s in pack.sections if s.name == "Authorial Intent")
+    assert _AUTHORIAL_INTENT_TEXT in section.body
+    assert "the last line of the file." in section.body
+
+
+def test_authorial_intent_has_a_lead_in_that_does_not_paraphrase_the_doc(repo):
+    _make_episode(repo, "S01E01")
+    _write_engine_docs(repo, anti_slop=False)
+
+    pack = build_pack(repo, "S01E01", "beats")
+    section = next(s for s in pack.sections if s.name == "Authorial Intent")
+    lead_in, _, doc = section.body.partition(_AUTHORIAL_INTENT_TEXT)
+    assert "outranks" in lead_in.lower()
+    assert doc == ""
+
+
+@pytest.mark.parametrize("stage", ["premise", "beats", "scenes", "draft", "continuity"])
+def test_anti_slop_checklist_absent_outside_voice(repo, monkeypatch, stage):
+    _make_episode(repo, "S01E01")
+    _install_fake_script(monkeypatch, _two_scene_script())
+    _write_engine_docs(repo, intent=False)
+
+    kwargs = {"scene": 1} if stage == "draft" else {}
+    pack = build_pack(repo, "S01E01", stage, **kwargs)
+    assert "Anti-Slop Checklist" not in [s.name for s in pack.sections]
+
+
+def test_anti_slop_checklist_present_for_voice_with_full_text(repo, monkeypatch):
+    _make_episode(repo, "S01E01")
+    _install_fake_script(monkeypatch, _two_scene_script())
+    _write_engine_docs(repo, intent=False)
+
+    pack = build_pack(repo, "S01E01", "voice")
+    section = next(s for s in pack.sections if s.name == "Anti-Slop Checklist")
+    assert _ANTI_SLOP_TEXT in section.body
+    assert "the final rule, verbatim." in section.body
+
+
+@pytest.mark.parametrize("stage", STAGES)
+def test_engine_sections_silently_absent_when_engine_dir_missing(repo, monkeypatch, stage):
+    _make_episode(repo, "S01E01")
+    _install_fake_script(monkeypatch, _two_scene_script())
+    assert not (repo.root / "engine").exists()
+
+    kwargs = {"scene": 1} if stage == "draft" else {}
+    pack = build_pack(repo, "S01E01", stage, **kwargs)
+
+    names = [s.name for s in pack.sections]
+    assert "Authorial Intent" not in names
+    assert "Anti-Slop Checklist" not in names

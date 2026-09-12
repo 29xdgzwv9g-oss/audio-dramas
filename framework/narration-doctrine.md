@@ -4,67 +4,107 @@ The production facts that shape this format: one human performer plays the lead,
 synthesised, and the show is meant to run for ten or more seasons with most of the work done by a
 generative writer. Nearly every rule below follows from one of those three facts.
 
-## The casting decision
+## Two decisions, not one
 
-**The narrator is a synthesised voice. The human performer plays the lead and does not narrate.**
+These get conflated constantly, and separating them removes most of the apparent conflict:
 
-Three reasons, in order of weight.
+1. **Whose head is the show in?** Does the protagonist narrate in first person, or does a separate
+   narrator describe events in third? This is a writing decision. It determines what the show *is*.
+2. **Who performs the narration?** A human in a room, or speech synthesis. This is a production
+   decision. It determines what the show *costs*.
 
-**Recording load.** Narration is the largest single block of words in an audio drama, typically thirty
-to forty per cent of the script. In a twenty-five minute episode that is well over a thousand words,
-which is eight minutes of finished audio before retakes. A human who narrates *and* plays the lead is
-performing the majority of every episode, permanently. That is the commitment that ends long-running
-projects, and it directly contradicts the goal of a show that mostly runs itself.
+They are independent. A show can be a first-person hardboiled memoir narrated by the protagonist and
+have every word of it synthesised. The spine is the prose and the point of view, not the larynx.
 
-**Comparative advantage.** Sustained, even-paced prose is what speech synthesis does best; it is the
-audiobook case these systems are built for. Reactive, emotionally-turning dialogue is what it does
-worst, and what a human does without effort. Assigning narration to the human and dialogue to the
-machine puts both performers on their weakest ground.
+`Series.narrator_is_lead` answers the first question, from `narration.narrator_character_id`.
+`Series.has_human_performer` and each character's `performer` field answer the second. The parser
+takes a line's performer from the character who speaks it, so recasting a role is a one-field change
+and the exporter follows automatically.
 
-**Consistency across a decade.** A synthesised narrator sounds identical in episode 200 and episode 1.
-A human voice, microphone, and room do not. A human narrator who is also in the scenes doubles that
-exposure to drift.
+The rest of this section covers the first decision. The second is below, under "Who performs".
+
+### Option A — the lead narrates, in first person
+
+The human performer plays the lead and narrates. First person, and the narration is the spine: the
+listener rides inside one consciousness for the whole run.
+
+This is the pulp radio and hardboiled inheritance, and when a show's identity is that voice, nothing
+else substitutes for it. The narrator is not describing the scene, he is *in* it, and the gap between
+what he notices and what he admits is where the character lives.
+
+The cost is not in performance — see below — but in craft. First person means the listener only ever
+knows what the lead knows, so every scene has to be one he is present for or one he is told about. The
+`lead_present_or_reported` rule enforces exactly that.
+
+### Option B — a separate narrator, in third person
+
+The narrator is a distinct character; the lead keeps a rationed first-person `INTERIOR` channel for
+private thought.
+
+This works best when the narrator is *diegetic* — an archivist working a case record, a dictation
+system that outlived its operator, a colleague assembling an account. That buys a narrator with its
+own slow arc, a retrospective stance that licenses foreshadowing, and a voice that can front other
+stories in the same setting.
+
+What it costs: the show is no longer inside one head. Third-person narration carries information and
+irony well but not intimacy, and if intimacy is the point this is the wrong trade.
+
+### Choosing
+
+If the show's identity is a voice in the listener's ear, take Option A. If its identity is the world
+and the cases, take Option B and make the narrator a character. Record the choice under `narration`
+in `series.yaml`, with who the narrator addresses and how much they know. Under Option A the narrator
+legitimately speaks in scene, so `narrator_only_narrates` stands down.
+
+## Who performs
+
+Independent of the above. Set each character's `performer` and, for synthesised roles, a `voice` block.
+
+**An entirely synthesised cast is fully supported.** `series.human` may be omitted, in which case
+`human-record.md` says so instead of appearing broken, and every line routes to `lines.json` for
+rendering. This is the configuration to choose when nobody involved wants to perform, and it is not a
+compromise: it is the only configuration that lets the show run at a pace nobody has to sustain.
+
+**When a human does perform**, narration is the expensive role to give them — typically thirty to
+forty per cent of an episode's words, which with the lead's dialogue on top is well over half of every
+episode, permanently. That is the load that most often stalls a long-running project. Two mitigations,
+in order of preference: recast narration as synthesised and keep the first-person writing, which costs
+nothing creatively; or keep performing it and tighten `narration_word_share` toward the low end, so
+sound and dialogue carry what narration was covering. Around 20–30% is a reasonable target for a
+performed first-person show.
+
+**The decision is reversible and cheap to reverse**, which is the main reason not to agonise over it.
+Because `lines.json` carries a content hash per line, recasting one role re-renders that role's lines
+and leaves every other line untouched. A show can be launched entirely synthesised and have its lead
+replaced by a human performance in season three without re-rendering a single line of anyone else.
+
+Synthesis quality is now good enough that the binding constraint is writing, not rendering: distinct
+`speech` blocks, honest `never_says` lists, and direction on the lines that need it. A synthesised cast
+with weak voice cards sounds like one actor reading every part, and no provider fixes that.
 
 ## The two channels
 
-Handing narration to a machine would ordinarily cost the format its first-person interiority, which is
-where cheap exposition and dramatic irony live. Keeping two separate narration channels avoids that.
+| Channel | Person | Tense | Carries |
+| --- | --- | --- | --- |
+| `NARRATION` | first under Option A, third under Option B | past or present | Place, time, recap, transitions, exposition, irony |
+| `INTERIOR` | first | present | Private thought, doubt, the thing the lead will not say aloud |
 
-| Channel | Performer | Person | Tense | Carries |
-| --- | --- | --- | --- | --- |
-| `NARRATION` | synthesised narrator | third | past | Place, time, recap, transitions, exposition, retrospective irony |
-| `INTERIOR` | human (the lead) | first | present | Private thought, doubt, the thing the lead will not say aloud |
+Under Option B, `NARRATION` hauls the freight and `INTERIOR` is a scalpel — short, rationed, placed
+only where a private thought changes how a line lands. Under Option A the two collapse, since
+first-person narration already carries interiority; a show may still keep `INTERIOR` to separate
+unspoken thought from narrated recollection, but most do not need to.
 
-`NARRATION` hauls the freight. `INTERIOR` is a scalpel: short, rationed, and placed only where a
-private thought changes how a line lands. The word-share bands in `series.yaml` are enforced by the
-linter precisely because a generative writer left alone will drift back toward wall-to-wall narration,
-which is the single most common failure of AI-written audio drama.
+The word-share bands in `series.yaml` are enforced because a generative writer left alone drifts toward
+wall-to-wall narration, which produces an audiobook rather than a drama. That is the most common
+failure of AI-written audio drama and it is worth a hard limit under either option.
 
-Default bands, overridable per series:
+Defaults, overridable per series:
 
-- `NARRATION` between 25% and 40% of total words.
+- `NARRATION` between 25% and 40% of total words. Under Option A, consider 20–30% instead: the human
+  records every word of it.
 - `INTERIOR` no more than 15% of total words, and no block longer than 25 words.
 - No `NARRATION` block longer than 120 words. The Dark Night of the Soul beat is the one place a long
   block is correct, and it is capped anyway.
-
-## The narrator is a character
-
-The narrator should be a named entity inside the world with an entry in `bible/characters/`, not a
-disembodied voice. This is worth more than it first appears.
-
-- It has its own slow arc across ten seasons: what it knows, what it withholds, why it is telling this.
-- It explains the retrospective stance. A narrator who is compiling, recounting, or testifying has a
-  reason to know how each story ends, which licenses foreshadowing and irony.
-- It is the franchise device for the shared setting. The same narrator can front other stories in the
-  same world without the human performer recording a line, which is what makes the setting expandable
-  rather than a single show.
-- It gives the show a recognisable front door. Long-running audio series are identified by their
-  narrator's voice more than by anything else.
-
-Workable framings: an archivist working through a case record; a dictation system that outlived its
-operator; a city intelligence that observed everything; a colleague assembling an account after the
-fact. Choose one and record it in `series.yaml` under `narration`, along with who the narrator is
-addressing and how much it knows.
 
 ## Scene construction rules
 
@@ -112,10 +152,12 @@ Practical constraints that improve the rendered audio, all of them checkable.
 
 ## What the human actually records
 
-`drama export` produces `build/human-record.md`: only the `INTERIOR` and lead `DIALOGUE` lines, in
-recording order, grouped by scene, each with a slate ID that matches its line ID in `build/lines.json`.
-The synthesised line immediately preceding each one is quoted for context so the performer knows what
-they are reacting to, and pronunciation notes for anything in that scene are inlined.
+`drama export` produces `build/human-record.md`: every line whose performer is the human, in recording
+order, grouped by scene, each with a slate ID matching its line ID in `build/lines.json`. Which lines
+those are follows from the casting choice — under Option A narration is included, under Option B it is
+not — because the exporter reads each character's `performer` rather than assuming. The synthesised line
+immediately preceding each one is quoted for context so the performer knows what they are reacting to,
+and pronunciation notes for anything in that scene are inlined.
 
 Export is idempotent per line via content hashes. Rewriting one exchange re-renders that exchange
 rather than the episode, which over two hundred episodes is the difference between a tolerable

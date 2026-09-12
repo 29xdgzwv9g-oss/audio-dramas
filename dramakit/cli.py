@@ -118,6 +118,85 @@ def context(
         )
 
 
+#: stage -> numeric prefix of its prompt file under prompts/. A glob resolves the
+#: rest of the filename so a rename does not break this mapping.
+_STAGE_PROMPT_PREFIX: dict[str, str] = {
+    "premise": "20",
+    "beats": "30",
+    "scenes": "40",
+    "draft": "50",
+    "voice": "60",
+    "continuity": "70",
+}
+
+
+def _find_stage_prompt(stage: str) -> Path | None:
+    root = find_repo_root()
+    prefix = _STAGE_PROMPT_PREFIX.get(stage)
+    if prefix is None:
+        return None
+    matches = sorted((root / "prompts").glob(f"{prefix}-*.md"))
+    return matches[0] if matches else None
+
+
+@app.command()
+def brief(
+    episode_id: str = typer.Argument(None, help="Episode id, e.g. S01E04."),
+    stage: str = typer.Option(None, "--stage", help="Pipeline stage to assemble a brief for."),
+    scene: int = typer.Option(None, "--scene", help="Scene number; required for --stage draft."),
+    out: Path = typer.Option(None, "--out", help="Write the brief to this file instead of stdout."),
+    list_stages: bool = typer.Option(
+        False, "--list-stages", help="Print the available stages and exit."
+    ),
+) -> None:
+    """One pasteable block: the stage prompt plus its context pack, for use outside Cursor."""
+    from .context import STAGES, build_pack
+
+    if list_stages:
+        for name in STAGES:
+            typer.echo(name)
+        return
+    if episode_id is None or stage is None:
+        _fail("brief requires an episode id and --stage unless --list-stages is passed")
+
+    root = find_repo_root()
+    prompt_path = _find_stage_prompt(stage)
+
+    try:
+        pack = build_pack(_repo(), episode_id, stage, scene=scene)
+    except ValueError as exc:
+        _fail(str(exc))
+
+    parts: list[str] = []
+    if prompt_path is not None:
+        rel = prompt_path.relative_to(root)
+        parts.append(f"# Brief for {episode_id} — stage: {stage} — prompt: {rel}")
+        parts.append(prompt_path.read_text(encoding="utf-8"))
+    else:
+        typer.secho(
+            f"no prompt file found for stage {stage!r}; printing the pack only",
+            fg=typer.colors.YELLOW,
+            err=True,
+        )
+        parts.append(f"# Brief for {episode_id} — stage: {stage} — prompt: (not found)")
+    parts.append("---")
+    parts.append(pack.render())
+    brief_text = "\n\n".join(parts)
+
+    if out is not None:
+        out.write_text(brief_text, encoding="utf-8")
+        typer.echo(f"wrote {out} ({len(brief_text) // 4} estimated tokens)")
+    else:
+        typer.echo(brief_text)
+
+    if pack.over_budget():
+        typer.secho(
+            f"pack is over budget: {pack.est_tokens()} of {pack.budget} tokens",
+            fg=typer.colors.YELLOW,
+            err=True,
+        )
+
+
 @app.command()
 def validate(
     episode_id: str = typer.Argument(None, help="Episode id; omit to check the whole series."),

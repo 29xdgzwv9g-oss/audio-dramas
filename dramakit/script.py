@@ -33,6 +33,11 @@ _FIXED_TAGS: dict[str, LineKind] = {
     "SILENCE": LineKind.SILENCE,
 }
 _SCENE_HEADING_RE = re.compile(r"^##\s+SCENE\s+(\d+)\s*(?:[—–-]\s*(.*))?$")
+
+#: A speaker tag or cue tag: upper case, optionally with a parenthetical. Requiring upper case is
+#: what lets narration contain a colon — hardboiled prose is full of them — without the clause
+#: before it being read as a speaker.
+_TAG_RE = re.compile(r"^[A-Z0-9][A-Z0-9 '’\-.]*(\([^)]*\))?$")
 _PAREN_RE = re.compile(r"^(?P<name>.+?)\s*\((?P<paren>[^()]*)\)$")
 _WHITESPACE_RE = re.compile(r"\s+")
 
@@ -146,10 +151,14 @@ def _make_line_builder(
             raise ParseError(path, line_no, f"{tag_part} line has no content")
         if kind is LineKind.NARRATION:
             speaker = repo.series.narration.narrator_character_id
-            performer: Performer | None = Performer.AI
+            # The narrator is usually synthesised, but a first-person show casts the human lead
+            # in the role. Take the performer from the character rather than assuming.
+            narrator = repo.characters.get(speaker)
+            performer: Performer | None = narrator.performer if narrator else Performer.AI
         elif kind is LineKind.INTERIOR:
-            speaker = repo.series.human.character_id
-            performer = Performer.HUMAN
+            speaker = repo.series.lead_character_id
+            lead = repo.characters.get(speaker)
+            performer = lead.performer if lead else Performer.HUMAN
         else:
             speaker = None
             performer = None
@@ -320,7 +329,7 @@ def _parse_scene_lines(
             i += 1
             continue
         tag_part, sep, content = stripped.partition(":")
-        if not sep:
+        if not sep or not _TAG_RE.match(tag_part.strip()):
             if pending is None:
                 raise ParseError(path, line_no, f"unexpected content: {raw!r}")
             pending.text_parts.append(_collapse_ws(stripped))

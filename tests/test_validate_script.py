@@ -26,9 +26,11 @@ from dramakit.validate.rules_script import (
     interruption_budget,
     lead_present_or_reported,
     narration_block_length,
+    narration_distribution,
     narration_share,
     narrator_only_narrates,
     pronunciation_coverage,
+    register_discipline,
     scene_establishes_place,
     speaker_in_scene_cast,
 )
@@ -448,3 +450,106 @@ def test_narrator_only_narrates_fail_lead_narrates(repo):
     assert len(findings) == 1
     assert findings[0].rule == "narrator_only_narrates"
     assert findings[0].severity is Severity.ERROR
+
+
+# ---------------------------------------------------------------- register_discipline
+
+
+def test_register_discipline_pass(repo):
+    repo.series.banned_register.append("okay")
+    lines = [make_line(1, 0, LineKind.DIALOGUE, speaker="char-mara", text="a clean sentence")]
+    scene = make_scene(1, lines=lines)
+    script = Script(episode_id="S01E01", scenes=[scene])
+    episode = make_episode()
+    assert list(register_discipline(make_ctx(repo, episode, script))) == []
+
+
+def test_register_discipline_fail(repo):
+    repo.series.banned_register.append("triggered")
+    lines = [
+        make_line(1, 0, LineKind.DIALOGUE, speaker="char-mara", text="That remark triggered him."),
+    ]
+    scene = make_scene(1, lines=lines)
+    script = Script(episode_id="S01E01", scenes=[scene])
+    episode = make_episode()
+    findings = list(register_discipline(make_ctx(repo, episode, script)))
+    assert len(findings) == 1
+    assert findings[0].rule == "register_discipline"
+    assert findings[0].severity is Severity.WARNING
+    assert "triggered" in findings[0].message
+
+
+def test_register_discipline_word_boundary_does_not_fire_inside_longer_word(repo):
+    # "okay" must not fire against "okayest" or similar substrings of another word.
+    repo.series.banned_register.append("okay")
+    lines = [
+        make_line(1, 0, LineKind.DIALOGUE, speaker="char-mara", text="Nothing here is okayest by half."),
+    ]
+    scene = make_scene(1, lines=lines)
+    script = Script(episode_id="S01E01", scenes=[scene])
+    episode = make_episode()
+    assert list(register_discipline(make_ctx(repo, episode, script))) == []
+
+
+def test_register_discipline_case_insensitive(repo):
+    repo.series.banned_register.append("triggered")
+    lines = [
+        make_line(1, 0, LineKind.DIALOGUE, speaker="char-mara", text="That remark TRIGGERED him."),
+    ]
+    scene = make_scene(1, lines=lines)
+    script = Script(episode_id="S01E01", scenes=[scene])
+    episode = make_episode()
+    findings = list(register_discipline(make_ctx(repo, episode, script)))
+    assert len(findings) == 1
+    assert findings[0].rule == "register_discipline"
+
+
+def test_register_discipline_deduplicates_same_term_same_line(repo):
+    repo.series.banned_register.append("okay")
+    lines = [
+        make_line(1, 0, LineKind.DIALOGUE, speaker="char-mara", text="Okay, okay, it's okay."),
+    ]
+    scene = make_scene(1, lines=lines)
+    script = Script(episode_id="S01E01", scenes=[scene])
+    episode = make_episode()
+    findings = list(register_discipline(make_ctx(repo, episode, script)))
+    assert len(findings) == 1
+
+
+# -------------------------------------------------------------- narration_distribution
+
+
+def test_narration_distribution_pass_within_ceiling(repo):
+    lines = [
+        make_line(1, 0, LineKind.NARRATION, text=words(100)),
+        make_line(1, 1, LineKind.DIALOGUE, speaker="char-mara", text=words(100)),
+    ]
+    scene = make_scene(1, act="act_one", lines=lines)
+    script = Script(episode_id="S01E01", scenes=[scene])
+    episode = make_episode()
+    assert list(narration_distribution(make_ctx(repo, episode, script))) == []
+
+
+def test_narration_distribution_ignores_short_cold_open(repo):
+    # 100% NARRATION, but under the 150-word floor: a cold open is legitimately
+    # narration-heavy and must not be flagged.
+    lines = [make_line(1, 0, LineKind.NARRATION, text=words(100))]
+    scene = make_scene(1, act="cold_open", lines=lines)
+    script = Script(episode_id="S01E01", scenes=[scene])
+    episode = make_episode()
+    assert list(narration_distribution(make_ctx(repo, episode, script))) == []
+
+
+def test_narration_distribution_fail_front_loaded_act(repo):
+    lines = [
+        make_line(1, 0, LineKind.NARRATION, text=words(130)),
+        make_line(1, 1, LineKind.DIALOGUE, speaker="char-mara", text=words(70)),
+    ]
+    scene = make_scene(1, act="act_one", lines=lines)
+    script = Script(episode_id="S01E01", scenes=[scene])
+    episode = make_episode()
+    findings = list(narration_distribution(make_ctx(repo, episode, script)))
+    assert len(findings) == 1
+    assert findings[0].rule == "narration_distribution"
+    assert findings[0].severity is Severity.WARNING
+    assert "act_one" in findings[0].message

@@ -138,6 +138,8 @@ class UsageLedger(BaseModel):
         counts: dict[str, int] = {}
         for entry in self.entries:
             value = getattr(entry.cell, axis)
+            if value is None:
+                continue
             keys = value if isinstance(value, list) else [value]
             for key in keys:
                 name = key.value if hasattr(key, "value") else str(key)

@@ -1,0 +1,14 @@
+schema_version: 1
+location_id: loc-shuttered-shop
+name: "The Shuttered Shop"
+type: exterior
+status: active
+description: >
+  A street frontage with the shutter down and a mannequin behind the glass.
+story_use: >
+  Where the Mist gets close. Flavour, never a clue.
+# In audio a location is its sound bed. Rotating locations rotates the bed, which is what makes
+# episodes sound different rather than merely read differently.
+sound_bed: >
+  rain on shutters, shutter fittings, then wrong silence
+first_appearance: S01E01

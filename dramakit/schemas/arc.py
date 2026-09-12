@@ -36,6 +36,9 @@ class SeasonArc(BaseModel):
     #: Fraction of episodes that advance the arc. Low density keeps episodes
     #: order-independent and keeps the ending compressible. See beats.season.yaml.
     arc_density: float = 0.25
+    #: Arc crumbs a single episode may plant. A standalone episode can seed the season this way
+    #: without incurring ordering debt; more than a couple and the crumbs outweigh the A-plot.
+    crumbs_per_episode_max: int = 2
     change_budget: ChangeBudget = Field(default_factory=ChangeBudget)
 
     beats: list[ArcBeat] = Field(default_factory=list)

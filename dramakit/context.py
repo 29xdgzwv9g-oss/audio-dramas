@@ -32,6 +32,11 @@ STAGES: tuple[str, ...] = ("premise", "beats", "scenes", "draft", "voice", "cont
 _MAX_CANON_FACTS = 40
 _RECENT_EPISODES = 3
 
+#: Stages that must see the creator's taste lock. Continuity does not draft prose.
+_AUTHORIAL_INTENT_STAGES = frozenset({"premise", "beats", "scenes", "draft", "voice"})
+_AUTHORIAL_INTENT_DOC = "engine/05-authorial-intent.md"
+_ANTI_SLOP_CHECKLIST_DOC = "engine/02-anti-slop-checklist.md"
+
 
 @dataclass(frozen=True)
 class Section:
@@ -257,6 +262,34 @@ def _continuity_delta_shape(delta: ContinuityDelta) -> str:
 # ------------------------------------------------------------------------ always sections
 
 
+def _read_repo_doc(repo: SeriesRepo, relative: str) -> str | None:
+    """A path under `repo.root`; `None` when it is not there yet.
+
+    `engine/` is owned by a separate process and may not exist at all, so every
+    caller of this must treat absence as ordinary, not as an error.
+    """
+    path = repo.root / relative
+    return path.read_text(encoding="utf-8") if path.exists() else None
+
+
+def _authorial_intent_section(repo: SeriesRepo) -> Section | None:
+    text = _read_repo_doc(repo, _AUTHORIAL_INTENT_DOC)
+    if text is None:
+        return None
+    lead_in = (
+        "This document outranks model taste. A draft that conflicts with it is wrong, "
+        "not the document."
+    )
+    return Section("Authorial Intent", f"{lead_in}\n\n{text}")
+
+
+def _anti_slop_checklist_section(repo: SeriesRepo) -> Section | None:
+    text = _read_repo_doc(repo, _ANTI_SLOP_CHECKLIST_DOC)
+    if text is None:
+        return None
+    return Section("Anti-Slop Checklist", text)
+
+
 def _series_section(repo: SeriesRepo) -> Section:
     s = repo.series
     lines = [f"id: {s.series_id}", f"title: {s.title}"]
@@ -291,7 +324,7 @@ def _narration_doctrine_section(repo: SeriesRepo, stage: str) -> Section:
         narrator_line += f" ({n.narrator_stance})"
     lines = [
         narrator_line,
-        f"INTERIOR — {repo.series.human.character_id}, first person, present tense",
+        f"INTERIOR — {repo.series.lead_character_id}, first person, present tense",
         (
             f"word share: NARRATION {n.narration_word_share.min:.0%}-{n.narration_word_share.max:.0%}, "
             f"INTERIOR up to {n.interior_word_share.max:.0%}"
@@ -579,11 +612,13 @@ def build_pack(
         raise ValueError("the draft stage requires a scene number")
 
     episode = repo.episode(episode_id)
-    sections: list[Section] = [
-        _series_section(repo),
-        _narration_doctrine_section(repo, stage),
-        _episode_section(episode),
-    ]
+    sections: list[Section] = [_series_section(repo)]
+    if stage in _AUTHORIAL_INTENT_STAGES:
+        intent = _authorial_intent_section(repo)
+        if intent is not None:
+            sections.append(intent)
+    sections.append(_narration_doctrine_section(repo, stage))
+    sections.append(_episode_section(episode))
 
     entities = {c.character_id for c in episode.cast} | set(episode.locations)
 
@@ -604,6 +639,9 @@ def build_pack(
     elif stage == "voice":
         script = _try_load_script(repo, episode_id)
         sections.extend(_voice_sections(repo, script))
+        anti_slop = _anti_slop_checklist_section(repo)
+        if anti_slop is not None:
+            sections.append(anti_slop)
     elif stage == "continuity":
         script = _try_load_script(repo, episode_id)
         sections.extend(_continuity_sections(repo, episode, script))

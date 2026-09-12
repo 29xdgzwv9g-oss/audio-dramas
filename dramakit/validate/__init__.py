@@ -94,9 +94,11 @@ from .rules_script import (  # noqa: E402
     interruption_budget,
     lead_present_or_reported,
     narration_block_length,
+    narration_distribution,
     narration_share,
     narrator_only_narrates,
     pronunciation_coverage,
+    register_discipline,
     scene_establishes_place,
     speaker_in_scene_cast,
 )
@@ -140,6 +142,8 @@ RULES: tuple[Rule, ...] = (
     interruption_budget,
     pronunciation_coverage,
     banned_phrases,
+    register_discipline,
+    narration_distribution,
     speaker_in_scene_cast,
     narrator_only_narrates,
     standalone_uses_stable_canon,
@@ -170,6 +174,8 @@ MIN_STAGE: dict[str, Stage] = {
     "climax_not_narrated": Stage.DRAFTED,
     "interruption_budget": Stage.DRAFTED,
     "pronunciation_coverage": Stage.DRAFTED,
+    "register_discipline": Stage.DRAFTED,
+    "narration_distribution": Stage.DRAFTED,
     "storyline_dna_complete": Stage.PREMISED,
 }
 

@@ -1,8 +1,17 @@
-# Audio Drama
+# Emerald Harbor
 
-A production system for a long-running audio drama that is mostly written by AI. One human performs the
-lead; every other voice, including the narrator, is synthesised. The design target is ten or more
-seasons of the same cast in the same world, with episodes that can be heard in any order.
+A production system for a long-running audio drama written mostly by AI, and the show it produces.
+
+**Emerald Harbor** is a heroic pulp noir procedural: in a rain-choked megaport where faces can be
+stolen, analog PI Jack Rainer takes the identity cases the Verified world ignores, with dangerous help
+from the information broker who calls herself Midnight. Jack narrates in first person; every voice is
+synthesised. The design target is ten or more seasons of the same cast in the same world, with episodes
+that can be heard in any order.
+
+The art direction is deliberately counter to contemporary prestige-TV storytelling — early-pulp
+sincerity, hardboiled compression, moral clarity, no irony armour — and that direction is enforced
+rather than hoped for. `engine/05-authorial-intent.md` is the taste lock, it outranks any model's
+instincts, and it is injected into every drafting context pack automatically.
 
 ## How it works
 
@@ -41,32 +50,38 @@ types, are in `framework/stc-tv/franchise-types.yaml`.
 
 ## Narration
 
-The narrator is a synthesised character with an entry in the bible; the human performs the lead and does
-not narrate. That decision keeps the human's recording load to roughly a third of what it would otherwise
-be, puts each performer where they are strongest, and gives the show a voice that sounds identical in
-episode 200 and episode 1. First-person interiority survives as a separate rationed channel performed by
-the human. The full reasoning and the rules that follow from it are in `framework/narration-doctrine.md`.
+Two separate decisions, and conflating them causes most of the confusion. **Whose head the show is in**
+is a writing decision: Emerald Harbor is first person, present tense, Jack's. **Who speaks the words** is
+a production decision: currently synthesis, for every role. The first is a lock; the second is one field
+per character and is reversible without re-rendering anyone else's audio, because the export manifest
+carries a content hash per line. `framework/narration-doctrine.md` has the full reasoning.
 
 ## Getting started
 
 ```bash
 pip install -e ".[dev]"
-drama new-series my-series --title "My Series"
-# fill in the bible with prompts/00-series-bible.md, then:
-drama new-season 1
-drama status
+drama status                              # what needs doing, per episode
+drama brief S01E01 --stage scenes         # one block to paste into ChatGPT
+drama validate                            # every rule
 ```
 
-Then work the board. `drama status` always knows what the next action is for every episode.
+Then work the board. `drama status` always knows the next action for every episode.
+
+Two workflows are both first-class. Inside Cursor, an agent runs `drama context` and writes the files
+directly. In ChatGPT, `drama brief` prepends the stage prompt to the same packet so the whole thing is
+one paste; accepted text comes back into the repo. Either way the packet is assembled
+deterministically, filtered to the entities in play, and reported against a token budget.
 
 ## Layout
 
 | Path | Contents |
 | --- | --- |
+| `engine/` | The show's laws: authorial intent, franchise engine, voice lock, episode pipeline, arc layers |
+| `packets/` | Dated record of how the show got decided. An archive |
 | `framework/` | The method as data: beat sheets, franchise types, premise taxonomy, narration doctrine, script grammar, review rubric |
 | `prompts/` | One prompt per pipeline stage |
 | `dramakit/` | Tooling: parser, validator, context packs, exporter, CLI |
-| `series/<id>/` | One show: `series.yaml`, `bible/`, `canon/`, `arcs/`, `episodes/` |
+| `series/emerald-harbor/` | The show: `series.yaml`, `bible/`, `canon/`, `arcs/`, `episodes/` |
 | `tests/` | Test suite |
 
 `AGENTS.md` is the working protocol, and it is the right thing to read next.

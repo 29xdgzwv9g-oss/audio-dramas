@@ -28,15 +28,40 @@ def standalone_uses_stable_canon(ctx: "RuleContext") -> Iterable[Finding]:
                 "episode may only rely on canon established before this season, not rewrite it"
             ),
         )
-    for thread_id in episode.threads:
-        thread = ctx.repo.threads.by_id(thread_id)
-        if thread is not None and thread.scope is ThreadScope.SERIES:
+    # A standalone episode may *plant* series material — that is the crumb, and seeding lightly
+    # across self-contained episodes is exactly what keeps an ending compressible. What it may not do
+    # is pick up or resolve a thread, because either requires the listener to have heard something
+    # else first. Only the delta distinguishes the two; `episode.threads` records mere contact.
+    if delta is not None:
+        for thread_id in (*delta.threads_advanced, *delta.threads_closed):
+            thread = ctx.repo.threads.by_id(thread_id)
+            if thread is None or thread.scope is not ThreadScope.SERIES:
+                continue
+            verb = "closes" if thread_id in delta.threads_closed else "advances"
             yield Finding(
                 rule=standalone_uses_stable_canon.__name__,
                 severity=Severity.ERROR,
                 message=(
-                    f"standalone episode advances series-scope thread {thread_id!r}; this "
-                    "creates ordering debt a standalone episode must not carry"
+                    f"standalone episode {verb} series-scope thread {thread_id!r}; planting a crumb "
+                    "is fine, but picking one up requires the listener to have heard an earlier "
+                    "episode. Set standalone: false or move this to an arc episode"
+                ),
+            )
+
+        crumb_cap = ctx.season_arc.crumbs_per_episode_max if ctx.season_arc else 2
+        planted = [
+            t
+            for t in delta.threads_opened
+            if (thread := ctx.repo.threads.by_id(t)) is not None
+            and thread.scope is not ThreadScope.EPISODE
+        ]
+        if len(planted) > crumb_cap:
+            yield Finding(
+                rule=standalone_uses_stable_canon.__name__,
+                severity=Severity.ERROR,
+                message=(
+                    f"episode plants {len(planted)} arc crumbs ({', '.join(planted)}) against a "
+                    f"budget of {crumb_cap}; crumbs must never outweigh the A-plot"
                 ),
             )
     if delta is not None and not delta.reset_restored:

@@ -259,6 +259,7 @@ def new_series(
         series_id=series_id,
         title=display_title,
         franchise_type=DEFAULT_FRANCHISE_TYPE,
+        lead_character_id=lead_id,
         narration=NarrationConfig(narrator_character_id=narrator_id),
         human=HumanPerformer(character_id=lead_id),
     )
@@ -432,7 +433,7 @@ def _render_script(repo: SeriesRepo, episode: Episode, lead: Character, sheet) -
         title=title,
         scene_slug=(episode.title or "COLD OPEN").upper(),
         location=location,
-        lead_id=repo.series.human.character_id,
+        lead_id=repo.series.lead_character_id,
         lead_name=lead.name.upper(),
         ambience=f"{location.replace('-', ' ')}, low and steady; replace before drafting.",
         narration=(

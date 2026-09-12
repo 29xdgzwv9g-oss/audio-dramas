@@ -87,6 +87,9 @@ class LedgerCell(BaseModel):
     escalation_shape: EscalationShape
     theme_facet: str
     ending_type: EndingType
+    #: Shape of the cold open. Rotated but not part of `key()`: uniqueness is about the story,
+    #: while opening shape is about texture, and texture only needs to avoid consecutive repeats.
+    cold_open_shape: str | None = None
 
     @model_validator(mode="after")
     def _sort_pairing(self) -> "LedgerCell":

@@ -1,0 +1,64 @@
+schema_version: 1
+# Derived from engine/05-authorial-intent.md and bible/mist-rules.md. The prose files remain the
+# authority; these are the mechanically checkable edges of them.
+invariants:
+  - invariant_id: inv-no-mythos-lecture
+    rule: "Never fully explain the Mist's origin or ontology in a tidy speech."
+    kind: never
+    severity: error
+    tripwires: ["origin of the mist", "the mist is actually", "explains the mist"]
+  - invariant_id: inv-no-spell-system
+    rule: "No Mist spell list, mana system, or levelling powers as the episode engine."
+    kind: never
+    severity: error
+    tripwires: ["mist power", "channels the mist", "mist ability"]
+  - invariant_id: inv-identity-crime-a-plot
+    rule: "The identity-crime procedural stays the A-plot. Mist flavours; it does not replace cases."
+    kind: always
+    severity: error
+    tripwires: []
+  - invariant_id: inv-heroic-throughline
+    rule: "Jack remains a good man under pressure. The show's voice is never that virtue is naive."
+    kind: always
+    severity: error
+    tripwires: ["everyone is corrupt", "virtue is naive"]
+  - invariant_id: inv-femme-fatale-seat
+    rule: >
+      Mariko's femininity, glamour and erotic charge are not to be written away as nuance, nor
+      recast as androgyny or an identity seminar.
+    kind: always
+    severity: error
+    tripwires: ["androgynous", "not really a femme fatale"]
+  - invariant_id: inv-midnight-reveal-gated
+    rule: "Midnight is not revealed to be Mariko without separate approval."
+    kind: not_before
+    until_season: 2
+    severity: error
+    tripwires: ["Midnight is Mariko", "reveals she is Mariko"]
+  - invariant_id: inv-katsura-unrevealed
+    rule: "The Katsura family name stays unrevealed."
+    kind: not_before
+    until_season: 3
+    severity: error
+    tripwires: ["Katsura"]
+  - invariant_id: inv-no-certificate-in-s1
+    rule: "Mariko does not acquire the blank bearer certificate in season one."
+    kind: not_before
+    until_season: 2
+    severity: error
+    tripwires: ["acquires the certificate", "bearer certificate in hand"]
+  - invariant_id: inv-no-real-world-war
+    rule: "The war is WWI-textured but unnamed: no real names, dates, or sides on-mic."
+    kind: never
+    severity: error
+    tripwires: ["World War", "the Somme", "Verdun"]
+  - invariant_id: inv-nation-unnamed
+    rule: "Never name the nation on-mic."
+    kind: never
+    severity: error
+    tripwires: ["United States", "America,", "Japan,"]
+  - invariant_id: inv-no-lie-cure
+    rule: "No case-of-the-week finale heals a series wound or swaps a locked lie."
+    kind: never
+    severity: error
+    tripwires: ["cured of", "no longer believes that distance"]

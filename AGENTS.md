@@ -1,11 +1,40 @@
 # Working in this repository
 
-This repository produces a long-running audio drama. Most of the writing is done by AI; one human
-performs the lead. The system is built so that an unattended writer can produce episode 187 without
-contradicting episode 12, without repeating episode 40, and without reading either of them.
+This repository produces **Emerald Harbor**, a long-running audio drama written mostly by AI. The
+system exists so that an unattended writer can produce episode 187 without contradicting episode 12,
+without repeating episode 40, and without reading either of them.
 
-Read this file before doing anything. Then read `framework/narration-doctrine.md`, because the
-production facts it describes determine almost every other rule here.
+## Order of authority
+
+When two documents disagree, the higher one wins. This is not negotiable and it is the most important
+thing on this page.
+
+1. **`engine/05-authorial-intent.md`** — the creator's taste lock. It outranks any model's instinct to
+   modernise, soften, or add irony. If a draft conflicts with it, the draft is wrong. It is injected
+   into every drafting context pack automatically; you will not have to go looking for it.
+2. **`engine/`** — the franchise engine, packet architecture, voice lock, pipeline, arc layers,
+   hygiene. The show's laws.
+3. **`series/emerald-harbor/bible/`** — locked canon. The prose character cards and world documents are
+   the authority on everything except the structured fields listed in their YAML mirrors.
+4. **`framework/`** — the method and the format: beat sheets, premise taxonomy, script grammar,
+   narration doctrine. Series-agnostic mechanics.
+5. **`dramakit/`** — the tooling, which enforces the mechanically checkable subset of all of the above.
+
+The art direction here is deliberately counter to contemporary prestige-TV storytelling: early-pulp
+sincerity, hardboiled compression, moral clarity, a heroic lead, an unapologetically feminine femme
+fatale seat, and no irony armour. Read the authorial intent document before writing a line. Do not
+"improve" it.
+
+## Two ways to run a stage
+
+**Inside Cursor** — run `drama context <id> --stage <stage>` and work from what it prints.
+
+**In ChatGPT** — run `drama brief <id> --stage <stage>`, which prepends the stage prompt to the same
+pack and produces one block to paste. `--out FILE` writes it to disk. Accepted text comes back into the
+repo; ChatGPT is a drafting window, not storage.
+
+Either way the packet is assembled deterministically, which is what the manual packet discipline in
+`engine/01-packet-architecture.md` was doing by hand.
 
 ## The three principles
 
@@ -70,16 +99,22 @@ drama new-series / new-season / new-episode
 `drama validate` is the quality system. When it fails, fix the script rather than the rule. The rules
 that surprise people:
 
-- **Narration between 25% and 40% of the words, interior under 15%.** An unconstrained writer drifts
-  toward wall-to-wall narration, which produces an audiobook rather than a drama.
+- **Narration stays inside its band** (22–34% for Emerald Harbor), and **no single act may be more than
+  55% narration**. An unconstrained writer drifts toward wall-to-wall narration, which produces an
+  audiobook rather than a drama, and front-loads it into the first act where the whole-episode figure
+  cannot see it.
 - **The climax is never narrated.** The Finale beat is played in scene. This is the most common
   structural failure in generated audio drama.
-- **The narrator never speaks dialogue and the lead never narrates.** The whole casting design rests on
-  this split.
-- **The lead is in every scene, or the scene is marked `reported`.** There is one human performer.
-- **An episode marked `standalone` may only rely on canon established before its season, and must
-  restore the reset contract.** This is what makes the show listenable in any order rather than
-  hopefully-listenable in any order.
+- **The lead is in every scene, or the scene is marked `reported`.** Emerald Harbor is first person:
+  the listener only ever knows what Jack knows.
+- **Register discipline.** Modern idiom, therapy-speak and corporate cant are flagged. A period-flavoured
+  pulp voice does not say "boundaries", "processing", "circle back", or "okay".
+- **Cold-open shape rotates.** Seven shapes; you may not repeat either of the last two episodes'. Every
+  episode opening the same way is the most recognisable tell of a formulaic procedural.
+- **An episode marked `standalone` may plant arc crumbs but may not pick one up.** Seeding series
+  material from a self-contained episode is exactly how a procedural keeps its ending compressible;
+  *advancing* or *closing* a series thread requires the listener to have heard an earlier episode.
+  Crumbs are capped at two per episode, and the reset must be restored by the Final Image.
 - **No two episodes may share a premise cell.** Engine, pairing and ending together must be unique. Left
   untracked, the effective premise space of a fixed-cast show is about a dozen episodes endlessly
   re-skinned.
@@ -90,15 +125,26 @@ that surprise people:
 ## Repository layout
 
 ```
+engine/             the show's laws: authorial intent, franchise engine, voice lock, pipeline
+packets/            dated record of how the show got decided; an archive, not a working directory
 framework/          the method: beat sheets, franchise types, premise taxonomy, doctrine, grammar
 prompts/            one prompt per pipeline stage
+templates/          blank forms for hand-authored bible documents
 dramakit/           the tooling
-series/<id>/        series.yaml, bible/, canon/, arcs/, episodes/
+series/emerald-harbor/
+  bible/            prose canon (the authority) plus YAML mirrors (what the tooling reads)
+  canon/            invariants, threads, the usage ledger
+  arcs/             series arc, season arcs, endgame
+  episodes/S01E01/  the pipeline artifacts for one episode
 ```
 
-`framework/` is series-agnostic and holds the method as data, so it can be corrected without touching
-code. `series/<id>/` holds one show. A repository may hold several series in the same setting, which is
-the point of making the narrator diegetic.
+`engine/` is specific to this show and ranks above `framework/`, which is series-agnostic mechanics.
+Where a bible character card and its YAML mirror overlap, the card is the authority on prose and the
+mirror is the authority on the structured fields the tooling reads; change both in the same commit
+(`engine/07-repo-hygiene.md`).
+
+Do not tidy `packets/`. It is the record of how the show's decisions got made, and it is worth more as
+history than as documentation.
 
 ## Working on the tooling
 

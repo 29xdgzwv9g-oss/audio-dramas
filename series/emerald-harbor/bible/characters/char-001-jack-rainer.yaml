@@ -1,0 +1,72 @@
+schema_version: 1
+
+# Structured mirror of character-001-jack-rainer.md, which stays the authority on everything not
+# listed here: physical description, attire and gear, habits, example lines, arc notes. This file
+# holds only what the tooling reads. Their own rule: keep the full document rich, make the packet an
+# excerpt that points back to it (engine/08-bible-vs-packet.md).
+
+character_id: char-001-jack-rainer
+name: "Jack Rainer"
+aliases: ["JACK", "RAINER"]
+role: lead
+status: active
+
+# Synthesised. Recast to `human` and add a `human:` block to series.yaml to perform him instead;
+# only his lines re-render.
+performer: ai
+
+concept: >
+  Analog private investigator in Emerald Harbor who takes identity crimes: stolen faces, forged
+  personas, people erased behind masks.
+flaw: >
+  Isolation; self-medication; refuses help until late; tech blind spots that force a dependence he
+  resents.
+want: >
+  Solve the case in front of him, and slowly assemble the longer case against whoever weaponises
+  identity.
+need: "To allow attachments that are not only duty, protection, or a wrong to fix."
+broken_compass: "Anyone he lets close will eventually pay for it, so distance is mercy."
+
+transformation_map:
+  "1": >
+    Stops the season's operation through costly mutual reliance, and takes one further connection the
+    finished case does not require — without curing the lie.
+
+relationships:
+  char-002-mariko: >
+    Chemistry, distrust, reluctant partnership. Pulls him into digital wars he hates, exposes his tech
+    dependence, and makes him risk closeness that is not duty.
+
+speech:
+  diction: "Hardboiled American Anglo. Plain words, concrete nouns. No TED-talk diction, no app slang."
+  rhythm: >
+    Unhurried. Clipped in dialogue, richer and more sensory in narration. A long beat before the
+    important sentence.
+  sentence_length: "Short punches in dialogue; longer sensory lines in narration."
+  verbal_tics:
+    - "Answers personal questions with the case, the rain, or the drink."
+    - "Deadpan line that might be a joke or a threat."
+    - "Notices physical fact before emotional interpretation."
+  signature_phrases: []
+  never_says:
+    - "MCU ping-pong quips"
+    - "apology masculinity, self-roast, or shame about being a man"
+    - "therapy register about his own feelings"
+    - "nihilist sermons that virtue is naive"
+    - "Mariko's brand of wit"
+    - "hustle-culture or influencer metaphor"
+
+voice:
+  provider: "TBD"
+  voice_id: "TBD"
+  settings: {}
+  notes: >
+    Deep, measured, warmth buried under gravel and control. Fix this before episode one and never
+    change it: consistency across a decade is the whole advantage of synthesis, and it is forfeited
+    the first time the voice is swapped. Mist or extreme stress may unlock a more ornate,
+    Leiber-adjacent cadence — sparingly, never as the default.
+
+first_appearance: S01E01
+notes: >
+  Narration lock: first person is the show's spine, present tense, sensory, weary. Metaphor domain is
+  weather, docks, guns, debts, animals, old tools, mud, paper, smoke.

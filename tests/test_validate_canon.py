@@ -123,11 +123,72 @@ def test_standalone_uses_stable_canon_fail_supersedes_fact(repo):
     assert any(f.rule == "standalone_uses_stable_canon" and f.severity is Severity.ERROR for f in findings)
 
 
-def test_standalone_uses_stable_canon_fail_series_thread(repo):
+def test_standalone_may_plant_an_arc_crumb(repo):
+    """Seeding series material from a self-contained episode is the crumb, and it is allowed."""
     write_threads(repo, [Thread(thread_id="thread-mythos", title="The mythos", scope=ThreadScope.SERIES)])
     episode = make_episode(standalone=True, threads=["thread-mythos"])
+    write_delta(
+        repo,
+        ContinuityDelta(
+            episode_id=episode.episode_id,
+            threads_opened=["thread-mythos"],
+            reset_restored=True,
+        ),
+    )
     findings = list(standalone_uses_stable_canon(make_ctx(repo, episode)))
-    assert any(f.rule == "standalone_uses_stable_canon" and f.severity is Severity.ERROR for f in findings)
+    assert findings == []
+
+
+def test_standalone_may_not_advance_a_series_thread(repo):
+    """Picking a thread up requires the listener to have heard an earlier episode."""
+    write_threads(repo, [Thread(thread_id="thread-mythos", title="The mythos", scope=ThreadScope.SERIES)])
+    episode = make_episode(standalone=True, threads=["thread-mythos"])
+    write_delta(
+        repo,
+        ContinuityDelta(
+            episode_id=episode.episode_id,
+            threads_advanced=["thread-mythos"],
+            reset_restored=True,
+        ),
+    )
+    findings = list(standalone_uses_stable_canon(make_ctx(repo, episode)))
+    assert any(f.severity is Severity.ERROR and "advances" in f.message for f in findings)
+
+
+def test_standalone_may_not_close_a_series_thread(repo):
+    write_threads(repo, [Thread(thread_id="thread-mythos", title="The mythos", scope=ThreadScope.SERIES)])
+    episode = make_episode(standalone=True, threads=["thread-mythos"])
+    write_delta(
+        repo,
+        ContinuityDelta(
+            episode_id=episode.episode_id,
+            threads_closed=["thread-mythos"],
+            reset_restored=True,
+        ),
+    )
+    findings = list(standalone_uses_stable_canon(make_ctx(repo, episode)))
+    assert any(f.severity is Severity.ERROR and "closes" in f.message for f in findings)
+
+
+def test_crumb_budget_is_capped(repo):
+    write_threads(
+        repo,
+        [
+            Thread(thread_id=f"thread-{i}", title=f"Thread {i}", scope=ThreadScope.SERIES)
+            for i in range(4)
+        ],
+    )
+    episode = make_episode(standalone=True)
+    write_delta(
+        repo,
+        ContinuityDelta(
+            episode_id=episode.episode_id,
+            threads_opened=[f"thread-{i}" for i in range(4)],
+            reset_restored=True,
+        ),
+    )
+    findings = list(standalone_uses_stable_canon(make_ctx(repo, episode)))
+    assert any(f.severity is Severity.ERROR and "crumbs" in f.message for f in findings)
 
 
 def test_standalone_uses_stable_canon_fail_reset_not_restored(repo):

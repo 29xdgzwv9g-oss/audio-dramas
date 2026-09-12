@@ -179,6 +179,16 @@ def _render_human_record(repo: SeriesRepo, episode: Episode, script: Script) -> 
         "",
     ]
 
+    if not human_lines:
+        # An empty sheet reads like a broken export, so say which it is.
+        reason = (
+            "This series has no human performer; every voice is synthesised."
+            if not repo.series.has_human_performer
+            else "No line in this episode is assigned to the human performer."
+        )
+        parts += [reason, "", "Nothing to record. Every line is in `lines.json` for rendering.", ""]
+        return "\n".join(parts)
+
     for scene in script.scenes:
         scene_human_lines = [line for line in scene.lines if line.performer is Performer.HUMAN]
         if not scene_human_lines:

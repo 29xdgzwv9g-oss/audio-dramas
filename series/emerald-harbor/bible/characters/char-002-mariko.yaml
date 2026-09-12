@@ -1,0 +1,58 @@
+schema_version: 1
+
+# Structured mirror of character-002-mariko.md, which remains the authority on everything else.
+
+character_id: char-002-mariko
+name: "Mariko"
+aliases: ["MIDNIGHT", "MARIKO"]
+role: main
+status: active
+performer: ai
+
+concept: >
+  Information broker and forged-persona specialist who works the Harbor as Midnight. Glamorous,
+  dangerous, intelligent; her femininity is the instrument, not the apology.
+flaw: "Treats intimacy as exposure; manages people with forged dependency."
+want: >
+  Preserve Jack as an independent investigator she can still work with, even when binding him would
+  make her own hunt easier.
+need: "To give a trusted person a genuine private truth and survive having done it."
+broken_compass: "Intimate truth is a weapon she is handing over."
+
+transformation_map:
+  "1": >
+    Accepts a real setback to the certificate pursuit without abandoning the prize. Still
+    Mariko/Midnight; no acquisition in season one.
+
+relationships:
+  char-001-jack-rainer: >
+    Mutual usefulness with real attachment risk. Incompatible offers become a temporary bargain; she
+    keeps custody of what is not his to hear.
+
+speech:
+  diction: "Smoky courtesy. Precise. A formal register deployed as control."
+  rhythm: "Measured, with deliberate silences. Answers the question she prefers to the one asked."
+  sentence_length: "Longer rolling lines than Jack, landing on the term she wants agreed."
+  verbal_tics:
+    - "Measured silence instead of an answer."
+    - "Restates a request as a price."
+    - "Courtesy that narrows the other party's options."
+  signature_phrases: []
+  never_says:
+    - "an academic or identity-seminar register"
+    - "apology for her own allure"
+    - "Jack's hardboiled compression"
+    - "anything that reframes her as not really a femme fatale"
+
+voice:
+  provider: "TBD"
+  voice_id: "TBD"
+  settings: {}
+  notes: >
+    AI female, primary. Needs an audible shift between Mariko and the Midnight mask — the woman under
+    the mask remains a woman, and the mask is performance rather than a different person.
+
+first_appearance: S01E01
+notes: >
+  Secret family name Katsura is unrevealed. Midnight is not known to be Mariko; both reveals are
+  gated in canon/invariants.yaml and must not happen without separate approval.
