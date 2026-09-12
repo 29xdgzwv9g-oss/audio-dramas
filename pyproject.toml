@@ -18,7 +18,7 @@ dependencies = [
 dev = ["pytest>=8"]
 
 [project.scripts]
-drama = "dramakit.cli:app"
+drama = "dramakit.cli:run"
 
 [tool.setuptools.packages.find]
 include = ["dramakit*"]

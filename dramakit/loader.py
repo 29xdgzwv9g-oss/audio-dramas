@@ -205,11 +205,27 @@ class SeriesRepo:
 
     @cached_property
     def _speaker_index(self) -> dict[str, str]:
-        """Upper-cased display names and aliases to character ids."""
+        """Upper-cased display names and aliases to character ids.
+
+        Two characters sharing a display name makes every script tag using it
+        unresolvable, so this is a hard failure rather than a validator finding.
+        """
         index: dict[str, str] = {}
-        for character in self.characters.values():
+        collisions: dict[str, list[str]] = {}
+        for character in sorted(self.characters.values(), key=lambda c: c.character_id):
             for name in character.display_names():
+                if name in index:
+                    collisions.setdefault(name, [index[name]]).append(character.character_id)
+                    continue
                 index[name] = character.character_id
+        if collisions:
+            detail = "; ".join(
+                f"{name!r} used by {', '.join(ids)}" for name, ids in sorted(collisions.items())
+            )
+            raise RepoError(
+                f"characters in {self.bible_dir / 'characters'} share display names, which makes "
+                f"script speaker tags unresolvable: {detail}"
+            )
         return index
 
     def resolve_speaker(self, tag: str) -> str | None:

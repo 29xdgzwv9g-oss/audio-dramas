@@ -1,0 +1,36 @@
+schema_version: 1
+character_id: char-fixer
+name: "Fixer"
+aliases: []
+role: recurring
+status: active
+performer: ai
+
+# The gatekeeper. Exists so episodes have somewhere to go for access, information or trouble
+# without inventing a guest, which costs a voice from the episode budget and is worse besides.
+concept: "TBD"
+flaw: "TBD"
+want: "TBD"
+need: "TBD"
+broken_compass: "TBD"
+
+transformation_map: {}
+
+relationships:
+  char-lead: "TBD — owed, or owing; the ledger between them should never be square"
+
+speech:
+  diction: "TBD"
+  rhythm: "TBD"
+  sentence_length: "TBD"
+  verbal_tics: []
+  signature_phrases: []
+  never_says: []
+
+voice:
+  provider: "TBD"
+  voice_id: "TBD"
+  settings: {}
+  notes: ""
+
+first_appearance: "TBD"
