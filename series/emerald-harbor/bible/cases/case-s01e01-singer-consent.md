@@ -20,7 +20,7 @@ Which apparently harmless encounter gave the culprit enough of the victim to man
 - **Client / victim:** Nightclub singer. Brings Jack a recording of the extortion voice and cash from her last paid set. She did not make those calls.
 - **Antagonist of the week:** Local identity thief / assembler who captured enough of her real speech from a mundane encounter and rearranged it into authorizing/extorting language. (Not required to be the season predatory-rescue apparatus.)
 - **Guest voices:** Singer (client); at least one extorted business contact; optional club staff.
-- **Midnight:** Already negotiating for the **same evidence** Jack wants when he finds her — smoky courtesy, measured silence, incompatible offers → temporary bargain. Does **not** dump certificate agenda. Midnight≠Mariko unrevealed.
+- **Midnight:** Already negotiating for the **same evidence** Jack wants when he finds her — smoky courtesy, measured silence, incompatible offers → temporary bargain. Does **not** dump certificate agenda. Jack already knows Midnight is Mariko.
 
 ## Investigation toys used
 - Jack: interviews, paper notes, ear for physical detail recordings miss, legwork.
@@ -53,4 +53,5 @@ As fog thickens outside a shuttered shop, street sound drops away; Jack’s narr
 - [ ] Anti-slop after beats
 
 ## Out of bounds (do not invent this ep)
-Season antagonist defeat; bearer certificate; Katsura; girl-kin / fallen-family; Mist as spell engine; Midnight=Mariko reveal unless separately approved.
+Season antagonist defeat; bearer certificate; Katsura; girl-kin / fallen-family; Mist as spell engine; an identity-reveal twist about Mariko/Midnight (Jack already knows).
+

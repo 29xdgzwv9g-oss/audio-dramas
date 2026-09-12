@@ -242,3 +242,16 @@ def test_scaffolded_script_stub_parses(repo: SeriesRepo) -> None:
     assert "ambience" in kinds
     assert "narration" in kinds
     assert "dialogue" in kinds
+
+
+def test_scaffold_reads_editable_template(repo: SeriesRepo) -> None:
+    template = repo.root / 'templates/scaffold/summary.md.j2'
+    template.write_text('# {{ episode_id }} — custom summary\n')
+    new_episode(repo, 1, 1)
+    assert repo.episode_file('S01E01', SUMMARY_FILE).read_text().strip() == '# S01E01 — custom summary'
+
+
+def test_missing_scaffold_template_names_missing_file(repo: SeriesRepo) -> None:
+    (repo.root / 'templates/scaffold/summary.md.j2').unlink()
+    with pytest.raises(RepoError, match='templates/scaffold/summary.md.j2'):
+        new_episode(repo, 1, 1)

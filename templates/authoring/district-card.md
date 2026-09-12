@@ -24,3 +24,4 @@ Create only when a case (or regular’s home base) needs it.
 |  |  |
 ## Continuity locks
 ## Open questions
+

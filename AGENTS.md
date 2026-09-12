@@ -9,11 +9,10 @@ without repeating episode 40, and without reading either of them.
 When two documents disagree, the higher one wins. This is not negotiable and it is the most important
 thing on this page.
 
-1. **`engine/05-authorial-intent.md`** — the creator's taste lock. It outranks any model's instinct to
+1. **`series/emerald-harbor/bible/authorial-intent.md`** — the creator's taste lock. It outranks any model's instinct to
    modernise, soften, or add irony. If a draft conflicts with it, the draft is wrong. It is injected
    into every drafting context pack automatically; you will not have to go looking for it.
-2. **`engine/`** — the franchise engine, packet architecture, voice lock, pipeline, arc layers,
-   hygiene. The show's laws.
+2. **`series/emerald-harbor/bible/series-foundation.md`** — case scope, protagonist and viewpoint policy, technology, relationship progression and unresolved certificate limits.
 3. **`series/emerald-harbor/bible/`** — locked canon. The prose character cards and world documents are
    the authority on everything except the structured fields listed in their YAML mirrors.
 4. **`framework/`** — the method and the format: beat sheets, premise taxonomy, script grammar,
@@ -34,7 +33,7 @@ pack and produces one block to paste. `--out FILE` writes it to disk. Accepted t
 repo; ChatGPT is a drafting window, not storage.
 
 Either way the packet is assembled deterministically, which is what the manual packet discipline in
-`engine/01-packet-architecture.md` was doing by hand.
+`framework/workflow/context-packets.md` was doing by hand.
 
 ## The three principles
 
@@ -121,7 +120,7 @@ that surprise people:
 - **The climax is never narrated.** The Finale beat is played in scene. This is the most common
   structural failure in generated audio drama.
 - **The lead is in every scene, or the scene is marked `reported`.** Emerald Harbor is first person:
-  the listener only ever knows what Jack knows.
+  Jack is the sole active viewpoint. Future Mariko first-person sections are deferred, with no debut date; they require explicit format and tooling changes.
 - **Register discipline.** Modern idiom, therapy-speak and corporate cant are flagged. A period-flavoured
   pulp voice does not say "boundaries", "processing", "circle back", or "okay".
 - **Cold-open shape rotates.** Seven shapes; you may not repeat either of the last two episodes'. Every
@@ -129,7 +128,7 @@ that surprise people:
 - **An episode marked `standalone` may plant arc crumbs but may not pick one up.** Seeding series
   material from a self-contained episode is exactly how a procedural keeps its ending compressible;
   *advancing* or *closing* a series thread requires the listener to have heard an earlier episode.
-  Crumbs are capped at two per episode, and the reset must be restored by the Final Image.
+  Crumbs are capped at two per episode. Case closure does not reset earned relationship changes.
 - **No two episodes may share a premise cell.** Engine, pairing and ending together must be unique. Left
   untracked, the effective premise space of a fixed-cast show is about a dozen episodes endlessly
   re-skinned.
@@ -140,11 +139,10 @@ that surprise people:
 ## Repository layout
 
 ```
-engine/             the show's laws: authorial intent, franchise engine, voice lock, pipeline
 packets/            dated record of how the show got decided; an archive, not a working directory
 framework/          the method: beat sheets, franchise types, premise taxonomy, doctrine, grammar
 prompts/            one prompt per pipeline stage
-templates/          blank forms for hand-authored bible documents
+templates/          live scaffold Jinja sources and optional authoring forms
 dramakit/           the tooling
 series/emerald-harbor/
   bible/            prose canon (the authority) plus YAML mirrors (what the tooling reads)
@@ -153,10 +151,10 @@ series/emerald-harbor/
   episodes/S01E01/  the pipeline artifacts for one episode
 ```
 
-`engine/` is specific to this show and ranks above `framework/`, which is series-agnostic mechanics.
+Creative rules live in the series bible; `framework/` holds shared mechanics and workflow.
 Where a bible character card and its YAML mirror overlap, the card is the authority on prose and the
 mirror is the authority on the structured fields the tooling reads; change both in the same commit
-(`engine/07-repo-hygiene.md`).
+(`framework/workflow/repository-maintenance.md`).
 
 Do not tidy `packets/`. It is the record of how the show's decisions got made, and it is worth more as
 history than as documentation.

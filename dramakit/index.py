@@ -186,7 +186,8 @@ def render_bible_index(repo: SeriesRepo) -> str:
                 c.character_id,
                 c.name,
                 c.performer.value,
-                c.voice.voice_id if c.voice else "\u2014",
+                (repo.series.human.performer_id if c.character_id == repo.series.human.character_id
+                 and c.performer.value == "human" else c.voice.voice_id if c.voice else "\u2014"),
             ]
             for c in sorted(in_role, key=lambda c: c.character_id)
         ]
@@ -330,3 +331,4 @@ def write_indexes(repo: SeriesRepo) -> list[Path]:
     for path, content in mapping.items():
         write_text(path, content)
     return sorted(mapping.keys())
+

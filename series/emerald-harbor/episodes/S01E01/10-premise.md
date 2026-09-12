@@ -48,4 +48,5 @@ unrelated material and is owed to.
 
 ## Out of bounds this episode
 Season antagonist defeat; the bearer certificate; Katsura; the girl-kin / fallen-family material; Mist
-as a spell engine; Midnight = Mariko.
+as a spell engine; a Mariko/Midnight identity-reveal twist (Jack already knows).
+

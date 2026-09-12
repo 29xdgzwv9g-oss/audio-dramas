@@ -31,11 +31,12 @@ The Shadow (radio/pulp sincerity), pulp magazine adventure (Black Mask / early h
 
 ## Character voices (where they live)
 - **Regulars:** `bible/characters/character-00N-*.md` → section **Voice Lock + example lines**
-- **Guests:** thin `templates/guest-card.md` (3 voice tells) until promoted
-- **Protocol / blind test:** `engine/03-voice-lock.md`
-- **Weekly drafting:** paste **excerpts** only (10–20 lines), not full sheets — see `engine/08-bible-vs-packet.md`
+- **Guests:** thin `templates/authoring/guest-card.md` (3 voice tells) until promoted
+- **Protocol / blind test:** `framework/workflow/voice-consistency.md`
+- **Weekly drafting:** paste **excerpts** only (10–20 lines), not full sheets — see `framework/workflow/bible-and-packets.md`
 
 Homogenization red flags: everyone witty in the same rhythm; everyone “doing noir narration” in dialogue; villain = darker clone of hero.
 
 ## House rules
-`engine/05-authorial-intent.md` outranks model taste. Revision gate: `engine/02-anti-slop-checklist.md`.
+`series/emerald-harbor/bible/authorial-intent.md` outranks model taste. Revision gate: `framework/workflow/draft-checklist.md`.
+

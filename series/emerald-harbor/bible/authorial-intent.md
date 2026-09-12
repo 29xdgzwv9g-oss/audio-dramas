@@ -74,3 +74,19 @@ If Jack sounds ashamed of being a man, or the femme fatale sounds like a diversi
 
 ## Mist (pointer)
 Full rules: `series/emerald-harbor/bible/mist-rules.md`. Soft unexplained weird (mannequin principle); tech/organic interface; city pressure. Prefer positive directives; few structural limits — don’t turn Mist into a spell system or the weekly A-plot.
+
+
+## Current foundation decisions
+I use the broader crime-and-intrigue engine in `series-foundation.md`. Jack is a cynical idealist;
+technology has genuine benefits and his distrust is a weakness as well as a defense. I retain his
+analog character without making him invariably right about modern methods.
+
+I keep Jack as the sole active first-person viewpoint, potentially for multiple seasons. Mariko is
+my second protagonist; her first-person sections are deferred with no debut date. Jack already knows
+Midnight is Mariko. Secrets concern her actions; her surname remains separately protected.
+
+I preserve earned relationship changes between cases. Mariko's glamour and moral center coexist;
+coercion of innocents has consequences, and attraction does not excuse harm. The physical bearer
+certificate promises her independence and control, but its precise properties remain unresolved.
+I define any property before a plot outcome depends on it. Earlier founding-issue privileges are
+superseded proposals. These decisions govern older examples throughout the bible.

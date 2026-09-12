@@ -26,7 +26,7 @@ Tone model: **Fallout mannequins** — odd, persistent, slightly wrong, never fu
 Prefer positive craft. Only these hard fences:
 1. **Never fully explain** the Mist’s origin or ontology in a tidy speech.
 2. **Do not build a spell list / mana system** — no leveling Mist powers as the episode engine.
-3. **Identity-crime procedural stays the A-plot.** Mist flavors and complicates; it doesn’t replace cases with dungeon fantasy.
+3. **Human crime and intrigue stay the A-plot.** Mist flavors and complicates; it doesn’t replace cases with dungeon fantasy.
 4. **Mist is not a chatty ally** or party mascot that solves plots on request.
 
 ## Audio

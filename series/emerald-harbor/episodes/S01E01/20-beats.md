@@ -102,4 +102,5 @@ Back at Jack’s office, the Singer receives a routine recovery-service offer on
 **Want:** stop the calls; keep earning under her own name. **Diction:** practical — sets, fees, bookings, permissions. Clerk = equipment/invoices; proprietor = closing times/repair costs; contractor = evasive commercial assurances.
 
 ## Out of bounds (honored this draft)
-No Midnight=Mariko reveal; no bearer certificate / Katsura / girl-kin / fallen-family; no corporate name or season-antagonist defeat; no Mist as clue/solution; no lie-cure or wound dump; no locked singer name or expanded city lore; no Act scripts.
+Jack already knows Mariko is Midnight; no identity-reveal twist; no bearer certificate / Katsura / girl-kin / fallen-family; no corporate name or season-antagonist defeat; no Mist as clue/solution; no lie-cure or wound dump; no locked singer name or expanded city lore; no Act scripts.
+

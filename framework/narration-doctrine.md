@@ -26,14 +26,13 @@ The rest of this section covers the first decision. The second is below, under "
 ### Option A — the lead narrates, in first person
 
 The human performer plays the lead and narrates. First person, and the narration is the spine: the
-listener rides inside one consciousness for the whole run.
+listener rides inside one consciousness at a time. The current tooling supports one configured narrator.
 
 This is the pulp radio and hardboiled inheritance, and when a show's identity is that voice, nothing
 else substitutes for it. The narrator is not describing the scene, he is *in* it, and the gap between
 what he notices and what he admits is where the character lives.
 
-The cost is not in performance — see below — but in craft. First person means the listener only ever
-knows what the lead knows, so every scene has to be one he is present for or one he is told about. The
+The cost is not in performance — see below — but in craft. With a single active viewpoint the listener receives only what the lead can know, so every scene has to be one he is present for or one he is told about. The
 `lead_present_or_reported` rule enforces exactly that.
 
 ### Option B — a separate narrator, in third person
@@ -162,3 +161,12 @@ and pronunciation notes for anything in that scene are inlined.
 Export is idempotent per line via content hashes. Rewriting one exchange re-renders that exchange
 rather than the episode, which over two hundred episodes is the difference between a tolerable
 synthesis bill and an absurd one, and between a twenty-minute pickup session and a full re-record.
+
+
+## Deferred multiple first-person viewpoints
+
+First-person fiction can use different narrators in separate sections. The current parser and export
+route narration to one series narrator; changing speakers in prose does not implement that format.
+I keep future viewpoint options in the series foundation until explicitly activated. Before enabling
+one I implement section-level narrator routing, validation, export and character-knowledge tracking.
+I then switch only at clear act or episode boundaries, never midway through a scene.

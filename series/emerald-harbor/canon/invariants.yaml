@@ -1,5 +1,5 @@
 schema_version: 1
-# Derived from engine/05-authorial-intent.md and bible/mist-rules.md. The prose files remain the
+# Derived from series/emerald-harbor/bible/authorial-intent.md and bible/mist-rules.md. The prose files remain the
 # authority; these are the mechanically checkable edges of them.
 invariants:
   - invariant_id: inv-no-mythos-lecture
@@ -12,8 +12,8 @@ invariants:
     kind: never
     severity: error
     tripwires: ["mist power", "channels the mist", "mist ability"]
-  - invariant_id: inv-identity-crime-a-plot
-    rule: "The identity-crime procedural stays the A-plot. Mist flavours; it does not replace cases."
+  - invariant_id: inv-crime-intrigue-a-plot
+    rule: "Human crime and intrigue drive the A-plot; identity crime is optional. Mist does not replace cases."
     kind: always
     severity: error
     tripwires: []
@@ -29,12 +29,26 @@ invariants:
     kind: always
     severity: error
     tripwires: ["androgynous", "not really a femme fatale"]
-  - invariant_id: inv-midnight-reveal-gated
-    rule: "Midnight is not revealed to be Mariko without separate approval."
-    kind: not_before
-    until_season: 2
+  - invariant_id: inv-midnight-known
+    rule: "Jack already knows Mariko works as Midnight; secrets concern her actions, not the connection."
+    kind: always
     severity: error
-    tripwires: ["Midnight is Mariko", "reveals she is Mariko"]
+    tripwires: []
+  - invariant_id: inv-jack-active-viewpoint
+    rule: "Jack alone narrates in first person for now. Mariko POV is deferred with no debut date; no private cutaways."
+    kind: always
+    severity: error
+    tripwires: []
+  - invariant_id: inv-beneficial-technology
+    rule: "Technology has genuine benefits. Jack's distrust can be mistaken and costly; analog evidence is not infallible."
+    kind: always
+    severity: error
+    tripwires: []
+  - invariant_id: inv-certificate-unresolved
+    rule: "The certificate is physical and sought for independence/control. Exact benefits are unresolved; define a property before a plot depends on it. No invented immunity."
+    kind: always
+    severity: error
+    tripwires: []
   - invariant_id: inv-katsura-unrevealed
     rule: "The Katsura family name stays unrevealed."
     kind: not_before
@@ -42,7 +56,7 @@ invariants:
     severity: error
     tripwires: ["Katsura"]
   - invariant_id: inv-no-certificate-in-s1
-    rule: "Mariko does not acquire the blank bearer certificate in season one."
+    rule: "Mariko does not acquire the bearer certificate in season one."
     kind: not_before
     until_season: 2
     severity: error
@@ -62,3 +76,4 @@ invariants:
     kind: never
     severity: error
     tripwires: ["cured of", "no longer believes that distance"]
+

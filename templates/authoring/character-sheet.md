@@ -76,3 +76,4 @@ Required before dialogue. Keep examples short (1–3 lines each).
 
 ## Open questions (forbidden to invent in drafts)
 -
+

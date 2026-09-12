@@ -40,7 +40,7 @@ Two channels, different textures — do not flatten both into the same clipped b
 **Dialogue sample (longer under pressure — still Jack):**
 > JACK: I’m not asking if you recognize her. I’m asking what the voice did between the words — the pause, the breath, the place it didn’t sound like a person in a room with you.
 
-## Midnight (mask only this episode — Mariko unrevealed)
+## Midnight (professional presentation; Jack knows she is Mariko)
 Opposite rhythm to Jack: fluid, teasing, often a sentence ahead; uses silence and double meanings.
 
 - **Diction:** Sharp, modern; light Japanese color OK; never subtitle-lecture.
@@ -70,3 +70,4 @@ Call her **the Singer** on the page until a name is locked (options in `20-beats
 - **Clerk:** Equipment, invoices, overtime — bureaucratic, not poetic.
 - **Proprietor(s):** Closing times, repair costs, fear of damage/law — plain citizen pressure.
 - **Contractor (AOW):** Evasive commercial assurances; smooth complete sentences until cornered; never Jack’s weather talk.
+

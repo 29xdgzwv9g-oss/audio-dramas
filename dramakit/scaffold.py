@@ -2,7 +2,7 @@
 
 Every writer here goes through a pydantic model and `write_yaml`: nothing constructs the
 YAML text directly, so a scaffolded file cannot drift from the schema it will later be
-loaded against. Markdown stubs are rendered from jinja2 templates defined below, sourced
+loaded against. Markdown stubs are rendered from jinja2 templates in templates/scaffold/, sourced
 from the framework's own beat sheets rather than hardcoded prose, so a change to the
 method (a beat renamed, an act's percentage span moved) flows straight into new stubs.
 """
@@ -11,7 +11,6 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
-from textwrap import dedent
 
 import jinja2
 
@@ -71,162 +70,16 @@ def _character_display_name(character_id: str) -> str:
 
 # --------------------------------------------------------------------------- templates
 
-_BIBLE_PROSE_TEMPLATES: dict[str, jinja2.Template] = {
-    "premise.md": jinja2.Template(
-        dedent(
-            """\
-            # {{ series.title }} — Premise
-
-            _TBD — the one-paragraph pitch: what the show is, who is in it, and why an
-            episode happens every week._
-            """
-        )
-    ),
-    "tone.md": jinja2.Template(
-        dedent(
-            """\
-            # {{ series.title }} — Tone
-
-            _TBD — comparable shows, register (comic/serious/mixed), and the sound of the
-            prose itself._
-            """
-        )
-    ),
-    "world.md": jinja2.Template(
-        dedent(
-            """\
-            # {{ series.title }} — World
-
-            _TBD — the setting's rules, what makes it distinct, and what a listener needs
-            to accept once at the start and never be told again._
-            """
-        )
-    ),
-    "style.md": jinja2.Template(
-        dedent(
-            """\
-            # {{ series.title }} — Style Guide
-
-            _TBD — sentence-level house style for narration and dialogue: what this show
-            never does, borrowed from `framework/narration-doctrine.md`._
-            """
-        )
-    ),
-}
-
-_PREMISE_TEMPLATE = jinja2.Template(
-    dedent(
-        """\
-        # {{ episode_id }} — Premise
-
-        ## Logline
-
-        _TBD — one sentence: hero, goal, obstacle, stakes, in the shape of what happens._
-
-        ## Story DNA
-
-        - **Hero:** {{ lead_name }}
-        - **Goal:** _TBD_
-        - **Obstacle:** _TBD_
-        - **Stakes:** _TBD_
-
-        ## Ledger Cell
-
-        Choose this cell against `canon/ledger.usage.yaml`: pick an unused, or
-        least-used, combination rather than the first one that comes to mind.
-
-        - **Story engine:** _TBD_
-        - **Pairing:** _TBD_
-        - **Primary location:** _TBD_
-        - **Escalation shape:** _TBD_
-        - **Theme facet:** _TBD_
-        - **Ending type:** _TBD_
-
-        ## Season Arc Beats Served
-
-        {% if arc_beats -%}
-        {% for beat in arc_beats %}
-        - `{{ beat.beat_id }}` (target episode {{ beat.target_episode }}): {{ beat.description }}
-        {% endfor -%}
-        {% else -%}
-        None. This episode is not currently slotted against a season-arc beat and should
-        stay standalone.
-        {% endif %}
-        """
+def _template(root: Path, name: str) -> jinja2.Template:
+    environment = jinja2.Environment(
+        loader=jinja2.FileSystemLoader(root / "templates" / "scaffold"),
+        undefined=jinja2.StrictUndefined,
+        autoescape=False,
     )
-)
-
-_BEATS_TEMPLATE = jinja2.Template(
-    dedent(
-        """\
-        # {{ episode_id }} — Beats
-
-        {% for letter in storyline_letters %}
-        # Storyline {{ letter }}
-
-        {% for act in acts %}
-        ## {{ act.name }} ({{ act.start_pct }}\u2013{{ act.end_pct }}%)
-
-        {% for beat in beats_by_act.get(act.id, []) %}
-        ### {{ beat.name }}{% if beat.pillar %} \u2605 pillar{% endif %}
-
-        > {{ beat.purpose }}
-
-        {% endfor %}
-        {% endfor %}
-        {% endfor %}
-        """
-    )
-)
-
-_SCENES_TEMPLATE = jinja2.Template(
-    dedent(
-        """\
-        # {{ episode_id }} — Scene Cards
-
-        A card with no emotional turn should be a line of narration instead.
-
-        {{ table }}
-        """
-    )
-)
-
-_SCRIPT_TEMPLATE = jinja2.Template(
-    dedent(
-        """\
-        ---
-        episode_id: {{ episode_id }}
-        title: {{ title | tojson }}
-        ---
-
-        ## SCENE 1 \u2014 {{ scene_slug }}
-        @location: {{ location }}
-        @cast: {{ lead_id }}
-        @time: night
-        @act: cold_open
-        @beats: opening_image
-
-        AMBIENCE: {{ ambience }}
-
-        NARRATION: {{ narration }}
-
-        {{ lead_name }}: {{ dialogue }}
-        """
-    )
-)
-
-_SUMMARY_TEMPLATE = jinja2.Template(
-    dedent(
-        """\
-        # {{ episode_id }} — Rolling Summary
-
-        _TBD — replace with the finished episode's summary once it is voiced._
-
-        Keep this under about 150 words: it is what keeps later context packs bounded as
-        the series grows past what any single prompt can hold in full.
-        """
-    )
-)
+    try:
+        return environment.get_template(name + ".md.j2")
+    except jinja2.TemplateNotFound as exc:
+        raise RepoError(f"missing scaffold template: templates/scaffold/{name}.md.j2") from exc
 
 
 def _markdown_table(headers: list[str], rows: list[list[str]]) -> str:
@@ -283,8 +136,8 @@ def new_series(
 
     write_yaml(series_dir / "bible" / "pronunciation.yaml", Pronunciation())
 
-    for filename, template in _BIBLE_PROSE_TEMPLATES.items():
-        write_text(series_dir / "bible" / filename, template.render(series=series))
+    for name in ("premise", "tone", "world", "style"):
+        write_text(series_dir / "bible" / f"{name}.md", _template(root, f"bible-{name}").render(series=series))
 
     write_yaml(series_dir / "canon" / "invariants.yaml", InvariantFile())
     write_yaml(series_dir / "canon" / "threads.yaml", ThreadFile())
@@ -379,31 +232,31 @@ def episode_stub_files(repo: SeriesRepo, episode_id: str) -> dict[Path, str]:
     season_arc = repo.season_arc(episode.season)
 
     files: dict[Path, str] = {
-        repo.episode_file(episode_id, PREMISE_FILE): _render_premise(episode, lead, season_arc),
-        repo.episode_file(episode_id, BEATS_FILE): _render_beats(episode, sheet),
+        repo.episode_file(episode_id, PREMISE_FILE): _render_premise(repo, episode, lead, season_arc),
+        repo.episode_file(episode_id, BEATS_FILE): _render_beats(repo, episode, sheet),
         repo.episode_file(episode_id, SCENES_FILE): _render_scenes(repo, episode),
         repo.episode_file(episode_id, SCRIPT_FILE): _render_script(repo, episode, lead, sheet),
-        repo.episode_file(episode_id, SUMMARY_FILE): _render_summary(episode),
+        repo.episode_file(episode_id, SUMMARY_FILE): _render_summary(repo, episode),
     }
     return files
 
 
-def _render_premise(episode: Episode, lead: Character, season_arc: SeasonArc | None) -> str:
+def _render_premise(repo: SeriesRepo, episode: Episode, lead: Character, season_arc: SeasonArc | None) -> str:
     arc_beats = []
     if season_arc is not None:
         arc_beats = [b for b in season_arc.beats if b.target_episode == episode.episode]
-    return _PREMISE_TEMPLATE.render(
+    return _template(repo.root, "premise").render(
         episode_id=episode.episode_id,
         lead_name=lead.name,
         arc_beats=arc_beats,
     )
 
 
-def _render_beats(episode: Episode, sheet) -> str:
+def _render_beats(repo: SeriesRepo, episode: Episode, sheet) -> str:
     beats_by_act: dict[str, list[BeatDef]] = {}
     for beat in sheet.beats:
         beats_by_act.setdefault(beat.act or "", []).append(beat)
-    return _BEATS_TEMPLATE.render(
+    return _template(repo.root, "beats").render(
         episode_id=episode.episode_id,
         storyline_letters=["A", "B"],
         acts=sheet.acts,
@@ -416,7 +269,7 @@ def _render_scenes(repo: SeriesRepo, episode: Episode) -> str:
     headers = ["#", "Location", "Cast", "Act", "Beats", "Conflict", "Turn (+/-)"]
     rows = [[str(i), "", "", "", "", "", ""] for i in range(1, n + 1)]
     table = _markdown_table(headers, rows)
-    return _SCENES_TEMPLATE.render(episode_id=episode.episode_id, table=table)
+    return _template(repo.root, "scenes").render(episode_id=episode.episode_id, table=table)
 
 
 def _render_script(repo: SeriesRepo, episode: Episode, lead: Character, sheet) -> str:
@@ -428,7 +281,7 @@ def _render_script(repo: SeriesRepo, episode: Episode, lead: Character, sheet) -
     )
     #: Front matter requires a non-empty title; a freshly slotted episode may not have one yet.
     title = episode.title or f"Untitled \u2014 {episode.episode_id}"
-    return _SCRIPT_TEMPLATE.render(
+    return _template(repo.root, "script").render(
         episode_id=episode.episode_id,
         title=title,
         scene_slug=(episode.title or "COLD OPEN").upper(),
@@ -437,12 +290,14 @@ def _render_script(repo: SeriesRepo, episode: Episode, lead: Character, sheet) -
         lead_name=lead.name.upper(),
         ambience=f"{location.replace('-', ' ')}, low and steady; replace before drafting.",
         narration=(
-            f"{lead.name} had no reason yet to expect the day would go sideways. "
+            ("I have no reason yet to expect trouble. " if repo.series.narration.narrator_person == "first"
+             else f"{lead.name} had no reason yet to expect trouble. ") +
             "[placeholder narration \u2014 replace before drafting]"
         ),
         dialogue="[placeholder line \u2014 replace before drafting]",
     )
 
 
-def _render_summary(episode: Episode) -> str:
-    return _SUMMARY_TEMPLATE.render(episode_id=episode.episode_id)
+def _render_summary(repo: SeriesRepo, episode: Episode) -> str:
+    return _template(repo.root, "summary").render(episode_id=episode.episode_id)
+

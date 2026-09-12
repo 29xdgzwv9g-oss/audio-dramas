@@ -31,7 +31,7 @@ Can Jack and Mariko defeat those who trade in human identities without making ow
 | Who | Season want |
 | --- | --- |
 | Jack | Assemble a provable case against the corporate operation profiting from identity crimes and **stop its current operation**. |
-| Mariko | Preserve Jack as an **independent** investigator she can still work with — even when binding him would make the certificate hunt easier. (Locked agenda prize remains the blank bearer certificate; S1 must not complete it.) |
+| Mariko | Preserve Jack as an **independent** investigator she can still work with — even when binding him would make the certificate hunt easier. (Locked agenda prize remains the physical bearer certificate (precise benefits unresolved); S1 must not complete it.) |
 
 ## Lie facets under pressure
 Applications of locked lies — not replacements.
@@ -62,3 +62,4 @@ Jack secures a concrete defeat of the **season** identity operation; Mariko acce
 ## Parked (NOT canon — see proposals packet)
 - Innocent-girl last-second save as finale shape
 - Mariko fallen/estranged high family; young kin as hinge/finale landmine
+

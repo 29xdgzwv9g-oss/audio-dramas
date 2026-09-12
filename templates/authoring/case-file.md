@@ -34,3 +34,4 @@ mystery_question: ""
 - [ ] Location/district audio noted
 - [ ] Authorial intent + Jack/Mariko lies not violated
 - [ ] Anti-slop checklist ready after beats
+

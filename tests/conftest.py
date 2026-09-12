@@ -21,6 +21,7 @@ def _write_yaml(path: Path, data: dict) -> None:
 @pytest.fixture
 def repo(tmp_path: Path) -> SeriesRepo:
     shutil.copytree(_FRAMEWORK_SRC, tmp_path / "framework")
+    shutil.copytree(_FRAMEWORK_SRC.parent / "templates", tmp_path / "templates")
 
     series_dir = tmp_path / "series" / "test-series"
 
@@ -143,3 +144,4 @@ SILENCE: 1200
 NARRATION: She had been on that fire escape twice before, and both times
     she had come down poorer   than she went up.
 """
+

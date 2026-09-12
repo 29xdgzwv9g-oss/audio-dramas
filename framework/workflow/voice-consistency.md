@@ -21,3 +21,4 @@ Distinct character voices are a **hard gate**, not a vibe.
 
 ## Blind test (mandatory before dialogue lock)
 Strip names from 9 lines (3 characters × 3). A reader should assign speakers correctly ≥7/9. If not, revise voice cards first, then lines.
+

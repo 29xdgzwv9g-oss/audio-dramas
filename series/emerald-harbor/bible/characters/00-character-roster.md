@@ -1,6 +1,6 @@
 ---
 next_file: "../mist-rules.md"
-template: "/templates/character-sheet.md"
+template: "/templates/authoring/character-sheet.md"
 ---
 
 # Character Roster — Emerald Harbor
@@ -11,3 +11,4 @@ template: "/templates/character-sheet.md"
 | 002 | Mariko (Midnight; Katsura unrevealed) | femme fatale / foil | complete | **locked** E/D/C | **locked** D (bearer certificate) | active | [character-002-mariko.md](character-002-mariko.md) |
 
 Guests: thin cards only when cast.
+

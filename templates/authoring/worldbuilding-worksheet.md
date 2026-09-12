@@ -26,3 +26,4 @@ role: primary_world_doc
 ## 13. Open questions (forbidden to invent casually)
 ## 14. Consistency checklist (AI)
 ## Doc map (snapshot vs worksheet vs mist file)
+

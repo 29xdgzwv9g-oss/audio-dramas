@@ -15,7 +15,7 @@ performed_by: "AI female (primary)"
 
 # Character Sheet: Mariko / Midnight
 
-Series regular. Full bible card for AI consistency. Episode packets use thin excerpts only — see `engine/08-bible-vs-packet.md`.
+Series regular. Full bible card for AI consistency. Episode packets use thin excerpts only — see `framework/workflow/bible-and-packets.md`.
 Rename note: Claude keepers used Miyuki / Nao; canon public mononym is **Mariko**. Strip VTuber-core and any androgynous Midnight.
 
 ## Public name (locked)
@@ -39,7 +39,7 @@ Rename note: Claude keepers used Miyuki / Nao; canon public mononym is **Mariko*
 - **Public role / cover:** Information broker and identity architect. Clients buy Midnight’s results; few meet Mariko in meatspace. No corporate loyalty badge.
 - **Private wound (LOCKED):** She once made a private declaration of love (intimate recording / unguarded self); later she heard that voice — or a persona forged from it — selling fake devotion to strangers. Identity-commodification horror; not platform-lecture, not VTuber-core.
 - **Need (LOCKED):** To ask someone to stay without forging a dependency — no leverage, debt, trap, or manufactured reason they cannot leave.
-- **Want / agenda prize (LOCKED):** A blank bearer certificate from the founding issue — one identity the corporation has no right to copy, sell, or revoke. (Weekly case wants still ride on case files; this is her longer prize.)
+- **Want / agenda prize (LOCKED):** A physical bearer certificate she believes offers substantial independence and control. Its exact benefit and mechanism remain unresolved; see `../series-foundation.md`. (Weekly case wants still ride on case files; this is her longer prize.)
 - **Strength:** Social engineering, systems fluency, calm under masks, strategic femininity, reading rooms two moves ahead.
 - **Flaw:** Cannot stop performing; intimacy feels like exposure; will choose control over honesty when scared.
 - **Lie she believes (LOCKED):** Every intimate truth becomes a weapon once another person possesses it.
@@ -88,7 +88,7 @@ Rename note: Claude keepers used Miyuki / Nao; canon public mononym is **Mariko*
 
 ## Personality (keepers)
 - Highly intelligent / perceptive; identifies leverage fast.
-- Strategic and pragmatic toward her agenda; accepts necessary collateral; avoids needless cruelty.
+- Strategic and pragmatic toward her agenda; makes hard bargains; does not casually sacrifice innocents. Harmful manipulation carries consequences and requires repair.
 - Independent and control-focused; fiercely protects autonomy.
 - Uses femininity as multifaceted tool: charm, aesthetic, intuition, curated vulnerability — conscious competence, not weakness.
 - Guarded / secretive; trust earned slowly if ever.
@@ -144,9 +144,21 @@ Rename note: Claude keepers used Miyuki / Nao; canon public mononym is **Mariko*
 - Ban: androgyny-as-mystique; “not a femme fatale”; VTuber-core recentering; parasocial thinkpiece dialogue; stripping allure as “progress.”
 
 ## Open questions (forbidden to invent in drafts)
-- When Jack learns Midnight = Mariko (if not already partially known — clarify per episode meta).
+- Which particular actions Mariko conceals from Jack; the Mariko/Midnight connection is already known to him.
 - When anyone learns Katsura.
-- Exact corp holding the founding bearer certificates (names parked).
+- The certificate’s issuer, mechanism, benefit and limits (all unresolved).
 - Whether the stolen love-voice was a literal recording, a forged persona, or both.
 - Origin story beats (family / flight / Stacks years) — texture available from keepers, not locked chronology.
 - Full contact web and safehouse address — add when used.
+
+
+## Current foundation
+I treat Mariko as the second protagonist, with independent choices and stakes. Jack already knows
+Midnight is her professional persona; the audience need not wait for an identity reveal. I keep her
+first-person viewpoint deferred, without a debut date. Under Jack-only narration I reveal her actions
+through evidence available to him, not omniscient cutaways. Her surname remains separately gated.
+
+I give her a moral center beneath her methods: she does not casually trade innocent lives or sell
+another person’s intimate life for convenience. When she causes harm, allure does not erase its
+consequences. Beauty, flirtation and pleasure need not always be manipulation. She seeks the physical
+certificate for independence and control, but possession would not make genuine trust unnecessary.
