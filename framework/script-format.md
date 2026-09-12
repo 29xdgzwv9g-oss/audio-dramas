@@ -75,8 +75,8 @@ SILENCE: 1200
 
 | Tag | Kind | Performer | Notes |
 | --- | --- | --- | --- |
-| `NARRATION` | narration | synthesised narrator | Third person, past tense. The exposition channel. |
-| `INTERIOR` | interior | human | The lead's first-person present-tense private thought. |
+| `NARRATION` | narration | configured narrator's performer | Person, tense and knowledge follow the series configuration. Emerald Harbor: Jack, human, first person, present tense, no foreknowledge. |
+| `INTERIOR` | interior | configured lead's performer | The lead's brief first-person present-tense private thought. |
 | `<CHARACTER NAME>` | dialogue | resolved from the character file | Must resolve to a character in `@cast`. |
 | `SFX` | sfx | — | A discrete sound event. |
 | `MUSIC` | music | — | A music cue. Include an out as well as an in. |

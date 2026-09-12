@@ -103,6 +103,7 @@ from .rules_script import (  # noqa: E402
     speaker_in_scene_cast,
 )
 from .rules_structure import (  # noqa: E402
+    artifacts_present,
     act_ids_valid,
     arc_density,
     beat_ids_valid,
@@ -121,6 +122,7 @@ from .rules_structure import (  # noqa: E402
 #: the order the doctrine introduces the concern.
 RULES: tuple[Rule, ...] = (
     stage_gate_approved,
+    artifacts_present,
     beats_complete,
     pillar_beats_scened,
     act_ids_valid,
@@ -213,8 +215,8 @@ def _load_script(repo: SeriesRepo, episode_id: str) -> tuple[Script | None, list
         ]
 
 
-def validate_episode(repo: SeriesRepo, episode_id: str) -> Report:
-    episode = repo.episode(episode_id)
+def validate_episode(repo: SeriesRepo, episode_id: str, *, candidate: Episode | None = None) -> Report:
+    episode = candidate if candidate is not None else repo.episode(episode_id)
     script, script_findings = _load_script(repo, episode_id)
     ctx = RuleContext(
         repo=repo,

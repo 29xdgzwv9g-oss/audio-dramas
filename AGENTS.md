@@ -73,10 +73,25 @@ slotted → premised → beated → outlined → drafted → voiced → logged �
 Season planning (`prompts/10-season-plan.md`) and series creation (`prompts/00-series-bible.md`) sit
 above the episode pipeline.
 
-**Human approval is required at exactly two gates: the season plan and the episode premise.** Those are
-the decisions that determine whether a season is worth hearing. Everything after them is craft and can
-be checked mechanically. Do not advance past a gated stage without an `approvals` entry; the validator
-will stop you.
+**Review the season plan, the episode premise, and the finished script.** The episode code requires
+approval at `premised` and `locked`; the season plan records approval separately. The agent handles
+intermediate files, checks and revisions. Mechanical validation does not establish mystery fairness,
+voice quality or emotional credibility: also use `framework/review-rubric.md`. Record only approvals
+the creator actually gave. A changed story proposal must be reviewed again, not passed under an old
+approval. Do not enter a gated stage without the matching approval.
+
+## Current operating mode: subscription sessions
+
+Use an interactive agent with repository and terminal access as the operator. The Python commands
+assemble context, validate and export; they do not call an LLM and need no model API credits. The
+creator initiates a bounded task and reviews the result. Prefer `drama brief` even inside an agent
+session, so the stage prompt and its context travel together. Use one editing session at a time.
+
+When a second chat cannot edit the repository, give it one generated brief and bring its response
+back to the editing agent. Treat that response as a proposal until checked and saved. Report the
+branch/commit, episode, completed stage, exact next action and unresolved decisions when stopping.
+Do not require the creator to assemble packets, edit YAML or maintain indexes. Do not add API calls,
+paid services or unattended scheduling without a separate request.
 
 ## Commands
 

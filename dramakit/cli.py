@@ -109,6 +109,8 @@ def context(
     from .context import build_pack
 
     pack = build_pack(_repo(), episode_id, stage, scene=scene)
+    if pack.over_budget() and not report:
+        _fail(f"context exceeds budget ({pack.est_tokens()}/{pack.budget}); review with --report before drafting")
     typer.echo(pack.report() if report else pack.render())
     if pack.over_budget():
         typer.secho(
@@ -182,6 +184,8 @@ def brief(
     parts.append("---")
     parts.append(pack.render())
     brief_text = "\n\n".join(parts)
+    if len(brief_text) // 4 > pack.budget:
+        _fail(f"brief including prompt exceeds budget ({len(brief_text) // 4}/{pack.budget}); reduce context explicitly")
 
     if out is not None:
         out.write_text(brief_text, encoding="utf-8")
@@ -237,7 +241,7 @@ def stage(
         target = Stage(to)
     except ValueError:
         _fail(f"unknown stage {to!r}; expected one of {', '.join(s.value for s in Stage)}")
-    episode = repo.episode(episode_id)
+    episode = repo.episode(episode_id).model_copy(deep=True)
 
     if target in GATED_STAGES and episode.approval_for(target) is None:
         if not by:
@@ -254,15 +258,14 @@ def stage(
         )
 
     episode.stage = target
-    repo.save_episode(episode)
-
-    report = validate_episode(repo, episode_id)
+    report = validate_episode(repo, episode_id, candidate=episode)
     if report.errors() and not force:
         typer.echo(report.render())
         _fail(
             f"{episode_id} does not validate at stage {target.value!r}; fix the errors or pass "
             "--force"
         )
+    repo.save_episode(episode)
     typer.secho(f"{episode_id} is now {target.value}", fg=typer.colors.GREEN)
 
 

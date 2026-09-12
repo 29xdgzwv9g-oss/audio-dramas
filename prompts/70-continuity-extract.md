@@ -16,7 +16,9 @@ record the episode's premise cell.
 ## Extract from the script, not from the plan
 
 Read the script. The premise and beat files describe intent; the script is what happened. Where they
-disagree, the script is canon and the delta records the script.
+disagree, record what the script actually depicts and flag the discrepancy for review. The delta is
+proposed continuity until the episode is locked with human approval. A draft never overrides accepted
+canon merely because it was written later. Writing packets use only approved, locked earlier episodes.
 
 ## The delta
 

@@ -24,16 +24,19 @@ Three ideas carry the whole thing.
 
 **Canon is data.** Everything a future episode must not contradict lives in structured YAML — characters,
 locations, facts, threads, invariants. Scripts are text artifacts parsed into a line model. Every index
-and board is generated. Nothing important is stored in two places.
+and board is generated. Prose cards and structured mirrors currently overlap; update them together
+when a shared fact changes and report any conflict instead of silently choosing a version.
 
 **Episodes move through a pipeline.** Premise, beats, scene outline, draft, voice pass, continuity
-extraction. Each stage is a separate model call with a narrow job and a check before the next one runs.
+extraction. Each stage is a bounded writing task with a check before the next one runs. An interactive
+agent currently performs these tasks; the Python tooling does not call a model API.
 Scenes are drafted one at a time with the previous scene in context, which is what keeps voice and
 continuity from drifting across an episode.
 
 **Nothing browses the repository.** Each stage receives a context pack assembled deterministically from
-canon, filtered to the entities in play, and sized to a token budget. Rolling per-episode summaries
-stand in for scripts, so the pack stays bounded whether the series has four episodes or two hundred.
+canon, filtered to the entities in play, with an estimated token-budget check. Only approved, locked
+earlier episodes contribute facts and recent summaries. Relevant facts are not silently truncated;
+an oversized brief must be reduced explicitly before drafting.
 
 Two safeguards do most of the work of keeping a long run watchable. A usage ledger records each
 episode's coordinates in a premise space — story engine, cast pairing, location, escalation shape, theme
@@ -57,7 +60,8 @@ types, are in `framework/stc-tv/franchise-types.yaml`.
 
 Two separate decisions, and conflating them causes most of the confusion. **Whose head the show is in**
 is a writing decision: Emerald Harbor is first person, present tense, Jack's. **Who speaks the words** is
-a production decision: currently synthesis, for every role. The first is a lock; the second is one field
+a production decision: Jack is human-performed by the creator; all other roles are synthesised.
+The first is a lock; the second is one field
 per character and is reversible without re-rendering anyone else's audio, because the export manifest
 carries a content hash per line. `framework/narration-doctrine.md` has the full reasoning.
 
@@ -72,10 +76,14 @@ drama validate                            # every rule
 
 Then work the board. `drama status` always knows the next action for every episode.
 
-Two workflows are both first-class. Inside Cursor, an agent runs `drama context` and writes the files
-directly. In ChatGPT, `drama brief` prepends the stage prompt to the same packet so the whole thing is
-one paste; accepted text comes back into the repo. Either way the packet is assembled
-deterministically, filtered to the entities in play, and reported against a token budget.
+With a repository-capable agent, ask it to run `drama brief` and carry out the next stage, save the
+artifacts, validate them and report back. This is the preferred subscription-only workflow: no model
+API credits are needed by the Python tools. Session/model usage limits still apply.
+
+If you choose a chat without file-editing access for a second opinion, send one generated brief and
+return its response to the editing agent for integration. You do not need to manually assemble files
+or keep continuity in chat history. Keep one active editing session and hand off by branch/commit,
+episode and stage. `AGENTS.md` describes the review gates and session checkpoint.
 
 ## Layout
 

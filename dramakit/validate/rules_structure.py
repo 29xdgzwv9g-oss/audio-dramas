@@ -10,11 +10,33 @@ from collections.abc import Iterable
 from typing import TYPE_CHECKING
 
 from dramakit.schemas import GATED_STAGES, ChangeCategory, Severity, Stage
+from dramakit.loader import PREMISE_FILE, BEATS_FILE, SCENES_FILE, SCRIPT_FILE, SUMMARY_FILE
 
 from . import Finding
 
 if TYPE_CHECKING:
     from . import RuleContext
+
+
+def artifacts_present(ctx: "RuleContext") -> Iterable[Finding]:
+    if ctx.episode is None:
+        return
+    requirements = (
+        (Stage.PREMISED, PREMISE_FILE),
+        (Stage.BEATED, BEATS_FILE),
+        (Stage.OUTLINED, SCENES_FILE),
+        (Stage.DRAFTED, SCRIPT_FILE),
+        (Stage.LOGGED, SUMMARY_FILE),
+    )
+    for minimum, filename in requirements:
+        if ctx.episode.stage.order() < minimum.order():
+            continue
+        path = ctx.repo.episode_file(ctx.episode.episode_id, filename)
+        if not path.is_file() or not path.read_text(encoding="utf-8").strip():
+            yield Finding(
+                rule=artifacts_present.__name__, severity=Severity.ERROR,
+                message=f"stage {ctx.episode.stage.value!r} requires non-empty {filename}",
+            )
 
 
 def stage_gate_approved(ctx: "RuleContext") -> Iterable[Finding]:

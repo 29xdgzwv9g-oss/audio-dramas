@@ -48,12 +48,12 @@ storylines:
       b_story: "Midnight makes presence part of the price; Jack refuses authority over anyone else's recording."
       fun_and_games: "Working the session against the contractor's smooth claim, recording his wording rather than accepting it."
       midpoint: "The voice is genuine and the consent is false: real words rearranged, the restriction removed."
-      bad_guys_close_in: "The assembler has more of her than one session, and the deadline is still running."
-      all_is_lost: "What proves her innocent also proves how little of her own voice she controls."
-      dark_night_of_the_soul: "Jack sits with having been able to prove only a boundary, not a wrong."
-      break_into_3: "Midnight's own terms show him the argument: prove the limit, not the crime."
-      finale: "He establishes what she did not say, and the collection collapses."
-      final_image: "The office as it was, the offer in his pocket, the rain unchanged."
+      bad_guys_close_in: "The contractor circulates edited consent, the club cancels her appearance, and the proprietor abandons the collection watch."
+      all_is_lost: "The Singer asks Jack to stop; the original session proves its limits but not who made the demands, and the collection watch has collapsed."
+      dark_night_of_the_soul: "Jack sits with the Singer and returns to her actual permission; Midnight distinguishes evidence possessed from proof still needed."
+      break_into_3: "With her freely chosen participation, the Singer requests an accounting from the contractor while Jack observes and Midnight records."
+      finale: "The witnessed accounting exposes the contractor's collection materials; Jack stops his attempted escape and Midnight preserves the recording."
+      final_image: "Jack retains the recovery-service offer; Midnight settles their exchange and takes only the unrelated material; the Singer leaves with evidence to contest the accusations."
   - letter: B
     dna:
       hero: "Midnight"
@@ -63,12 +63,12 @@ storylines:
     cast: [char-002-mariko, char-001-jack-rainer]
     beats:
       opening_image: "Midnight already negotiating when Jack arrives; she was here first."
-      catalyst: "She spends a favour she cannot comfortably afford."
-      break_into_2: "She lets him take the job knowing what it will cost her timeline."
+      catalyst: "Jack arrives needing the same reel she was hired to retrieve."
+      break_into_2: "They bargain to examine only the Singer's session while Midnight retains custody of unrelated private material."
       midpoint: "Her literacy in forged personas is what makes the edit legible at all."
-      all_is_lost: "Helping him has cost her the clean version of her own errand."
-      break_into_3: "She states her terms without softening them, and the plainness is the gift."
-      final_image: "Gone, and owed to."
+      all_is_lost: "The collection watch collapses and the Singer asks Jack to stop; the original recording alone cannot identify the extortionist."
+      break_into_3: "She supplies a discreet recording arrangement for the Singer's voluntary accounting meeting."
+      final_image: "She settles the immediate exchange and retrieves only the unrelated material; no ongoing debt or identity reveal is established."
 
 runtime_target_minutes: 24
 approvals:
