@@ -24,6 +24,9 @@ theme_facets:
 # ending that stays compressible. Buddy Love underneath supplies a two-hander B storyline,
 # which is the strongest configuration available in audio and the cheapest to produce.
 # See framework/stc-tv/franchise-types.yaml for the ratings behind this choice.
+# The protagonist. Who performs them is a separate decision, set per character.
+lead_character_id: char-lead
+
 franchise_type: blank_of_the_week
 secondary_franchise_type: buddy_love
 stc_genre: "TBD"
