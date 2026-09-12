@@ -60,8 +60,10 @@ Series regular. Full bible card for AI consistency. Episode packets use thin exc
 > Rain finds every seam in the coat. The Harbor doesn’t care who you were before the fog closed. I write the client’s name in paper, because paper doesn’t rewrite itself when a corp gets nervous.
 
 ### Example — dialogue (baseline)
+Coat joke = deflect personal bait. Then plain case ask. Weather = we’re done talking about your feelings theory.
+
 > CLIENT: You look like a man who needs a partner.
-> JACK: I look like a man who needs a better coat. Tell me who stole the face. Leave the rest for the weather.
+> JACK: I look like a man who needs a better coat. Who’s using her identity — her face, her voice, her name. Your partner theory can wait in the rain.
 
 ### Example — Mist / stress unlock (sparing)
 > The Mist leans in like a bartender who’s heard too many last words. For a breath I’m eloquent — debts and ghosts and the soft arithmetic of survivors — then I shut it. Ornate is a luxury. Luxury gets men killed.

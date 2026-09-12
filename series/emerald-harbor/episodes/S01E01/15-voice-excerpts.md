@@ -35,7 +35,7 @@ Two channels, different textures — do not flatten both into the same clipped b
 
 **Dialogue sample (compressed, not the only allowed length):**
 > CLIENT: You look like a man who needs a partner.
-> JACK: I look like a man who needs a better coat. Tell me who stole the face. Leave the rest for the weather.
+> JACK: I look like a man who needs a better coat. Who’s using her identity — her face, her voice, her name. Your partner theory can wait in the rain.
 
 **Dialogue sample (longer under pressure — still Jack):**
 > JACK: I’m not asking if you recognize her. I’m asking what the voice did between the words — the pause, the breath, the place it didn’t sound like a person in a room with you.
