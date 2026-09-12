@@ -72,7 +72,7 @@ storylines:
 
 runtime_target_minutes: 24
 approvals:
-  - {stage: premised, by: "Christopher", at: "2026-09-08T00:00:00+00:00", note: "Case seed locked 1C 2E 3B 4A 5D 6A 7A"}
+  - {stage: premised, by: "Creator", at: "2026-09-08T00:00:00+00:00", note: "Case seed locked 1C 2E 3B 4A 5D 6A 7A"}
 notes: >
   Beat sheet promoted from a ChatGPT draft on 2026-09-08 and preserved at 20-beats.md. Thin voice
   excerpts for next passes: 15-voice-excerpts.md. Guest singer name is not locked (call her the Singer).

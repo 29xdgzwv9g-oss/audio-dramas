@@ -15,4 +15,4 @@ A ready scenes brief may already sit at `episodes/S01E01/packets/brief-scenes.md
 Lean bake-off packet (`packets/chatgpt-act1-bakeoff.md`) is for fair Act 1 comparison only, not the standing production path.
 
 ## Next craft step
-Scene board (`30-scenes.md`) when Christopher says go. Optional Act 1 bake-off after both sides draft from the same lean packet.
+Scene board (`30-scenes.md`) when the creator says go. Optional Act 1 bake-off after both sides draft from the same lean packet.

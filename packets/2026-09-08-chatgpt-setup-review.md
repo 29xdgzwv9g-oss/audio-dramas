@@ -1,7 +1,7 @@
 # Review: chatgpt-work-project-setup.md (2026-09-08)
 
 ## Verdict
-**Keep and use.** Strong handoff protocol; correctly makes GitHub SoT; correctly keeps Christopher as relay; correctly forbids silent canon locks. Aligns with Showrunner PM role.
+**Keep and use.** Strong handoff protocol; correctly makes GitHub SoT; correctly keeps the creator as relay; correctly forbids silent canon locks. Aligns with Showrunner PM role.
 
 ## Do now
 1. Create ChatGPT **Project** (name: Emerald Harbor) — NOT inside Life OS.
@@ -16,4 +16,4 @@
 - Ignore any scaffold "scene outline" stage; locked pipeline wins.
 
 ## Caution
-ChatGPT GitHub connector may be read-only / PR-happy. Draft branches OK for review; **main promotion** stays Showrunner/`gh` after Christopher approves — avoid dual auto-commit chaos.
+ChatGPT GitHub connector may be read-only / PR-happy. Draft branches OK for review; **main promotion** stays Showrunner/`gh` after the creator approves — avoid dual auto-commit chaos.

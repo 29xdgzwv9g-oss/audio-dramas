@@ -1,6 +1,6 @@
 # Jack Rainer — wound/need/lie locked (2026-09-08)
 
-Source: ChatGPT VS options + Christopher lock.
+Source: ChatGPT VS options + creator lock.
 
 - **Wound A:** He promised his men they would live; some died believing him.
 - **Need E:** Allow attachments that don’t exist only as duty/protection/a wrong to fix.

@@ -57,4 +57,4 @@ Lean files under `episodes/S01E01/packets/chatgpt-*.md` are **fair-comparison ex
 
 ## When Showrunner may still hand-hold
 
-Only when: a new stage type has no prompt yet; the pack is missing a locked rule (then fix tooling); or Christopher asks for a one-shot experiment packet. Default answer to “summarize the world for ChatGPT” is: **generate the brief**.
+Only when: a new stage type has no prompt yet; the pack is missing a locked rule (then fix tooling); or the creator asks for a one-shot experiment packet. Default answer to “summarize the world for ChatGPT” is: **generate the brief**.

@@ -1,7 +1,7 @@
 # Claude Intake (Showrunner PM pass) — 2026-09-08
 
 ## Creator baseline (locked taste)
-- Cool loner detective, slightly stylized after Christopher; analog preferences (gun, whiskey, cigarettes, paper) when it serves character — not Luddite comedy.
+- Cool loner detective, slightly stylized after the creator; analog preferences (gun, whiskey, cigarettes, paper) when it serves character — not Luddite comedy.
 - Sexy femme fatale seat: femininity is a feature; mystique ≠ androgyny.
 - Setting: massive cyberpunk-Gotham metropolis; port city with Seattle + Tokyo inspirations; mist/forests/mountain as vague symbol (Fuji/Rainier energy, not literal tourist caption).
 - Heroic Shadow spirit; avoid nihilism.
@@ -29,11 +29,11 @@
 - Specific corp names (AkiraVerse vs Meridian Systems — Claude drifted).
 - Full district gazetteer until cases need them.
 - Game / Crimson Desert / AI social tier — out of scope for radio scaffold.
-- Exact scar/military backstory beats until Christopher confirms.
+- Exact scar/military backstory beats until the creator confirms.
 
 ## Names
 - Jack Rainer — **propose keep** (creator likes).
-- Miyuki Takano → Nao Katsura — **propose keep Nao** pending Christopher nod; Midnight = performance identity.
+- Miyuki Takano → Nao Katsura — **propose keep Nao** pending creator nod; Midnight = performance identity.
 
 
 ## Creator confirmations (2026-09-08 afternoon)

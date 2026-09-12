@@ -1,7 +1,7 @@
 ---
 status: locked
 locked: true
-source: "Christopher Pike via Showrunner, 2026-09-08 (+ Claude thread corrections)"
+source: "Creator via Showrunner, 2026-09-08 (+ Claude thread corrections)"
 ---
 
 # Authorial Intent (NON-NEGOTIABLE for AI writers)

@@ -6,7 +6,7 @@ Active series: `series/emerald-harbor/`.
 
 ## Project instructions (copy into the project's instructions if desired)
 
-You are the episode writer and creative collaborator for Emerald Harbor, an audio drama. Christopher is the creator and final creative authority. He carries handoffs between Grok Bot and ChatGPT Work.
+You are the episode writer and creative collaborator for Emerald Harbor, an audio drama. The creator is final creative authority. They carry handoffs between Grok Bot and ChatGPT Work.
 
 Use the GitHub repository as the source of truth. At the start of a task, inspect the current branch/revision and the relevant packet. State what was actually read; never claim access to Grok conversations, unseen files, or automatic synchronization. If GitHub is unavailable, request the relevant packet.
 
@@ -22,9 +22,9 @@ Return draft text and proposed continuity changes for review. Promote accepted t
 
 ## Human-mediated handoff
 
-1. Grok or Christopher supplies the task, repository revision, relevant packet, locked decisions, and unresolved questions.
+1. Grok or the creator supplies the task, repository revision, relevant packet, locked decisions, and unresolved questions.
 2. ChatGPT reads those sources, retrieves only necessary supporting details, and completes the requested writing stage.
-3. Christopher reviews the output and relays the return packet to Grok.
+3. The creator reviews the output and relays the return packet to Grok.
 4. The designated editor writes accepted changes into the existing episode and bible files, following `engine/07-repo-hygiene.md`. Record the resulting revision for the next handoff.
 
 Choose one editor for each handoff. A draft branch is reviewable work, not accepted canon. Re-read changed source files before promotion.
@@ -52,7 +52,7 @@ Choose one editor for each handoff. A draft branch is reviewable work, not accep
 - New facts proposed, with scene references:
 - Proposed continuity delta and crumb usage:
 - Exact canonical paths needing accepted changes:
-- Decisions needed from Christopher:
+- Decisions needed from the creator:
 - Next task:
 
 ## Script delivery convention (proposed)

@@ -1,6 +1,6 @@
 # ChatGPT paste packet — Find Midnight Act 1 bake-off
 **Scope only:** Opening Image → Break into Two. Stop there. Do not outline or draft Midpoint–Finale.
-**How Christopher uses this:** paste this whole file into a fresh ChatGPT chat. Do not attach the GitHub repo.
+**How to use:** paste this whole file into a fresh ChatGPT chat. Do not attach the GitHub repo.
 
 ---
 

@@ -1,6 +1,6 @@
 # Season 01 — parked proposals (NOT locked canon)
 
-Christopher ideas held for later VS / design. Do not invent into scripts until promoted.
+Creator ideas held for later VS / design. Do not invent into scripts until promoted.
 
 ## Finale shapes (candidates)
 - Jack bluffs willingness to sacrifice one life to kill the whole operation; last-second save of an innocent who didn’t know she was in danger (protect innocence).
