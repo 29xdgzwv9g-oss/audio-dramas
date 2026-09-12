@@ -1,0 +1,126 @@
+schema_version: 1
+series_id: neo-noir-anime
+title: "TBD"
+status: planning
+
+# The structural decisions below are settled and the tooling depends on them. The creative
+# fields marked TBD are yours to fill; work through prompts/00-series-bible.md. Renaming the
+# series means renaming this directory and this series_id, nothing else.
+
+logline: "TBD"
+theme: "TBD"
+
+# Faces of the theme, rotated across episodes so the show varies without losing its subject.
+# Replace these with facets of your actual theme; six to eight is the right number.
+theme_facets:
+  - "the cost of being the only one who will act"
+  - "who gets protected and who gets used"
+  - "the difference between justice and settling a score"
+  - "what a reputation is worth to the person who has it"
+  - "loyalty to a person against loyalty to a principle"
+  - "whether the city can be saved or only held"
+
+# Blank of the Week gives order-independent episodes, bounded context per episode, and an
+# ending that stays compressible. Buddy Love underneath supplies a two-hander B storyline,
+# which is the strongest configuration available in audio and the cheapest to produce.
+# See framework/stc-tv/franchise-types.yaml for the ratings behind this choice.
+franchise_type: blank_of_the_week
+secondary_franchise_type: buddy_love
+stc_genre: "TBD"
+
+influences:
+  - "The Shadow"
+  - "neo-noir"
+  - "anime-inflected action"
+
+format:
+  runtime_target_minutes: 25
+  runtime_tolerance_pct: 15.0
+  cold_open: true
+  tag: true
+  scene_count:
+    min: 12
+    max: 17
+  episodes_per_season: 12
+
+# The narrator is a synthesised character; the human performs the lead and does not narrate.
+# The reasoning is in framework/narration-doctrine.md and it is load-bearing.
+narration:
+  narrator_character_id: char-archivist
+  narrator_person: third
+  narrator_tense: past
+  narrator_knows_outcome: true
+  narrator_stance: >
+    TBD. Decide who the archivist is addressing and why the record is being assembled. The
+    answer licenses foreshadowing, so it is worth settling before the first episode.
+  narration_word_share:
+    min: 0.25
+    max: 0.40
+  interior_word_share:
+    min: 0.0
+    max: 0.15
+  max_narration_block_words: 120
+  max_interior_block_words: 25
+  long_block_exempt_beats:
+    - dark_night_of_the_soul
+
+human:
+  performer_id: human
+  character_id: char-lead
+  records:
+    - dialogue
+    - interior
+
+voice_budget:
+  max_ai_voices_per_episode: 5
+  max_speaking_roles_per_episode: 7
+  max_speakers_per_scene: 4
+  max_cross_performer_interruptions: 4
+
+# What returns to true every week, and what accumulates. This is the transformation machine
+# written down, and it is what makes episodes listenable in any order.
+reset_contract:
+  persists:
+    - "the lead's standing with the precinct, which erodes slowly across a season"
+    - "who knows the lead's second identity"
+    - "debts owed and owed to, tracked as threads"
+    - "anything recorded as a permanent character change"
+  resets:
+    - "the week's case, closed or abandoned by the Final Image"
+    - "the lead's working relationship with the partner, which frays and mends weekly"
+    - "guest characters, who leave unless promoted to recurring"
+    - "the lead's financial position, always precarious, never resolved"
+
+default_change_budget:
+  relationship_changes: 2
+  new_recurring_characters: 1
+  permanent_world_changes: 1
+  character_deaths: 0
+
+wpm:
+  narration: 150.0
+  dialogue: 135.0
+  interior: 140.0
+  seconds_per_cue: 2.0
+
+dedupe:
+  logline_similarity_threshold: 0.42
+  pairing_cooldown: 2
+
+# Phrases that mark generated prose. Add to this list every time you catch a new one; it is
+# the cheapest quality mechanism in the repository.
+banned_phrases:
+  - "little did"
+  - "a mix of"
+  - "a testament to"
+  - "in that moment"
+  - "little did she know"
+  - "little did he know"
+  - "the air was thick with"
+  - "a symphony of"
+  - "navigate the complexities"
+  - "it was then that"
+  - "couldn't help but"
+  - "a stark reminder"
+
+context_token_budget: 25000

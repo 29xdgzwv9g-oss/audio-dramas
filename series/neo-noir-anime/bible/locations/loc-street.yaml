@@ -1,0 +1,11 @@
+schema_version: 1
+location_id: loc-street
+name: "TBD — the city itself"
+type: exterior
+status: active
+description: "TBD"
+story_use: "Transitions, pursuits, and any scene that needs the city to be a presence."
+sound_bed: "TBD"
+sound_cues:
+  - "TBD"
+first_appearance: S01E01
