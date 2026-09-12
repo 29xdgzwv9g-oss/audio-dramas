@@ -4,4 +4,4 @@ _Written at the continuity stage, after the script is locked. Keep under about 1
 context packs use this instead of the script, which is what keeps the packet bounded as the series
 grows._
 
-TBD.
+**Status:** intentionally empty until scenes → script → continuity. Do not invent a summary from beats alone.

@@ -25,21 +25,32 @@ and syntax do more of this work than vocabulary does.
 
 ## Pass two: the narrator
 
-The narrator has a voice too, and a stance — who it is addressing and why it is recounting this. Check
-that it is consistent across the episode and consistent with previous episodes, and that it never does
+The narrator has a voice too, and a stance — who it is addressing and why it is recounting this. Read
+`narration` on `series.yaml` (person, tense, narrator_character_id) before correcting anything.
+
+**Emerald Harbor (locked):** narrator = Jack, **first person, present tense**. Narration *is* the lead's
+voice. Do **not** "correct" first-person present into third person or past tense.
+
+Check that narration is consistent across the episode and with previous episodes, and that it never does
 the following:
 
 - Explains the subtext of a line that just played.
 - Reports the climax. The Finale beat is played in scene.
 - States the theme outright. Theme goes in a character's mouth, usually without them understanding it.
-- Slips into present tense or into the lead's first person. Those are the interior channel's job.
+- Sounds like Midnight (or any other cast member) in Jack's mouth.
+- Turns into confession/therapy about Jack's feelings; feelings stay in what he notices and leaves unsaid.
+
+**If a future series uses Option B** (separate third-person narrator): then forbid slipping into the
+lead's first person or present-tense memoir — that belongs to `INTERIOR` / the lead's dialogue. Do not
+apply Option B rules to Emerald Harbor.
 
 ## Pass three: the balance
 
-Check the shares. Narration between a quarter and two fifths of the words; interior under a sixth. If
-narration is over, the usual cause is narration doing dialogue's work — find the passages that report an
-exchange and turn them into the exchange. If interior is over, cut the ones that only confirm what the
-listener already inferred, which is most of them.
+Check the shares against `series.yaml` (`narration_word_share`, `interior_word_share`) — Emerald Harbor
+targets roughly **22–34%** narration and a **low** interior band, not a generic quarter-to-two-fifths
+default. If narration is over, the usual cause is narration doing dialogue's work — find the passages
+that report an exchange and turn them into the exchange. If interior is over, cut the ones that only
+confirm what the listener already inferred, which is most of them.
 
 No narration block over one hundred and twenty words except at the Dark Night of the Soul. No interior
 block over twenty-five.
