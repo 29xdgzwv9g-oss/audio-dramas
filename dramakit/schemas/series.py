@@ -203,12 +203,12 @@ class Series(BaseModel):
     #: Token budget for an assembled context pack.
     context_token_budget: int = 25_000
 
-    @model_validator(mode="after")
-    def _distinct_narrator_and_lead(self) -> "Series":
-        if self.narration.narrator_character_id == self.human.character_id:
-            raise ValueError(
-                "narrator and lead must be different characters: the narrator is a "
-                "synthesised voice and the lead is the human performer "
-                "(see framework/narration-doctrine.md)"
-            )
-        return self
+    @property
+    def narrator_is_lead(self) -> bool:
+        """True when the human lead also narrates, in first person.
+
+        Both configurations are supported; the trade is documented in
+        ``framework/narration-doctrine.md``. A show whose spine is first-person hardboiled
+        narration wants this one and pays for it in recording load.
+        """
+        return self.narration.narrator_character_id == self.human.character_id

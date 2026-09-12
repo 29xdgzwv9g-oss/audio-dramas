@@ -292,8 +292,14 @@ def speaker_in_scene_cast(ctx: "RuleContext") -> Iterable[Finding]:
 def narrator_only_narrates(ctx: "RuleContext") -> Iterable[Finding]:
     if ctx.episode is None or ctx.script is None:
         return
-    narrator_id = ctx.repo.series.narration.narrator_character_id
-    lead_id = ctx.repo.series.human.character_id
+    series = ctx.repo.series
+    narrator_id = series.narration.narrator_character_id
+    lead_id = series.human.character_id
+    # When the lead narrates, both halves of this rule collapse: the narrator is a character in
+    # scene by design, and narration is the lead's channel. Voice separation is then a matter
+    # for the voice pass, not a structural error.
+    if series.narrator_is_lead:
+        return
     for scene in ctx.script.scenes:
         for line in scene.lines:
             if line.kind is LineKind.DIALOGUE and line.speaker == narrator_id:

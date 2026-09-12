@@ -465,3 +465,51 @@ def test_continuation_with_no_preceding_line_raises(repo):
     with pytest.raises(ParseError) as excinfo:
         _parse(text, repo)
     assert excinfo.value.line_number == 12
+
+
+def test_colon_inside_narration_is_not_a_speaker_tag(repo: SeriesRepo, tmp_path) -> None:
+    """Hardboiled prose is full of colons; a lower-case clause is never a speaker tag."""
+    text = """---
+episode_id: S01E04
+title: Colons
+---
+
+## SCENE 1 — THE OFFICE
+@location: loc-office
+@cast: char-mara
+@time: late
+@act: cold_open
+
+NARRATION: The shutter came down while the message was still talking. That is the part I
+write down first, later, in pencil: the shop closed itself around a voice.
+"""
+    path = tmp_path / "40-script.audio.md"
+    script = parse_script(text, path=path, repo=repo)
+
+    lines = script.scenes[0].lines
+    assert len(lines) == 1
+    assert lines[0].kind is LineKind.NARRATION
+    assert "in pencil: the shop closed itself" in lines[0].text
+
+
+def test_narration_performer_follows_the_narrator_character(repo: SeriesRepo, tmp_path) -> None:
+    """When the human lead narrates, narration must not be routed to synthesis."""
+    repo.series.narration.narrator_character_id = repo.series.human.character_id
+    text = """---
+episode_id: S01E04
+title: First Person
+---
+
+## SCENE 1 — THE OFFICE
+@location: loc-office
+@cast: char-mara
+@time: late
+@act: cold_open
+
+NARRATION: Rain finds every seam in the coat.
+"""
+    script = parse_script(text, path=tmp_path / "s.md", repo=repo)
+
+    line = script.scenes[0].lines[0]
+    assert line.speaker == repo.series.human.character_id
+    assert line.performer is Performer.HUMAN
