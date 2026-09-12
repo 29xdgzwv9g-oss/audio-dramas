@@ -15,7 +15,8 @@ The original version of this file used **act-sized** draft breaks — three past
 skipped the scene outline. Both choices were correct for a manual workflow, where every break costs the
 Showrunner an assembly-and-paste cycle and the scene outline is a page nobody wanted to hand-write.
 
-`drama context` assembles the packet, so a break now costs nothing. That changes two things:
+`drama brief` assembles the prompt and packet, so the agent can handle each break without manual
+assembly by the creator. Each writing pass still consumes session usage. That changes two things:
 
 - **The scene outline comes back** (step 3). It is where the turn-per-scene test gets applied, and a
   scene card with no emotional turn is the cheapest slop to catch — it should have been a line of
@@ -34,7 +35,7 @@ Neither change adds a stage a human has to run. The status ladder is unchanged i
 | 1 | Season compact / crumb decision | `drama brief <id> --stage premise` | `premised` | Crumb decision recorded (0–2); premise cell chosen against the ledger |
 | 2 | Case brief | (same packet) | `premised` | Mystery question + stakes + AOW + toys |
 | 3 | STC beat sheet (single pass) | `drama brief <id> --stage beats` | `beated` | Every required beat filled with **heard** action |
-| 4 | Scene outline | `drama brief <id> --stage scenes` | `outlined` | 14–20 cards, each with a conflict and an emotional turn |
+| 4 | Scene outline | `drama brief <id> --stage scenes` | `outlined` | Cards within the configured scene-count band, each with a conflict and an emotional turn |
 | 5 | Script, scene by scene | `drama brief <id> --stage draft --scene N` | `drafted` | Every scene drafted; validator clean |
 | 6 | Voice pass | `drama brief <id> --stage voice` | `voiced` | Blind test passes; anti-slop checklist passes |
 | 7 | Continuity delta | `drama brief <id> --stage continuity` | `logged` | Crumbs spent recorded; premise cell in the ledger; indexes regenerated |

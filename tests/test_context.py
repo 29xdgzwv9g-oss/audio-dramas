@@ -21,6 +21,8 @@ from dramakit.schemas import (
     Performer,
     Scene,
     Script,
+    Stage,
+    Approval,
     TimeOfDay,
     parse_episode_id,
 )
@@ -48,6 +50,13 @@ def _make_episode(repo, episode_id: str, **overrides) -> Episode:
 
 def _add_delta(repo, episode_id: str, facts: list[Fact]) -> None:
     write_yaml(repo.episode_file(episode_id, DELTA_FILE), ContinuityDelta(episode_id=episode_id, facts_added=facts))
+
+
+def _accept(repo, episode_id: str) -> None:
+    episode = repo.episode(episode_id)
+    episode.stage = Stage.LOCKED
+    episode.approvals.append(Approval(stage=Stage.LOCKED, by="test", at="2026-09-12"))
+    repo.save_episode(episode)
 
 
 def _line(scene_number, index, kind, *, speaker=None, text="", performer=None, **kw) -> Line:
@@ -267,6 +276,8 @@ def test_relevant_canon_filters_by_entity_not_everything(repo):
         locations=["loc-office"],
     )
 
+    _accept(repo, "S01E01")
+    _accept(repo, "S01E02")
     pack = build_pack(repo, "S01E03", "beats")
     canon = next((s for s in pack.sections if s.name == "Relevant Canon"), None)
     assert canon is not None
@@ -274,7 +285,7 @@ def test_relevant_canon_filters_by_entity_not_everything(repo):
     assert "burned down" not in canon.body
 
 
-def test_relevant_canon_caps_at_forty_and_prefers_recent(repo):
+def test_relevant_canon_does_not_silently_drop_older_facts(repo):
     _make_episode(repo, "S01E01", cast=[CastEntry(character_id="char-mara", performer=Performer.HUMAN)], locations=["loc-office"])
     facts = [
         Fact(
@@ -286,10 +297,11 @@ def test_relevant_canon_caps_at_forty_and_prefers_recent(repo):
         for i in range(50)
     ]
     _add_delta(repo, "S01E01", facts)
-
-    pack = build_pack(repo, "S01E01", "beats")
+    _accept(repo, "S01E01")
+    _make_episode(repo, "S01E02")
+    pack = build_pack(repo, "S01E02", "beats")
     canon = next(s for s in pack.sections if s.name == "Relevant Canon")
-    assert canon.body.count("Fact number") == 40
+    assert canon.body.count("Fact number") == 50
 
 
 # ------------------------------------------------------------------------------ premise

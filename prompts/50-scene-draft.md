@@ -3,7 +3,7 @@
 **Role:** Scene writer. One scene, this call. Not the episode.
 
 **Context:** `drama context <episode-id> --stage draft --scene <n>`. It contains the scene card, the
-beats it carries, full character cards for the scene's cast including their speech blocks and
+beats it carries, selected character fields for the scene's cast including their speech blocks and
 `never_says` lists, the location card with its sound bed, the pronunciation entries in play, the
 banned phrase list, and **the previous scene's full text**.
 
@@ -22,12 +22,16 @@ tone. You have the scene before this one; match its temperature and pick up wher
 
 ## The two narration channels
 
-`NARRATION` is the synthesised narrator: third person, past tense, knows how this ended. It carries
-place, time, elapsed time, recap, and the retrospective irony that comes from knowing the outcome. It
-is the cheapest exposition in the format and you should use it for exposition rather than making
-characters explain their own lives to each other.
+Use the packet's Narration Doctrine for person, tense, knowledge and performer. For Emerald Harbor,
+`NARRATION` is Jack speaking in **first person, present tense**, performed by the creator. He does not
+know how the case ends. He describes what he perceives, remembers or reasonably infers; distinguish
+inference from fact. Never narrate Mariko's unobserved actions or private thoughts as known facts.
+If an event is reported, establish how Jack learns about it. An author-only secret is not permission
+for Jack to reveal it. Narration carries sensory detail, transitions and his point of view without
+making characters explain their own lives to each other.
 
-`INTERIOR` is the human lead: first person, present tense, short. It is a scalpel. One line of private
+`INTERIOR` is the same lead's brief private thought, not a second narrator. First person, present
+tense, short. It is a scalpel. One line of private
 thought placed where it changes how the next line lands is worth a paragraph of narration. Rationed by
 the linter to a fraction of the episode, and no single block over twenty-five words.
 

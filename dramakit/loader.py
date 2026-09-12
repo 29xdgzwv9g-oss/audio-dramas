@@ -280,27 +280,34 @@ class SeriesRepo:
         path = self.episode_file(episode_id, DELTA_FILE)
         return load_model(path, ContinuityDelta) if path.exists() else None
 
-    def deltas(self) -> list[ContinuityDelta]:
+    def deltas(self, *, before_episode: str | None = None, accepted_only: bool = False) -> list[ContinuityDelta]:
         out = []
         for episode in self.episodes():
+            if before_episode is not None and parse_episode_id(episode.episode_id) >= parse_episode_id(before_episode):
+                continue
+            if accepted_only and (
+                episode.stage.order() < Stage.LOCKED.order()
+                or episode.approval_for(Stage.LOCKED) is None
+            ):
+                continue
             delta = self.delta(episode.episode_id)
             if delta is not None:
                 out.append(delta)
         return out
 
-    def facts(self) -> list[Fact]:
+    def facts(self, *, before_episode: str | None = None, accepted_only: bool = False) -> list[Fact]:
         """Every canonical fact, with superseded ones removed."""
         facts: list[Fact] = []
         superseded: set[str] = set()
-        for delta in self.deltas():
+        for delta in self.deltas(before_episode=before_episode, accepted_only=accepted_only):
             facts.extend(delta.facts_added)
             superseded.update(delta.facts_superseded)
             superseded.update(f.supersedes for f in delta.facts_added if f.supersedes)
         return [f for f in facts if f.fact_id not in superseded]
 
-    def facts_for_entities(self, entities: set[str]) -> list[Fact]:
+    def facts_for_entities(self, entities: set[str], *, before_episode: str | None = None, accepted_only: bool = False) -> list[Fact]:
         """Facts touching any of `entities`. Context packs filter, never dump."""
-        return [f for f in self.facts() if entities.intersection(f.entities)]
+        return [f for f in self.facts(before_episode=before_episode, accepted_only=accepted_only) if entities.intersection(f.entities)]
 
     def stable_facts(self, before_season: int) -> list[Fact]:
         """Facts a standalone episode may rely on: established in an earlier season."""

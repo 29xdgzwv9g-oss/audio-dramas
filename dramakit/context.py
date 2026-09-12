@@ -24,12 +24,12 @@ from .schemas import (
     Location,
     Scene,
     Script,
+    Stage,
     parse_episode_id,
 )
 
 STAGES: tuple[str, ...] = ("premise", "beats", "scenes", "draft", "voice", "continuity")
 
-_MAX_CANON_FACTS = 40
 _RECENT_EPISODES = 3
 
 #: Stages that must see the creator's taste lock. Continuity does not draft prose.
@@ -108,6 +108,14 @@ def _character_card(character: Character, *, full: bool) -> str:
         ):
             if values:
                 lines.append(f"{label}: {', '.join(values)}")
+        if character.voice and character.voice.notes:
+            lines.append(f"performance: {character.voice.notes}")
+    if character.relationships:
+        lines.append("relationships: " + "; ".join(
+            f"{cid}: {description}" for cid, description in character.relationships.items()
+        ))
+    if character.notes:
+        lines.append(f"author-only continuity notes (not permission to reveal): {character.notes}")
     return "\n".join(lines)
 
 
@@ -324,6 +332,7 @@ def _narration_doctrine_section(repo: SeriesRepo, stage: str) -> Section:
         narrator_line += f" ({n.narrator_stance})"
     lines = [
         narrator_line,
+        f"narrator knows outcome: {n.narrator_knows_outcome}; performer: {repo.narrator().performer.value}",
         f"INTERIOR — {repo.series.lead_character_id}, first person, present tense",
         (
             f"word share: NARRATION {n.narration_word_share.min:.0%}-{n.narration_word_share.max:.0%}, "
@@ -366,7 +375,12 @@ def _episode_section(episode: Episode) -> Section:
 
 
 def _recent_episodes_section(repo: SeriesRepo, episode: Episode) -> Section | None:
-    previous = repo.previous_episodes(episode.episode_id, _RECENT_EPISODES)
+    previous = [
+        e for e in repo.episodes()
+        if parse_episode_id(e.episode_id) < parse_episode_id(episode.episode_id)
+        and e.stage.order() >= Stage.LOCKED.order()
+        and e.approval_for(Stage.LOCKED) is not None
+    ][-_RECENT_EPISODES:]
     blocks = []
     for prior in previous:
         summary = repo.summary(prior.episode_id) or prior.logline
@@ -377,8 +391,8 @@ def _recent_episodes_section(repo: SeriesRepo, episode: Episode) -> Section | No
     return Section("Recent Episodes", "\n\n".join(blocks))
 
 
-def _relevant_canon_section(repo: SeriesRepo, entities: set[str]) -> Section | None:
-    facts = repo.facts_for_entities(entities)
+def _relevant_canon_section(repo: SeriesRepo, entities: set[str], episode_id: str) -> Section | None:
+    facts = repo.facts_for_entities(entities, before_episode=episode_id, accepted_only=True)
     if not facts:
         return None
 
@@ -388,7 +402,8 @@ def _relevant_canon_section(repo: SeriesRepo, entities: set[str]) -> Section | N
         except ValueError:
             return (-1, -1)
 
-    ranked = sorted(facts, key=sort_key, reverse=True)[:_MAX_CANON_FACTS]
+    # Do not silently drop old facts. An oversized brief must be resolved before drafting.
+    ranked = sorted(facts, key=sort_key, reverse=True)
     return Section("Relevant Canon", _fact_list_text(ranked))
 
 
@@ -508,9 +523,14 @@ def _draft_sections(
 
     scenes_text = _read_episode_text(repo, episode.episode_id, SCENES_FILE)
     if scenes_text:
+        sections.append(Section("Episode Scene Outline (plan, not established facts)", scenes_text))
         block = _extract_scene_block(scenes_text, scene_number)
         if block:
             sections.append(Section("Scene Card", block))
+    if location_id is None:
+        cards = [_location_card(repo.locations[lid]) for lid in episode.locations if lid in repo.locations]
+        if cards:
+            sections.append(Section("Episode Location Cards", "\n\n".join(cards)))
 
     if scene and scene.beats:
         sheet = load_episode_beats(repo.root)
@@ -619,6 +639,20 @@ def build_pack(
             sections.append(intent)
     sections.append(_narration_doctrine_section(repo, stage))
     sections.append(_episode_section(episode))
+    if stage in _AUTHORIAL_INTENT_STAGES:
+        invariants = repo.invariants.invariants
+        if invariants:
+            sections.append(Section("Invariants", "\n".join(
+                f"- {inv.invariant_id}: {inv.rule}" for inv in invariants
+            )))
+        for filename, title in (("mist-rules.md", "Mist Rules"), ("city-snapshot.md", "City Snapshot")):
+            path = repo.bible_dir / filename
+            if path.exists():
+                sections.append(Section(title, path.read_text(encoding="utf-8")))
+    if stage in {"draft", "voice"}:
+        grammar = read_doc(repo.root, "script-format.md")
+        if grammar:
+            sections.append(Section("Script Format", grammar))
 
     entities = {c.character_id for c in episode.cast} | set(episode.locations)
 
@@ -651,7 +685,7 @@ def build_pack(
         if recent is not None:
             sections.append(recent)
 
-    canon = _relevant_canon_section(repo, entities)
+    canon = _relevant_canon_section(repo, entities, episode_id)
     if canon is not None:
         sections.append(canon)
 

@@ -8,6 +8,7 @@ re-skinned; with usage tracked, it comfortably outlasts a ten-season run.
 from __future__ import annotations
 
 import itertools
+import math
 import random
 import re
 from collections.abc import Iterable
@@ -82,6 +83,11 @@ def _preceding_entry(repo: SeriesRepo) -> LedgerEntry | None:
     return entries[-1] if entries else None
 
 
+def is_core_duo(repo: SeriesRepo, pairing: list[str]) -> bool:
+    cast = sorted(c.character_id for c in repo.main_cast())
+    return repo.series.narrator_is_lead and len(cast) == 2 and sorted(pairing) == cast
+
+
 def cell_is_available(repo: SeriesRepo, cell: LedgerCell) -> tuple[bool, str]:
     ledger = repo.ledger
 
@@ -103,7 +109,7 @@ def cell_is_available(repo: SeriesRepo, cell: LedgerCell) -> tuple[bool, str]:
     cooldown = repo.series.dedupe.pairing_cooldown
     recent = ledger.entries[-cooldown:] if cooldown > 0 else []
     for entry in recent:
-        if entry.cell.pairing == cell.pairing:
+        if entry.cell.pairing == cell.pairing and not is_core_duo(repo, cell.pairing):
             return False, (
                 f"pairing {cell.pairing} was used within the last {cooldown} episode(s), "
                 f"in {entry.episode_id}"
@@ -150,8 +156,8 @@ def next_cell_suggestions(repo: SeriesRepo, n: int = 5) -> list[LedgerCell]:
     engines = load_story_engines(repo.root)
     rng = random.Random(_SHUFFLE_SEED)
 
-    narrator_id = repo.series.narration.narrator_character_id
-    cast_ids = sorted(c.character_id for c in repo.main_cast() if c.character_id != narrator_id)
+    # A first-person lead remains a participant; main_cast already excludes narrator-only roles.
+    cast_ids = sorted(c.character_id for c in repo.main_cast())
     pairings = _pairings(cast_ids)
 
     story_engines = list(engines.story_engines)
@@ -169,7 +175,14 @@ def next_cell_suggestions(repo: SeriesRepo, n: int = 5) -> list[LedgerCell]:
         rng.shuffle(pool)
 
     candidates: list[LedgerCell] = []
-    for engine, shape, ending, facet, location, pairing, cold_open in itertools.product(*axes):
+    # Sample across the product rather than taking its prefix, which freezes the early axes.
+    size = math.prod(len(pool) for pool in axes)
+    for index in rng.sample(range(size), min(size, _CANDIDATE_CAP)):
+        values = []
+        for pool in reversed(axes):
+            index, offset = divmod(index, len(pool))
+            values.append(pool[offset])
+        engine, shape, ending, facet, location, pairing, cold_open = reversed(values)
         candidates.append(
             LedgerCell(
                 story_engine=engine,
@@ -181,8 +194,6 @@ def next_cell_suggestions(repo: SeriesRepo, n: int = 5) -> list[LedgerCell]:
                 cold_open_shape=cold_open,
             )
         )
-        if len(candidates) >= _CANDIDATE_CAP:
-            break
 
     ranked = rank_cells(repo, candidates)
     return _diversify([cell for cell, _ in ranked], n)

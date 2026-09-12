@@ -15,7 +15,7 @@ and locations, the lead present or the scene marked reported.
 
 ## One card per scene
 
-Between twelve and seventeen for a half hour. Each card records:
+Use the scene-count band in the packet (Emerald Harbor: twelve to eighteen). Each card records:
 
 - **Location** — a location id from the bible. This also chooses the scene's ambience bed, so rotating
   locations is what makes episodes sound different rather than merely read differently.

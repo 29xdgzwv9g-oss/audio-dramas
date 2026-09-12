@@ -6,6 +6,7 @@ from collections.abc import Iterable
 from typing import TYPE_CHECKING
 
 from dramakit.loader import EPISODE_DIR_RE
+from dramakit.dedupe import is_core_duo
 from dramakit.schemas import ContinuityDelta, InvariantKind, Severity, Stage, ThreadScope, ThreadStatus
 
 from . import Finding
@@ -233,7 +234,7 @@ def ledger_cooldowns(ctx: "RuleContext") -> Iterable[Finding]:
                             f"{previous.episode_id}"
                         ),
                     )
-        if episode.cell.pairing:
+        if episode.cell.pairing and not is_core_duo(ctx.repo, episode.cell.pairing):
             window = episodes[max(0, i - cooldown) : i]
             for earlier in window:
                 if earlier.cell.pairing == episode.cell.pairing:
