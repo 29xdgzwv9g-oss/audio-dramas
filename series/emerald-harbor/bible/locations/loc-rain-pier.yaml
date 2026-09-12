@@ -1,8 +1,15 @@
 schema_version: 1
 location_id: loc-rain-pier
 name: "Private rain pier"
-district: waterfront
+type: exterior
 status: active
-audio_id: "Water slap, mooring lines, idling boat, distant foghorn"
-notes: >
-  Certificate courier's move window. Same clock as the warehouse threat.
+description: >
+  Waterfront berth used for discreet boat moves when paper shouldn’t print a name.
+story_use: >
+  Certificate courier’s move window. Same clock as the warehouse threat.
+sound_bed: >
+  water slap, mooring lines, idling boat, distant foghorn
+sound_cues:
+  - "mooring line"
+  - "boat idle"
+first_appearance: S01E01

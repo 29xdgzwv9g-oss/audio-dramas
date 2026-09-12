@@ -1,8 +1,15 @@
 schema_version: 1
 location_id: loc-broker-lounge
 name: "Quiet broker lounge"
-district: midtown
+type: interior
 status: active
-audio_id: "Soft synth, ice, low voices, door that seals out street rain"
-notes: >
-  Place people talk about Midnight and bearer moves without shouting. Jack is visible heat here.
+description: >
+  Midtown room where discretion is the product — ice, low voices, a door that seals out street rain.
+story_use: >
+  Jack is visible heat here. People talk about Midnight and bearer moves without shouting.
+sound_bed: >
+  soft synth undercurrent, ice in glass, low voices, door seal cutting off rain
+sound_cues:
+  - "ice knock"
+  - "door seal"
+first_appearance: S01E01

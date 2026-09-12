@@ -2,74 +2,108 @@ schema_version: 1
 episode_id: S01E01
 season: 1
 episode: 1
-title: "Find Midnight"
-stage: slotted
-logline: >
-  Mariko hires Jack to find a missing woman named Midnight; the trail is bait to flush a
-  bearer-certificate courier, and when Jack finds captive Ren Hale he forces a choice between
-  fortune and a life — while learning his client is Midnight.
+title: Find Midnight
+stage: beated
+logline: 'Mariko hires Jack to find a missing woman named Midnight; the trail is bait to flush a bearer-certificate
+  courier, and when Jack finds captive Ren Hale he forces a choice between fortune and a life — while
+  learning his client is Midnight.
+
+  '
 standalone: false
 arc_beats: []
-threads: [thr-bearer-certificate, thr-mariko-private-agenda]
+threads:
+- thr-bearer-certificate
+- thr-mariko-private-agenda
 cell:
   story_engine: escalating_lie
-  cold_open_shape: client_arrival
-  pairing: [char-001-jack-rainer, char-002-mariko]
+  pairing:
+  - char-001-jack-rainer
+  - char-002-mariko
   primary_location: loc-harbor-street
   escalation_shape: unravelling
-  theme_facet: "desire and deception without nihilism"
+  theme_facet: desire and deception without nihilism
   ending_type: pyrrhic
+  cold_open_shape: harbor_texture
 cast:
-  - {character_id: char-001-jack-rainer, speaking: true, performer: human}
-  - {character_id: char-002-mariko, speaking: true, performer: ai}
+- character_id: char-001-jack-rainer
+  speaking: true
+  performer: human
+- character_id: char-002-mariko
+  speaking: true
+  performer: ai
+- character_id: guest-ren-hale
+  speaking: true
+  performer: ai
+- character_id: guest-cole-reeves
+  speaking: true
+  performer: ai
+- character_id: guest-courier
+  speaking: false
+  performer: ai
 locations:
-  - loc-jack-office
-  - loc-harbor-street
-  - loc-broker-lounge
-  - loc-dry-warehouse
-  - loc-rain-pier
+- loc-jack-office
+- loc-harbor-street
+- loc-broker-lounge
+- loc-dry-warehouse
+- loc-rain-pier
 storylines:
-  - letter: A
-    dna:
-      hero: "Jack Rainer"
-      goal: "Find Midnight as hired; then save Ren Hale before the clock runs out."
-      obstacle: "The client built the trail to manipulate him; Reeves holds Ren; privacy can be bought."
-      stakes: "Ren's life; responsibility for the heat Jack brought; whether distance stays mercy."
-    cast: [char-001-jack-rainer, char-002-mariko]
-    beats:
-      opening_image: "Rain boulevard; a quiet untracked car; Jack pencils what Spectrum won't."
-      theme_stated: "Mariko hires him to treat a missing person as a person; he writes Midnight under the cash."
-      set_up: "Street and broker-lounge hunt; Harbor texture; Mariko too precise."
-      catalyst: "Ren Hale, tied to Midnight, is gone; Mariko steers back to Midnight-first."
-      debate: "Jack almost walks; returns for Ren; optional Mist flavor not a clue."
-      break_into_2: "Double hunt committed; he won't bury a captive for a client's story."
-      b_story: "Buddy Love friction — attraction, competence, unanswered questions."
-      fun_and_games: "Analog toys vs certificate-adjacent heat; Mariko steers him into visibility."
-      midpoint: "Ren found alive on a clock; the commission was bait; rescue becomes the spine."
-      bad_guys_close_in: "Same-hour pier courier window and warehouse deadline; Mariko goes for fortune."
-      all_is_lost: "Can't buy Ren's life; client gone; distance looks fatal."
-      dark_night_of_the_soul: "Ren's breathing; the detail Mariko knew too soon."
-      break_into_3: "Mariko burns the pier window to open the warehouse; clues ready."
-      finale: "Rescue in scene; fair reveal she is Midnight; fortune lost; lie remains."
-      final_image: "Recovery-service crumb planted; why work together unfinished; rain unchanged."
-  - letter: B
-    dna:
-      hero: "Mariko"
-      goal: "Flush the courier and take the fortune certificate without burning her alias until she must."
-      obstacle: "Jack's conscience; same-hour choice; Ren's life as the cost of the scheme."
-      stakes: "Independence money vs becoming someone who lets Ren die; the partnership after the lie."
-    cast: [char-002-mariko, char-001-jack-rainer]
-    beats:
-      opening_image: "She arrives as a client who already chose the lie."
-      catalyst: "Ren's disappearance threatens the operation she won't explain."
-      break_into_2: "She accepts Jack's captive-first rule with a smile that costs her."
-      midpoint: "His finding Ren collapses her clean timeline."
-      all_is_lost: "Pier and warehouse demand two bodies; she can't split."
-      break_into_3: "She chooses warehouse over fortune."
-      final_image: "Known as Midnight; unpaid debt between them."
+- letter: A
+  dna:
+    hero: Jack Rainer
+    goal: Find Midnight as hired; then save Ren Hale before the clock runs out.
+    obstacle: The client built the trail to manipulate him; Reeves holds Ren; privacy can be bought.
+    stakes: Ren's life; responsibility for the heat Jack brought; whether distance stays mercy.
+  cast:
+  - char-001-jack-rainer
+  - char-002-mariko
+  - guest-ren-hale
+  - guest-cole-reeves
+  beats:
+    opening_image: Rain boulevard; a quiet untracked car; Jack pencils what Spectrum won't.
+    theme_stated: Mariko hires him to treat a missing person as a person; he writes Midnight under the
+      cash.
+    set_up: Street and broker-lounge hunt; Harbor texture; witness seed of Midnight's manner; Mariko too
+      precise.
+    catalyst: Ren Hale, tied to Midnight, is gone; Mariko steers back to Midnight-first.
+    debate: Jack almost walks; returns for Ren; optional Mist flavor not a clue.
+    break_into_2: Double hunt committed; he won't bury a captive for a client's story.
+    b_story: Buddy Love friction — attraction, competence, unanswered questions.
+    fun_and_games: Untracked car pays; token plant; witness hardens; Mariko steers him into visibility.
+    midpoint: Ren found alive on a clock; the commission was bait; rescue becomes the spine.
+    bad_guys_close_in: Same-hour pier and warehouse; Mariko leaves for the fortune; Jack stays with Ren.
+    all_is_lost: Can't buy Ren's life; client gone — every sign she chose the pier.
+    dark_night_of_the_soul: Ren confirms the knowledge-tell Mariko already 'corrected' as client.
+    break_into_3: Mariko arrives having burned the pier window; clues ready under fire.
+    finale: Rescue in scene; fair reveal she is Midnight; fortune lost; lie remains.
+    final_image: Cash still on desk; recovery-service crumb; she waits one unanswered beat, then leaves.
+- letter: B
+  dna:
+    hero: Mariko
+    goal: Flush the courier and take the fortune certificate without burning her alias until she must.
+    obstacle: Jack's conscience; same-hour choice; Ren's life as the cost of the scheme.
+    stakes: Independence money vs becoming someone who lets Ren die; the partnership after the lie.
+  cast:
+  - char-002-mariko
+  - char-001-jack-rainer
+  - guest-ren-hale
+  beats:
+    opening_image: She arrives as a client who already chose the lie.
+    catalyst: Ren's disappearance threatens the operation she won't explain.
+    break_into_2: She accepts Jack's captive-first rule with a smile that costs her.
+    midpoint: His finding Ren collapses her clean timeline.
+    bad_guys_close_in: She leaves for the pier window.
+    all_is_lost: Pier and warehouse demand two bodies; Jack believes she chose fortune.
+    break_into_3: She burns the pier window and opens the warehouse.
+    finale: Rescue; she does not deny she is Midnight.
+    final_image: Known as Midnight; unpaid cash on the desk; unanswered partnership question.
 runtime_target_minutes: 24
-approvals: []
-notes: >
-  Premise causal chain and full STC pilot beat sheet proposed 2026-09-12 (Showrunner).
-  Awaiting Christopher lock before drama stage --to premised / beated. Working guest names
-  Ren Hale / Cole Reeves. Singer package remains parked.
+approvals:
+- stage: premised
+  by: Christopher
+  at: '2026-09-12T22:52:25+00:00'
+  note: ''
+notes: 'Premise and STC pilot beat sheet locked 2026-09-12 after Showrunner story pass (Mariko Act 2B
+  causality, early clue plants, cold_open harbor_texture, Final Image locked). Guests thin under bible/characters/guests/.
+  Singer package remains parked.
+
+  '

@@ -1,11 +1,15 @@
 # Working state
 
-S01E01 is **Find Midnight**, stage **slotted**. Premise causal chain and a full STC TV **pilot** beat
-sheet are **proposed** in `10-premise.md` and `20-beats.md` (Showrunner, 2026-09-12). Not yet
-approved. Jack learns Mariko is Midnight by the finale through fair clues.
+S01E01 is **Find Midnight**, stage advancing to **beated** (premise + STC TV pilot beat sheet **locked** 2026-09-12 after Showrunner story pass).
+
+Locks in force for this episode:
+- Causal chain: Ren Hale captive / Cole Reeves holders / thin Courier / same-hour pier vs warehouse
+- Fair Midnight=Mariko clues planted before paid (witness, token, knowledge-tell)
+- Mariko Act 2B: leaves for fortune → All Is Lost → returns having burned pier window
+- Final Image: cash on desk; recovery-service crumb; unanswered beat then heels leaving
+- Guests episode-only; no recurring police captain
+- Jack learns Mariko is Midnight by finale via fair clues
 
 Singer’s Consent remains parked under `development/parked/the-singers-consent/`.
 
-Next: Christopher locks or cuts the proposed captive/courier/clue package and beat sheet, then
-`drama stage S01E01 --to premised` / `beated` as appropriate. Do not board scenes until beats lock.
-Bake-off writing waits until after beat lock.
+Next: scene board / outline when Christopher is ready; then optional ChatGPT-vs-Showrunner cold-open bake-off on the locked packet (cold open → Break into Two). Do not board or draft until he asks.

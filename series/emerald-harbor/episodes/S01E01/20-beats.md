@@ -1,8 +1,8 @@
 ---
-status: proposed
+status: locked
 episode_id: S01E01
 title: "Find Midnight"
-source: "Showrunner pilot break 2026-09-12; awaits Christopher lock"
+source: "Showrunner pilot break 2026-09-12; story pass + lock same day"
 premise: "10-premise.md"
 ---
 
@@ -12,18 +12,18 @@ premise: "10-premise.md"
 
 **Logline:** Mariko hires Jack to find missing Midnight; the trail is bait for a bearer-certificate courier; Jack finds captive Ren Hale and forces a choice — fortune or life — while learning his client is Midnight.
 
-**Guest names (working, not locked):** Ren Hale (captive); Cole Reeves (holder); the Courier (thin).
+**Guests (episode only):** Ren Hale (captive); Cole Reeves (holder); the Courier (thin).
 
 ## Act One
 
 ### Opening Image — cold open (Harbor + Jack)
-Rain on a Verified boulevard; a quiet car that doesn’t ping an ordinary owner lookup slides past Jack on foot. He clocks the plate the old way — pencil, not AR — and lets it go. **Heard:** rain, traffic, his coat, pencil scratch, a soft broker-lounge door somewhere up the block. *Teach:* Harbor tech-privacy as texture; Jack’s analog body in the city.
+Rain on a Verified boulevard; a quiet car that doesn’t ping an ordinary owner lookup slides past Jack on foot. He clocks the plate the old way — pencil, not AR — and lets it go. **Heard:** rain, traffic, his coat, pencil scratch, a soft broker-lounge door somewhere up the block. *Teach:* Harbor tech-privacy as texture; Jack’s analog body in the city. *Plant:* untracked vehicle returns as certificate-adjacent heat later.
 
 ### Theme Stated
 In his office, Mariko says she needs someone who still believes a missing person is a person — not a file. Jack writes her cash and the name **Midnight** under it before he asks the dangerous questions. **Heard:** rain on glass, pencil, her controlled voice, his patience. *Theme:* persons over systems; truth is going to cost.
 
 ### Set-Up
-Jack works Midnight as a case: street contacts, a broker lounge where people sell discretion, rumors of a runner who worked for her. Narration stays sensory — neon through fog, Spectrum ads that know your coat, the places that don’t. Mariko remains available, helpful, slightly too precise. **Heard:** Harbor street, lounge ice, his notebook. *Teach:* Blank-of-the-Week method + Buddy Love spark without curing loneliness.
+Jack works Midnight as a case: street contacts, a broker lounge where people sell discretion, rumors of a runner who worked for her. Narration stays sensory — neon through fog, Spectrum ads that know your coat, the places that don’t. Mariko remains available, helpful, slightly too precise. **Plant (witness seed):** a broker sketches Midnight’s walk/height/manner without naming Mariko. **Heard:** Harbor street, lounge ice, his notebook. *Teach:* Blank-of-the-Week method + Buddy Love spark without curing loneliness.
 
 ### Catalyst
 A contact tips that someone tied to Midnight — **Ren Hale** — has vanished after a job. Mariko’s face doesn’t break; she pushes harder on “find Midnight first.” Jack smells the wrong priority and takes Ren’s name anyway. **Heard:** tip over a bad line; Mariko’s silence; his pencil underlining Ren.
@@ -40,7 +40,7 @@ Jack commits to the double hunt: Midnight as advertised, Ren as the real blood. 
 On the trail together (or in charged handoffs): attraction, competence, and the Buddy Love friction — she finishes thoughts he won’t; he notices what Spectrum misses. She never quite answers who Midnight is to her. **Heard:** shared street, her perfume, his deadpan, her better questions.
 
 ### Fun and Games
-Investigation toys at play: interviews, paper notes, watching a certificate-adjacent vehicle that won’t resolve to a civic name, broker lies, Reeves’ crew name in the margins. Pleasure of watching Jack work; Harbor intrigue without a privacy lecture. Mariko “helps” steer him into lounges that make heat visible. **Heard:** pier traffic, lounge seal, notebook, a boat idling somewhere he isn’t yet.
+Investigation toys at play: interviews, paper notes, watching a certificate-adjacent vehicle that won’t resolve to a civic name (Opening Image pays), broker lies, Reeves’ crew name in the margins. **Plant (token):** at a Midnight contact site, cloth/perfume token Jack keeps. **Plant (witness confirm):** broker description of Midnight’s manner locks harder against Mariko’s presence in the room — Jack files it, doesn’t accuse yet. Mariko “helps” steer him into lounges that make heat visible. **Heard:** pier traffic, lounge seal, notebook, a boat idling somewhere he isn’t yet.
 
 ## Midpoint
 
@@ -50,24 +50,24 @@ Jack finds **Ren** — alive, hurt, on a clock — in the dry-stack warehouse. T
 ## Act Two B
 
 ### Bad Guys Close In
-Reeves accelerates the clock. The courier’s pier window opens the same hour. Mariko gets the intercept opportunity she wanted. Jack can’t be at pier and warehouse. Mariko vanishes toward the fortune — or so it seems. Jack’s questions have made Ren more valuable and more doomed. **Heard:** boat prep, warehouse threat, Jack alone with Ren’s fear.
+Reeves accelerates the clock. The courier’s pier window opens the **same hour**. Jack cannot be at pier and warehouse. He tells Mariko both clocks. She leaves him at the warehouse — destination unnamed to him, destination clear to her: she is going for the fortune. Jack stays with Ren; his earlier lounge questions have made Ren more valuable and more doomed. **Heard:** boat prep (distant or reported); warehouse threat; Jack alone with Ren’s fear; Mariko’s heels leaving.
 
 ### All Is Lost
-Jack cannot buy Ren’s life with what he has. Midnight still “missing.” The client is gone when he needs the truth. Distance looks like what killed people before. **Heard:** Ren’s quiet; rain on corrugated roof; no Mariko on the line.
+Jack cannot buy Ren’s life with what he has. Midnight still “missing.” The client is gone when he needs the truth — and every sign says she chose the pier. Distance looks like what killed people before. **Heard:** Ren’s quiet; rain on corrugated roof; no Mariko on the line.
 
 ### Dark Night of the Soul
-Jack sits with Ren’s breathing and the ledger of what he asked aloud in the lounge. He returns to the first permission Mariko gave him — find a person — and to the detail she knew too soon. **Heard:** warehouse quiet; his pencil; Ren confirming a job detail only Midnight’s side should own.
+Jack sits with Ren’s breathing and the ledger of what he asked aloud in the lounge. He returns to the first permission Mariko gave him — find a person — and to the detail she knew too soon. **Plant (knowledge tell):** Ren confirms a job detail only Midnight’s side should own — the same detail Mariko already “corrected” as client. Jack now has enough to accuse; he doesn’t yet have Mariko in the room. **Heard:** warehouse quiet; his pencil; Ren’s confirmation.
 
 ## Act Three
 
 ### Break into Three
-Mariko returns — not from nowhere, from a choice. She burns the pier window (fortune moves without her) to open the warehouse. Jack has the knowledge-tell + token/witness pieces ready. B-story pays A: her arrival is the missing piece and the indictment. **Heard:** door breach or bargain; her voice; Jack’s controlled confrontation starting.
+Mariko arrives at the warehouse — not from nowhere, from a choice already spent. She burned the pier window (fortune moves without her) to open this door. Jack has knowledge-tell + token + witness ready. B-story pays A: her arrival is the missing piece of the rescue **and** the indictment. **Heard:** door breach or bargain; her voice; Jack’s controlled confrontation starting under fire.
 
 ### Finale
-Rescue plays in scene (not narrated climax): Jack and Mariko extract Ren; Reeves is stopped or fled; cost is audible. After, Jack lays the fair clues — she is Midnight. She doesn’t insult him with a cheap denial. She chose Ren over the certificate. Victory is real; the lie still stands between them. **Heard:** struggle, rain, Ren safe, the quiet after, two people who now know too much.
+Rescue plays in scene (not narrated climax): Jack and Mariko extract Ren; Reeves is stopped or fled; cost is audible. After, Jack lays the three fair clues — she is Midnight. She doesn’t insult him with a cheap denial. She chose Ren over the certificate. Victory is real; the lie still stands between them. **Heard:** struggle, rain, Ren safe, the quiet after, two people who now know too much.
 
 ### Final Image
-Office or street after: Ren gone to safety; Mariko’s cash still on the desk or returned; Jack pockets a name-free **recovery-service** flyer Ren overheard about — season silhouette. Rain unchanged. Unfinished line: why work together again. **Heard:** pencil, rain, flyer paper, her heels leaving or waiting — your call in lock.
+Office after: Ren gone to safety; Mariko’s cash still on the desk (unpaid debt / unfinished contract); Jack pockets a name-free **recovery-service** flyer Ren overheard about — season silhouette. She waits one beat for a question he doesn’t ask yet, then heels toward the door. Rain unchanged. Unfinished line: why work together again. **Heard:** pencil, rain, flyer paper, heels leaving.
 
 ## Audio pass notes
 - **Silence:** Debate Mist-optional; Dark Night warehouse; post-reveal quiet.
@@ -81,7 +81,9 @@ Office or street after: Ren gone to safety; Mariko’s cash still on the desk or
 - [x] Case question paid (Ren saved; Midnight found as Mariko)
 - [x] Series promise: more cases + this partnership problem
 - [x] Season crumb without defeating S1 corp
-- [x] No Katsura; no certificate acquisition; no Mist solution
+- [x] Fair clues planted before paid
+- [x] Mariko Act 2B choice is causal (leaves for pier → All Is Lost → returns having burned it)
+- [x] No Katsura; no certificate acquisition; no Mist solution; no recurring police captain
 
 ## Out of bounds
 Parked singer material; omniscient Mariko POV; identity-theft-of-the-week lecture; MCU quips; therapy register.
