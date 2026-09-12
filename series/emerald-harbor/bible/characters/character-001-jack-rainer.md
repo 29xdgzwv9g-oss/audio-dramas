@@ -27,8 +27,8 @@ Series regular. Full bible card for AI consistency. Episode packets use thin exc
 
 ## Physical
 - **Age band:** Mid-thirties to early forties; weathered.
-- **Height / build / movement:** About 6'1". Lean, wiry; tense readiness under a weary exterior. Moves with careful economy — someone managing old pain who can still be fast when it matters.
-- **Hair / eyes / face:** Dark brown, graying at the temples; often damp or disheveled from rain. Steel blue-gray eyes — sharp, observant, guarded; people feel seen. Angular face; stubble-shadowed jaw; stress lines.
+- **Height / build / movement:** About 6'1". **Broad-shouldered, solid / stocky** — fills a rumpled trench coat; not lean-wiry, not a bodybuilder cut. Soft weight over real size (Dick Gumshoe energy: big presence, not ripped). Moves with careful economy — someone managing old pain who can still be sudden when it matters.
+- **Hair / eyes / face:** Dark brown, graying at the temples; often damp or disheveled from rain. Steel blue-gray eyes — sharp, observant, guarded; people feel seen. Squarer jaw under stubble (matches the broader frame); stress lines; not a pretty angular leading-man face.
 - **Distinguishing marks (soft color — use on-mic only if useful):** Faint jawline scar; slight limp worse when damp or tired; optional hand tremor under heavy Mist stress that he white-knuckles into stillness. Exact war-injury beats remain open until confirmed (parked per intake).
 - **How the body reads on audio:** Coat leather and rain; cigarette draw; limp footfall on wet pavement; breath held before the important sentence; whiskey glass set down hard; gun maintenance click when thinking; silence that is not empty.
 
