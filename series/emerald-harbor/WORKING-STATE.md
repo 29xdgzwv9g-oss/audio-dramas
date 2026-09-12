@@ -13,3 +13,6 @@ Locks in force for this episode:
 Singer’s Consent remains parked under `development/parked/the-singers-consent/`.
 
 Next: scene board / outline when Christopher is ready; then optional ChatGPT-vs-Showrunner cold-open bake-off on the locked packet (cold open → Break into Two). Do not board or draft until he asks.
+
+Lean ChatGPT paste packet (Act 1 bake-off, Opening→Break into Two):
+`episodes/S01E01/packets/chatgpt-act1-bakeoff.md` (~6k chars). Paste whole file; do not attach the repo.
