@@ -132,12 +132,13 @@ def test_real_harbor_can_suggest_next_episode_with_its_core_duo():
     assert len({c.story_engine for c in suggestions}) > 1
 
 
-def test_real_harbor_first_run_is_find_midnight_premise():
+def test_real_harbor_first_run_is_find_midnight_beated():
     root = Path(__file__).resolve().parents[1]
     repo = SeriesRepo.load(root / "series" / "emerald-harbor", root=root)
     episode = repo.episode("S01E01")
     assert episode.title == "Find Midnight"
-    assert episode.stage is Stage.SLOTTED
+    # Pilot advanced past slotted once premise + beats locked (2026-09-12).
+    assert episode.stage is Stage.BEATED
     assert "char-s01e01-singer" not in repo.characters
     assert "char-s01e01-contractor" not in repo.characters
 
