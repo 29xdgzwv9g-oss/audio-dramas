@@ -17,7 +17,7 @@ NARRATION: Rain finds every seam in the coat. Verified boulevard — Spectrum ad
 
 SFX: soft tire hiss on wet street; pencil scratch on paper.
 
-NARRATION: I clock the plate the old way. Pencil. Not AR. Then I let it go. Up the block a lounge door seals out the weather like a secret.
+NARRATION: I clock the plate the old way. Pencil. Not the overlay. Then I let it go. Up the block a lounge door seals out the weather like a secret.
 
 SILENCE: 800
 
@@ -249,7 +249,7 @@ JACK: You rearrange me. That's the part I don't like naming.
 
 MARIKO: Then don't name it. Follow the pier alley you keep pretending not to watch. Something's warming there that isn't the weather.
 
-NARRATION: She finishes the sentence I won't. I catch myself watching her and it bothers me. Buddy Love with a hole in it.
+NARRATION: She finishes the sentence I won't. I catch myself watching her and it bothers me. Partnership with a hole in it.
 
 JACK: When this is over, you still owe me who Midnight is to you.
 
@@ -265,7 +265,7 @@ MARIKO: When this is over, you may not want the answer.
 
 AMBIENCE: ice, synth, door seal, low voices tighter than before.
 
-NARRATION: Toys at play. Paper notes. A certificate-adjacent vehicle that won't resolve to a civic name — same quiet breed as the boulevard car. Opening Image pays interest.
+NARRATION: Toys at play. Paper notes. A certificate-adjacent vehicle that won't resolve to a civic name — same quiet breed as the boulevard car. The plate I penciled earlier pays interest.
 
 SFX: glass set down; paper fold.
 
@@ -411,7 +411,7 @@ NARRATION: My lounge questions made Ren more valuable. More doomed. Reeves smile
 
 AMBIENCE: rain on corrugated roof; drip; Ren's quiet breathing.
 
-NARRATION: I cannot buy Ren's life with what I have. Midnight still "missing." Client gone when I need the truth. Every sign says she chose the pier.
+NARRATION: I cannot buy Ren's life with what I have. Midnight still "missing." The client is gone when I need the truth. Every sign says she chose the pier.
 
 JACK: Line's dead. Of course it is.
 
