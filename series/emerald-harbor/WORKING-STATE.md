@@ -1,18 +1,12 @@
 # Working state
 
-S01E01 **Find Midnight** is stage **beated** (premise + STC pilot beats locked 2026-09-12).
+S01E01 **Find Midnight** is stage **drafted** (2026-09-12/13).
 
-## How to hand work to ChatGPT / Cursor / Gemini
-Do **not** ask Showrunner for a fresh world summary and do **not** attach the whole repo.
+Artifacts:
+- `10-premise.md` / `20-beats.md` — locked
+- `30-scenes.md` — 15 cards, all STC beats
+- `40-script.audio.md` — full first-draft audio script (~25.1 min est., validate clean)
 
-1. Read `AI-ROUTING.md` (map) and `framework/workflow/model-handoff.md` (rule).
-2. Generate the stage brief:
-   `drama brief S01E01 --stage scenes --out episodes/S01E01/packets/brief-scenes.md`
-3. Paste **that one file** into the drafting chat.
+Next craft (not done): voice pass / structural revision if the creator wants a polish pass; continuity extract; recording. Do not treat first draft as locked canon performance text until a revision pass.
 
-A ready scenes brief may already sit at `episodes/S01E01/packets/brief-scenes.md` — regenerate if canon moved.
-
-Lean bake-off packet (`packets/chatgpt-act1-bakeoff.md`) is for fair Act 1 comparison only, not the standing production path.
-
-## Next craft step
-Scene board (`30-scenes.md`) when the creator says go. Optional Act 1 bake-off after both sides draft from the same lean packet.
+Handoff rule unchanged: `drama brief` → one packet; no whole-repo browse. Creator legal name stays out of the repo.
