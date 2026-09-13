@@ -132,15 +132,31 @@ def test_real_harbor_can_suggest_next_episode_with_its_core_duo():
     assert len({c.story_engine for c in suggestions}) > 1
 
 
-def test_real_harbor_first_run_is_find_midnight_beated():
+def test_real_harbor_find_midnight_keeps_durable_locks():
+    """Live S01E01 may advance stage; CI must not pin slotted/beated/outlined.
+
+    Useful failures: wrong title, parked singer guests resurrected, packs missing
+    series fences, or stage claiming work whose files are missing. Stage churn alone
+    is not a failure — `drama validate` in Actions covers series health.
+    """
     root = Path(__file__).resolve().parents[1]
     repo = SeriesRepo.load(root / "series" / "emerald-harbor", root=root)
     episode = repo.episode("S01E01")
+    ep_dir = root / "series" / "emerald-harbor" / "episodes" / "S01E01"
+
     assert episode.title == "Find Midnight"
-    # Pilot advanced past slotted once premise + beats locked (2026-09-12).
-    assert episode.stage is Stage.BEATED
     assert "char-s01e01-singer" not in repo.characters
     assert "char-s01e01-contractor" not in repo.characters
+
+    # Artifact ↔ stage: advancing without the files is a real bug; the stage label itself is not.
+    order = [s.value for s in Stage]
+    stage_i = order.index(episode.stage.value)
+    if stage_i >= order.index(Stage.PREMISED.value):
+        assert (ep_dir / "10-premise.md").is_file()
+    if stage_i >= order.index(Stage.BEATED.value):
+        assert (ep_dir / "20-beats.md").is_file()
+    if stage_i >= order.index(Stage.OUTLINED.value):
+        assert (ep_dir / "30-scenes.md").is_file()
 
     packet = build_pack(repo, "S01E01", "premise").render()
     assert "Find Midnight" in packet
