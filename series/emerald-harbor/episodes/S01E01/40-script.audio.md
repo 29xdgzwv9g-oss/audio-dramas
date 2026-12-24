@@ -307,7 +307,7 @@ NARRATION: She walks ahead. I've met thieves with more shame. I'd like to be wro
 
 AMBIENCE: ice, synth, door seal, low voices tighter than before.
 
-NARRATION: Ten o'clock. The man with the careful hands isn't pleased to see me.
+NARRATION: Ten o'clock. Same room, same careful hands.
 
 BROKER: You are bad for trade, Mister Rainer.
 
@@ -337,7 +337,7 @@ JACK: I'll keep them.
 
 MARIKO: As you like. Is that really the best you can do? There are thirty people in this room, and one of them knows where the book is. Ask them.
 
-JACK: You want me to stand up in here and ask where the book is?
+JACK: Out loud?
 
 MARIKO: I want to watch you do it.
 
@@ -349,7 +349,7 @@ SILENCE: 900
 
 SFX: a chair; quick footsteps; the door seal opens, rain, the door seal closes.
 
-NARRATION: One man leaves without his hat. I get to the window in time to see that black car pull off the curb with its lights out. Same plate. The box is on the back seat with its belt on. It isn't going up the hill this time. It's going down, to the water.
+NARRATION: One man leaves without his hat. I get to the window in time to see that black car pull off the curb with its lights out. Same plate. The box is on the back seat with its belt on. This time it's going down, to the water.
 
 JACK: He just ran to move it. You knew somebody would.
 
@@ -451,7 +451,7 @@ JACK: They'll kill him at twelve. You've got money. You've got a silver tongue. 
 
 MARIKO: What does he owe?
 
-REEVES: More than your coat, miss. Less than your ring. But it isn't for sale tonight. The page is the claim. If there were no page, there'd be no claim, and I'd open the door for him myself. As it is, there's a page.
+REEVES: More than your coat, miss. But it isn't for sale tonight. The page is the claim. If there were no page, there'd be no claim, and I'd open the door for him myself. As it is, there's a page.
 
 MARIKO: Then there's nothing here for me.
 
