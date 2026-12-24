@@ -60,11 +60,12 @@ destroy people to finish it. What stands out is how minor the goal is beside the
 - She carries the seeds in a paper packet in her coat pocket. She lays them in a row when she thinks.
   They rattle. That is the sound of her secret, and it is there from her first scene.
 
-**The harm is real.** Three owners ruined by episode one, one of them dead. A guard crippled at the
-pier. A nineteen-year-old left on a chain because she had a use for the time. Some of the people in
-the tower only work there. The story never lets the garden excuse this. Love explains her; it does not
-clear her. Each time she softens it costs her something she can't get back, and she owes repair to
-living people, not only to the dead.
+**Who she hurts, and who she won't.** The people she destroys stand in her way: three tower owners ruined
+by episode one, one of them dead, and a guard crippled at the pier. The harm is real and the story takes
+it seriously. Love explains it and does not clear her. Bystanders are different. The cleaners and
+clerks in the tower got three months' pay and a warning before each owner fell. When an errand she
+thought was safe puts Ren on a chain, she turns the whole night around to get him out, and pretends she
+didn't. Each time she protects somebody it costs her something she can't get back.
 
 **How slowly it comes out (proposed):** most episodes are complete cases that never mention it. The
 long-running questions get answered one at a time, at most one a season.
@@ -73,7 +74,7 @@ long-running questions get answered one at a time, at most one a season.
 | --- | --- |
 | Pilot | Seeds that rattle. One page. One small crack. |
 | Season 1 | Tower owners keep falling in the background of other cases. Jack still thinks the page is hers. |
-| Season 2 | The page isn't hers. Somebody who only worked in the tower pays for what she is doing. |
+| Season 2 | The page isn't hers. Her plan for the tower is about to hurt somebody who only works there, and she wrecks the plan to stop it. Jack sees her do it. |
 | Season 3 | There was a sister. (The family name can't come out before this.) |
 | Around season 5 | She shows Jack the lot. He is the first person she has ever told. |
 | After that | Whether the garden is worth it, now that he knows. No date for an ending. |
@@ -127,8 +128,10 @@ is the only crack in episode one. She passes it off as nothing, and Jack doesn't
 
 ## Personality (keepers)
 - Highly intelligent / perceptive; identifies leverage fast.
-- Strategic and ruthless toward her agenda; will ruin people for it, and has let people die for it. She tells herself they were rich, careless or in the way. The show knows better: harm carries consequences and requires repair.
-- Plays the selfish woman in front of everyone, because selfish people don't get asked why.
+- Strategic and pragmatic toward her agenda; makes hard bargains; does not casually sacrifice innocents. Harmful manipulation carries consequences and requires repair.
+- She will destroy or kill people who stand in her way. She goes out of her way to save an innocent who is only nearby. That is the line she doesn't cross, and she'd sooner lose her prize.
+- Pretends to feel nothing and plays the selfish woman in front of everyone. Protecting innocents is where the pretense slips. When she is caught at it she deflects: he was in the way, he was cheap, he had a nice face.
+- The audience should be able to relate to her. She is never pure evil.
 - Independent and control-focused; fiercely protects autonomy.
 - Uses femininity as multifaceted tool: charm, aesthetic, intuition, curated vulnerability — conscious competence, not weakness.
 - Guarded / secretive; trust earned slowly if ever.
@@ -198,8 +201,9 @@ Midnight is her professional persona; the identity reveal resolves in the pilot.
 first-person viewpoint deferred, without a debut date. Under Jack-only narration I reveal her actions
 through evidence available to him, not omniscient cutaways. Her surname remains separately gated.
 
-She looks selfish, and she does real damage: she ruins people and has let people die. Under that is a
-promise to somebody she loved. She does not hurt people for pleasure or sell another person’s intimate
-life for convenience. When she causes harm, neither allure nor grief erases its consequences. Beauty,
+I give her a moral center beneath her methods: she does not casually trade innocent lives or sell
+another person’s intimate life for convenience. She looks selfish, and she does real damage to people
+who stand in her way. Under that is a promise to somebody she loved. When she causes harm, neither
+allure nor grief erases its consequences. Beauty,
 flirtation and pleasure need not always be manipulation. She wants one page out of the debt book, and
 the goal behind it is small. Finishing it would not bring her sister back or make trust unnecessary.

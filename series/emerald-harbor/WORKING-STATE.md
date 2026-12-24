@@ -5,7 +5,7 @@ S01E01 **Find Midnight** is stage **drafted** (2026-09-12/13).
 Artifacts:
 - `10-premise.md` / `20-beats.md` — revised 2026-12-23, awaiting creator approval
 - `30-scenes.md` — 15 cards, all STC beats
-- `40-script.audio.md` — full draft, rewritten 2026-12-23 (~26.9 min est., validate clean)
+- `40-script.audio.md` — full draft, rewritten 2026-12-23 (~27.5 min est., validate clean)
 
 The debt book replaces the certificate plot; see `bible/debt-book.md`.
 

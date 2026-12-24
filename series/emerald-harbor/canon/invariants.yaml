@@ -66,8 +66,13 @@ invariants:
     kind: always
     severity: error
     tripwires: []
+  - invariant_id: inv-mariko-protects-innocents
+    rule: "Mariko destroys people who stand in her way. She does not casually sacrifice innocents; she goes out of her way to save them, then deflects. Never pure evil."
+    kind: always
+    severity: error
+    tripwires: []
   - invariant_id: inv-mariko-harm-is-real
-    rule: "The harm Mariko does is real, seen and answered for. Love for her sister explains it and never excuses it."
+    rule: "The harm Mariko does to people in her way is real, seen and answered for. Love for her sister explains it and never excuses it."
     kind: always
     severity: error
     tripwires: []

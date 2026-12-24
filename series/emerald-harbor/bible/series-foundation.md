@@ -59,10 +59,12 @@ closure does not erase trust, resentment, favors or consequences. Jack need not 
 to accept helpful technology or attachments beyond duty. Mariko remains glamorous and dangerous;
 her growth is choosing freely offered closeness over manufactured dependence.
 
-I let Mariko look selfish and do real harm. She deceives, ruins people and has let people die for what
-she wants. She does not hurt people for pleasure or sell another person's intimate life for
-convenience. What she wants is small and is for somebody else: her dead sister. The story recognizes
-the harm and requires consequences and repair. Neither Jack's attraction nor her grief excuses it.
+I give Mariko a moral center: she can deceive, exploit an adversary's vanity and make hard bargains,
+but does not casually sacrifice innocents or sell another person's intimate life for convenience.
+If fear drives her across a line, the story recognizes the harm and requires consequences and repair;
+Jack's attraction does not excuse it. She looks selfish and pretends to feel nothing. She will destroy or
+kill people who stand in her way, and she goes out of her way to save an innocent who is only nearby.
+That is where the pretense slips. What she wants is small and is for somebody else: her dead sister.
 She softens toward Jack by degrees, and each step costs her. She can enjoy beauty, wit and desire without every gesture
 being a trap. Their competence and pleasure together matter as much as their wounds.
 

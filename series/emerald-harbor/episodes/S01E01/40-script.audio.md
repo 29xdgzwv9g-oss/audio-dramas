@@ -107,7 +107,11 @@ BROKER: An address. There's a tower down by the old docks. They each owned a pie
 
 JACK: What does she want with a tower?
 
-BROKER: Nothing. She only wanted them out of it. Some say she does it for fun.
+BROKER: Nothing. She only wanted them out of it. And here's an odd thing. A week before each one fell, the cleaners and the clerks on his floors got an envelope. Three months' pay, and a note to find other work.
+
+JACK: Who sent it?
+
+BROKER: Nobody signed it. As for the owners, some say she does it for fun.
 
 SILENCE: 500
 
@@ -323,7 +327,7 @@ MARIKO: Somebody had a snack.
 
 JACK: Nobody's cracked them. They're laid out in a line, about an inch apart.
 
-BROKER: She does that when she's thinking. She puts them down in a row, and she looks at them, and she picks them up again. Last night somebody came in with news, and she went out without them.
+BROKER: She does that when she's thinking. She puts them down in a row, and she looks at them, and she picks them up again. Last night somebody told her that a boy had been taken, and she went out without them.
 
 SILENCE: 500
 
@@ -357,17 +361,17 @@ MARIKO: I hoped somebody would. You have a wonderful voice for frightening peopl
 
 JACK: What did I just do for you, Mariko?
 
-MARIKO: What I paid for. Now, your boy. There's a collector called Cole Reeves, who's been sleeping at the dry-stacks all week, and he has a perfectly good apartment. If I were holding somebody, I'd want a tin roof and no neighbors.
+MARIKO: What I paid for. Now, your boy. While everyone was looking at you, I was listening to the next table. There's a collector called Cole Reeves. He has a perfectly good apartment, and for two nights now he's been sleeping at the dry-stacks. Tin roof. No neighbors.
 
-JACK: How long have you known that?
+JACK: You said the kid was weather.
 
-MARIKO: Since before I hired you.
+MARIKO: He is. He's in my way, and you're no use to me until you've got him. Well? Go and get him.
 
-JACK: He's been sitting there two days.
+JACK: You're shaking.
 
-MARIKO: And I needed one more night of you being loud. I told you, Rainer. I had it priced.
+MARIKO: It's cold. Go.
 
-NARRATION: I should be angry. I will be. Right now I'm running.
+NARRATION: It isn't cold in there. I think about that later. Right now I'm running.
 
 ## SCENE 9 — DRY-STACK, REN ALIVE
 @location: loc-dry-warehouse
@@ -555,7 +559,7 @@ NARRATION: I go back through the book. My book, the honest one. Mariko, on a str
 
 JACK: Did you see her? When she hired you?
 
-REN: She stayed in the dark. She had a hat. She paid double. She said I had a nice face and I should get out of this line of work.
+REN: She stayed in the dark. She had a hat. She paid double. She asked was it safe, where I was going, and I said I'd been there a hundred times.
 
 JACK: Anything else?
 
@@ -681,15 +685,19 @@ SILENCE: 900
 
 MARIKO: I did tell you to find her. I'm glad one of us does honest work.
 
-JACK: You knew where that boy was before you ever climbed my stairs.
+JACK: Last night somebody tells you a boy's been taken. Tonight you climb my stairs. You could have paid anybody to shout. Why me?
 
-MARIKO: Yes.
+MARIKO: You were cheap.
 
-JACK: You let him sit there.
+JACK: There's cheaper.
 
-MARIKO: Yes. I had a use for the time.
+MARIKO: I was told you couldn't walk past a stray.
 
-JACK: What for? What's worth that?
+JACK: So it was about the boy.
+
+MARIKO: It was about the noise. Don't flatter me.
+
+JACK: And what was the noise for?
 
 MARIKO: There's a book of everybody held by debt, and I want one page out of it. I have wanted it for six years. You made enough noise to bring it out into the open.
 

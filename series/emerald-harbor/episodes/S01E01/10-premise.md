@@ -24,7 +24,8 @@ One old paper book, carried in a square box. It moves when somebody comes lookin
 - **Ren Hale,** nineteen, bicycle runner. He signed a page for his mother's hospital bed.
 - Two nights ago he carried an empty letter to Pier Nine for Midnight, so she could see which door opened for it.
 - **Cole Reeves,** a debt collector, took him to make Midnight come in. She has until twelve. Ren's page is insured, so it pays either way.
-- Mariko has known where he is since before she hired Jack, and she left him there. That is the worst thing she does tonight, and she admits it.
+- Mariko believed the errand was safe. She heard last night that he'd been taken, and left her seeds on the table. She doesn't know where he is.
+- She hires the one detective who can't walk past a stray. She tells Jack the boy is weather, and she tells him it was only about the noise. Neither is true, and the show lets the listener work that out.
 
 ### Why Jack's questions matter
 Jack asks for Midnight and the book out loud, everywhere. The book's owners take fright and put it on the boat at Pier Nine, which sails at twelve. That is what Mariko paid for.
@@ -41,7 +42,9 @@ The choice happens off-mic, so its proof comes into the room: she lays the page 
 4. **Confrontation.** Sc 14: Jack lays the three together. She doesn't deny it.
 
 ### What she costs people
-Three owners of one tower ruined, one dead. Ren on a chain for two days. The guard at the pier crippled in one hand. Jack makes her hear about each of them.
+Three owners of one tower ruined, one dead. The guard at the pier crippled in one hand. Jack makes her hear about it.
+
+The owners and the guard were in her way. Ren was not, and she turns the whole night around to get him out. The people who only worked in the tower were paid to leave before it fell. She destroys people who stand in her way; she does not casually sacrifice innocents.
 
 ### Crumbs (two)
 - The recovery service: a flyer from "a place that pays off your page for you. All you do is sign theirs."
@@ -81,7 +84,7 @@ Why this cold open: a car with no owner and a box belted in like a child. Both c
 
 ## Reset / permanent change
 - **Returns:** Ren home and free of the book; weekly case closed; Harbor still raining.
-- **The one crack:** she took his page. She passes it off as nothing, and nobody makes more of it tonight.
+- **The one crack:** she took his page. She passes it off as nothing ("He had a nice face"), and nobody makes more of it tonight.
 - **Persists:** Jack knows Mariko is Midnight and knows what she did; her page is still in the book; both crumbs planted.
 
 ## Out of bounds

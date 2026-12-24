@@ -88,7 +88,7 @@ Find Midnight. Fifteen cards; every STC beat owns one scene. A card with no turn
 @storyline: A
 
 - **Conflict:** Jack wants Midnight's trail; Mariko wants him to shout until the book moves.
-- **Turn:** +/- (the book runs for the water; she has known where Ren is all along)
+- **Turn:** +/- (the book runs for the water; she has found the boy, and pretends it's a nuisance)
 
 ## SCENE 9 — DRY-STACK, REN ALIVE
 @location: loc-dry-warehouse

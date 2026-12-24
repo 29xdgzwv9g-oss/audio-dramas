@@ -14,7 +14,7 @@ want: "Get home to his mother without frightening her."
 need: "Someone who treats him as a person, not a bag."
 broken_compass: "Keep quiet and the city forgets you — until it doesn’t."
 relationships:
-  char-002-mariko: "Carried a letter for Midnight. She knew where he was held and left him there, then gave up the page she wanted for his."
+  char-002-mariko: "Carried a letter for Midnight. She thought the errand was safe. She gave up the page she wanted to free him, and says it was nothing."
   char-001-jack-rainer: "The PI who makes Ren the case instead of the bait."
 speech:
   diction: "Street Harbor, short and careful. Not pulp tough-guy pastiche."

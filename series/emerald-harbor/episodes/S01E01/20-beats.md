@@ -23,7 +23,7 @@ Rain on a Verified boulevard. A black car with no owner on record goes by, a squ
 Cash first, name second. Mariko says everybody is a price. Jack says not in this office. She wants him loud. **Heard:** her heels, four steps and a stop; something small and dry rattling in her pocket. *Plant:* walk, seeds.
 
 ### Set-Up
-The lounge. The Broker sells Jack three things: how Midnight walks, that she ruined three men who owned one tower, and that she wants the book. The book gets explained once, in four plain sentences. **Heard:** ice, coins, Mariko's glass set down not quite steady.
+The lounge. The Broker sells Jack three things: how Midnight walks, that she ruined three men who owned one tower, and that she wants the book. One odd thing: the cleaners and clerks there got paid to leave first. The book gets explained once, in four plain sentences. **Heard:** ice, coins, Mariko's glass set down not quite steady.
 
 ### Catalyst
 Ren Hale is missing. Jack mentions a city stamp on the letter, and Mariko corrects him: red wax, nothing pressed in it. She calls the boy weather. Jack underlines his name. *Plant:* wax.
@@ -40,7 +40,7 @@ Terms: if it comes to one of them, it's the boy. He'd give the money back with a
 Working the hill together. What does she want? "A place in the sun." She walks around a weed in the pavement. She says the people she ruins were in the way, and won't say of what.
 
 ### Fun and Games
-Midnight's table: three sunflower seeds in a row. She left without them last night. Mariko gets Jack to shout about the book. A man runs, and the black car goes down to the water. Then she tells him where Ren is. She has known all along.
+Midnight's table: three sunflower seeds in a row. She left without them last night, when she heard a boy had been taken. Mariko gets Jack to shout about the book. A man runs, and the black car goes down to the water. While they all watched him, she was listening for the boy. She tells Jack where to look, calls Ren an inconvenience, and her hands are shaking.
 
 ## Midpoint
 
@@ -50,7 +50,7 @@ Ren, alive, chained. Reeves isn't a kidnapper, he's a collector, and he has the 
 ## Act Two B
 
 ### Bad Guys Close In
-Mariko walks in as the client. Reeves lets slip that the book sails from Pier Nine at twelve, and that without a page there is no claim. She says she didn't pay for the boy, and leaves. **Heard:** her heels, fast, no stop.
+Mariko walks in as the client. Reeves lets slip that the book sails from Pier Nine at twelve, and that without a page there is no claim. She says she didn't pay for the boy, and leaves. *On a second listen:* she had just heard how to free him. **Heard:** her heels, fast, no stop.
 
 ### All Is Lost
 Six calls, no answer. Ren asks Jack to tell his mother it was the bicycle. Jack can't say he'll get him home. He says he'll come on Sunday.
@@ -64,7 +64,7 @@ Ten to twelve. Jack asks about the letter, and Ren gives him the wax. Jack has f
 Twelve. The boat horn goes. Jack stands in front of the kid. The door opens: Mariko, soaked, one heel broken, blood on her sleeve. She lays an old sheet of paper on a crate and makes Reeves read the name. Ren Hale.
 
 ### Finale
-She burns the page. Jack puts Reeves down. She asks the crew who is paying them now, and they leave. Ren goes free and hands over the flyer. Jack lays out the wax, the walk and the seeds. She admits she left Ren there, says what she wants in one sentence, and that she had time for one page. Jack assumes hers is still in the book. She lets him. He asks whose blood it is, and it matters. **Played in scene.**
+She burns the page. Jack puts Reeves down. She asks the crew who is paying them now, and they leave. Ren goes free and hands over the flyer. Jack lays out the wax, the walk and the seeds. He asks why she picked him; she says he was cheap and that it was only about the noise. She says what she wants in one sentence, and that she had time for one page. Jack assumes hers is still in the book. She lets him. He asks whose blood it is, and it matters. **Played in scene.**
 
 ### Final Image
 The guard will live and lose the use of a hand. Jack tells her she'll answer for the tower. She tells him to buy a shoe. One sunflower seed on the floor by her chair. He never once saw her eat one.

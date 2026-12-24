@@ -86,7 +86,8 @@ my second protagonist; her first-person sections are deferred with no debut date
 
 I preserve earned relationship changes between cases. Mariko's glamour and moral center coexist;
 coercion of innocents has consequences, and neither attraction nor grief excuses harm.
-Mariko appears selfish and only out for herself, then softens toward Jack. What drives her is a small
+Mariko appears selfish and only out for herself, then softens toward Jack. She will destroy people who
+stand in her way, and she goes out of her way to protect innocents. She is never pure evil. What drives her is a small
 thing her dead sister wanted, and the contrast between that small goal and the destruction she causes
 is the point. On-mic she wants one page out of the debt book, as defined in `debt-book.md`. The bearer
 certificate plot is retired. These decisions govern older examples throughout the bible.
