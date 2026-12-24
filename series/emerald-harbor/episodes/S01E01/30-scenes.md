@@ -120,8 +120,8 @@ Find Midnight. Fifteen cards; every STC beat owns one scene. A card with no turn
 @beats: all_is_lost
 @storyline: A
 
-- **Conflict:** Ren needs to hear he'll get home; Jack can't make himself say it.
-- **Turn:** -/+ (he promises Sunday instead)
+- **Conflict:** Ren needs to hear he'll get home; Jack doesn't promise that anymore.
+- **Turn:** -/+ (he makes the kid laugh instead)
 
 ## SCENE 12 — RED WAX
 @location: loc-dry-warehouse
@@ -164,5 +164,5 @@ Find Midnight. Fifteen cards; every STC beat owns one scene. A card with no turn
 @beats: final_image
 @storyline: A
 
-- **Conflict:** Jack wants her to answer for the harm; she wants him to ask why she came back.
+- **Conflict:** Jack wants her to answer for the harm; she wants to know why he bothers, and why he won't ask why she came back.
 - **Turn:** -/+ (she drops a seed; he keeps it)

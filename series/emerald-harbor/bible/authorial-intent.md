@@ -16,7 +16,7 @@ This file outranks any model’s “helpful” modernization. If a draft conflic
 ## Heroic throughline
 - Reject nihilistic “everyone is equally corrupt” noir.
 - The detective is a **good man under pressure** — flawed, lonely, stubborn — not an antihero who sneers at virtue.
-- He is trying to do what little good in the world he can: something like the superhero of a noir world, never the morally gray, typical noir detective. Think of Columbo's decency and persistence, not his mannerisms.
+- He is jaded and guarded, with a thick shell grown from everything that has happened to him. He didn't give up. He strikes back at a relentless world by getting justice in the little ways he can, and he wants to be the one good light in it. Something like the superhero of a noir world: never the morally gray, typical noir detective, and never a goody two-shoes either.
 - Cases resolve with moral clarity even when institutions are rotten.
 - Strong, competent masculinity in the lead is allowed and desired. Do not “fix” him into embarrassment comedy or perpetual apology.
 

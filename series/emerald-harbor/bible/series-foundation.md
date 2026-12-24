@@ -7,8 +7,9 @@ locked: true
 ## Audience promise
 I follow a stubbornly decent private investigator through dangerous cases in a city worth saving.
 Each case offers a human mystery, the pleasure of watching capable people work, and a meaningful
-outcome. Jack is a cynical idealist: suspicious of institutions, committed to people. He does
-what little good he can, and he keeps at it. He is never morally gray or bitter. He can be
+outcome. Jack is a cynical idealist: suspicious of institutions, committed to people. He is
+jaded and guarded, and he strikes back by getting justice where he can. He is never morally gray and
+never a goody two-shoes. He can be
 wrong about evidence or methods without being wrong to care.
 
 ## Case engine

@@ -193,7 +193,7 @@ SILENCE: 1200
 
 SFX: shutter fitting ticks; soft scrape behind glass.
 
-NARRATION: The Mist has come up the street and taken the sound out of it. There's a mannequin in the shop window, nearer the glass than I remember, with its head on one side like it wants to know what I'll do. I told some men once that I'd get them home. I was good at telling them. I think about a bicycle. Then I turn my collar up and go back to work.
+NARRATION: The Mist has come up the street and taken the sound out of it. There's a mannequin in the shop window, nearer the glass than I remember, with its head on one side like it wants to know what I'll do. I told some men once that I'd get them home. I was good at telling them. Since then I don't tell anybody anything. But somebody in this town took a kid because he was cheap to take, and they're counting on nobody minding. I mind. I turn my collar up and go back to work.
 
 ## SCENE 6 — OFFICE, DOUBLE HUNT TERMS
 @location: loc-jack-office
@@ -277,10 +277,6 @@ JACK: Eight hours' sleep.
 
 MARIKO: Liar.
 
-JACK: Everybody home by midnight. Will that do?
-
-MARIKO: Yes. I'm afraid that one was true.
-
 SFX: footsteps slow. One pair steps wide, and comes back.
 
 NARRATION: There's a weed coming up through a crack in the pavement. Yellow, about the size of a button. I've watched this woman walk through a crowd like it was wheat. She goes around the weed.
@@ -299,7 +295,7 @@ JACK: In the way of what?
 
 MARIKO: Keep up. It's wet out here.
 
-NARRATION: She walks ahead. I've met thieves with more shame, and I've never wanted so badly to be wrong about somebody.
+NARRATION: She walks ahead. I've met thieves with more shame. I'd like to be wrong about her, and I know what that's usually worth.
 
 ## SCENE 8 — LOUNGE AGAIN, THREE SEEDS
 @location: loc-broker-lounge
@@ -411,11 +407,11 @@ SILENCE: 700
 
 NARRATION: He says it like a man reading out a timetable. All night I've been hunting a woman. That job's over. There's a kid at the bottom of it.
 
-JACK: How bad are you hurt?
+JACK: Can you walk?
 
-REN: I can walk. I don't know about the bicycle.
+REN: I think so.
 
-JACK: We'll get the bicycle.
+JACK: Think harder.
 
 REN: Is she coming? Midnight?
 
@@ -467,9 +463,9 @@ REN: Miss? Please.
 
 MARIKO: Don't look at me, darling. I'm not the one you want. I never have been.
 
-JACK: Stay anyway. You're better than you let on.
+JACK: Go on, then. I've been left by better.
 
-MARIKO: I'm exactly what I keep telling you I am. Do try to listen.
+MARIKO: I doubt that very much.
 
 SFX: heels leaving, quicker than before. No stop this time. The warehouse door. Rain.
 
@@ -507,7 +503,7 @@ SILENCE: 1000
 
 REN: Would you tell my mother it was the bicycle? That I came off it? She worries about the bicycle.
 
-NARRATION: I've had boys ask me that kind of thing before, in the mud, in the dark. I said I'd get them home. Every one of them believed me. I open my mouth to say it again, and I can't.
+NARRATION: I've had boys ask me that kind of thing before, in the mud, in the dark. I said I'd get them home. Every one of them believed me. I don't say it anymore. But a man who's talking isn't counting the minutes, so I keep him talking.
 
 JACK: What's she like, your mother?
 
@@ -517,13 +513,13 @@ JACK: Tell me about loud.
 
 REN: You can hear her from the tram. She sings when she does the washing, and she doesn't know the words to anything. The neighbors bang on the wall, and she thinks they're keeping time.
 
-JACK: I'd like to hear that.
+JACK: Sounds terrible.
 
-REN: You'd have to come on a Sunday.
+REN: You could come and hear it. Sundays.
 
-JACK: Sunday, then.
+JACK: I don't do Sundays.
 
-NARRATION: And there it is. I went and promised.
+NARRATION: He laughs, and it hurts him, and he does it anyway. I look at the wall for a while.
 
 ## SCENE 12 — RED WAX
 @location: loc-dry-warehouse
@@ -567,7 +563,7 @@ NARRATION: So I've found Midnight. I found her in my own office, at nine o'clock
 
 REN: Did you find her, Mister Rainer?
 
-JACK: Yes. Don't you worry about it.
+JACK: Yes. Much good it did us.
 
 SFX: far off, a harbor clock begins to strike.
 
@@ -645,7 +641,7 @@ REEVES: Take it off her! Take it--
 
 SFX: boots; a crate goes over; a hard punch; a man goes down.
 
-JACK: Stay down. Please. It's been a long night for everybody.
+JACK: Stay down. I've been saving that one.
 
 MARIKO: You three. Is anybody paying you for him now? There's no page. That makes it plain murder, and I don't think Mister Reeves has a form for that.
 
@@ -661,13 +657,13 @@ SFX: keys thrown on concrete; a lock; a chain falls.
 
 REN: Is that it? Is that me done?
 
-JACK: That's you done. Go home to your mother. I'll see you Sunday.
+JACK: That's you done. Go home. And find some other kind of work.
 
 REN: They gave me this, in case I lived. It's a place that pays off your page for you. All you do is sign theirs. I don't think I want it.
 
 SFX: a paper flyer, folded away.
 
-JACK: I'll hold on to it. Outside, son. Get some air. I need a word with the lady.
+JACK: I'll hold on to it. Wait outside. I need a word with the lady.
 
 SFX: uneven young footsteps, going; rain.
 
@@ -743,13 +739,17 @@ MARIKO: Not tonight.
 
 JACK: No. But you are.
 
-MARIKO: There's a bicycle in your hall.
+MARIKO: Nobody paid you for the boy.
 
-JACK: It was behind the dry-stacks. It needs a wheel. I've got till Sunday.
+JACK: Nobody ever does.
 
-MARIKO: Nobody's paying you for that.
+MARIKO: Then why do it?
 
-JACK: No.
+JACK: This town leans on people until they fold. I like to lean back.
+
+MARIKO: Does it help?
+
+JACK: Not so you'd notice.
 
 SILENCE: 600
 

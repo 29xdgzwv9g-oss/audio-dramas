@@ -29,7 +29,7 @@ The lounge. The Broker sells Jack three things: how Midnight walks, that she rui
 Ren Hale is missing. Jack mentions a city stamp on the letter, and Mariko corrects him: red wax, nothing pressed in it. She calls the boy weather. Jack underlines his name. *Plant:* wax.
 
 ### Debate
-Jack almost gives the money back. The Mist takes the sound out of the street; a mannequin is nearer than he remembers. **Not a clue.** He thinks about the boy's bicycle and goes back to work.
+Jack almost gives the money back. The Mist takes the sound out of the street; a mannequin is nearer than he remembers. **Not a clue.** Somebody took a kid because he was cheap to take. Jack minds, and goes back to work.
 
 ## Act Two A
 
@@ -53,7 +53,7 @@ Ren, alive, chained. Reeves isn't a kidnapper, he's a collector, and he has the 
 Mariko walks in as the client. Reeves lets slip that the book sails from Pier Nine at twelve, and that without a page there is no claim. She says she didn't pay for the boy, and leaves. *On a second listen:* she had just heard how to free him. **Heard:** her heels, fast, no stop.
 
 ### All Is Lost
-Six calls, no answer. Ren asks Jack to tell his mother it was the bicycle. Jack can't say he'll get him home. He says he'll come on Sunday.
+Six calls, no answer. Ren asks Jack to tell his mother it was the bicycle. Jack doesn't make that promise anymore. He keeps the kid talking, and won't come on Sundays.
 
 ### Dark Night of the Soul
 Ten to twelve. Jack asks about the letter, and Ren gives him the wax. Jack has found Midnight, and she's gone. The clock starts to strike.
@@ -67,7 +67,7 @@ Twelve. The boat horn goes. Jack stands in front of the kid. The door opens: Mar
 She burns the page. Jack puts Reeves down. She asks the crew who is paying them now, and they leave. Ren goes free and hands over the flyer. Jack lays out the wax, the walk and the seeds. He asks why she picked him; she says he was cheap and that it was only about the noise. She says what she wants in one sentence, and that she had time for one page. Jack assumes hers is still in the book. She lets him. He asks whose blood it is, and it matters. **Played in scene.**
 
 ### Final Image
-The guard will live and lose the use of a hand. Jack tells her she'll answer for the tower. Ren's bicycle is in his hall, waiting for a wheel, and nobody is paying him for it. She tells him to buy a shoe. One sunflower seed on the floor by her chair. He never once saw her eat one.
+The guard will live and lose the use of a hand. Jack tells her she'll answer for the tower. She asks why he bothers when nobody pays him. "This town leans on people until they fold. I like to lean back." She tells him to buy a shoe. One sunflower seed on the floor by her chair. He never once saw her eat one.
 
 ## Audio pass notes
 - **Signature Foley:** four steps and a stop; the seed rattle; pencil; lighter and burning paper; one seed on wood.

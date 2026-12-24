@@ -55,7 +55,7 @@ The owners and the guard were in her way. Ren was not, and she turns the whole n
 - **Hero:** Jack Rainer
 - **Goal:** Find Midnight; then get Ren Hale home before twelve
 - **Obstacle:** His client is using him; Reeves holds Ren and has the page to prove it
-- **Stakes:** Ren's life; Jack's promise that people get home
+- **Stakes:** Ren's life; whether Jack still lets himself care if people get home
 
 ### B storyline
 - **Hero:** Mariko (as client / as Midnight unseen)
@@ -67,10 +67,10 @@ The owners and the guard were in her way. Ren was not, and she turns the whole n
 **Desire and deception without nihilism.** She says everybody is a price. Jack says not in this office. The night proves him right, and it costs her.
 
 ## Lead flaw under pressure
-Jack’s distance-as-mercy: he almost walks when the trail smells wrong. He can't bring himself to promise Ren he'll get home, and then he promises to come on Sunday.
+Jack’s distance-as-mercy: he almost walks when the trail smells wrong. He won't promise Ren he'll get home, and he won't come on Sundays.
 
 ## What Jack is
-A good man doing what little good he can. He goes back for the bicycle. He is civil to people who don't deserve it, and he doesn't give up on Mariko or let her off.
+Jaded, guarded, and not beaten. He strikes back at a town that leans on people. He gets the kid out and won't take thanks for it. He doesn't let Mariko off.
 
 ## Cell (unchanged)
 | Axis | Value |
