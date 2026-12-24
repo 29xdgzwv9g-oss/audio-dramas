@@ -511,9 +511,9 @@ def test_series_foundation_reaches_writing_pack(repo):
     assert next(s.body for s in pack.sections if s.name == 'Series Foundation') == text
 
 
-def test_bearer_rules_reach_writing_pack(repo):
+def test_debt_book_reaches_writing_pack(repo):
     _make_episode(repo, 'S01E01')
-    text = '# Bearer rules\nOwnership privacy does not prevent physical tracking.\n'
-    (repo.bible_dir / 'bearer-certificates.md').write_text(text)
+    text = '# The debt book\nNo page, no claim.\n'
+    (repo.bible_dir / 'debt-book.md').write_text(text)
     pack = build_pack(repo, 'S01E01', 'premise')
-    assert next(s.body for s in pack.sections if s.name == 'Bearer Certificates') == text
+    assert next(s.body for s in pack.sections if s.name == 'Debt Book') == text

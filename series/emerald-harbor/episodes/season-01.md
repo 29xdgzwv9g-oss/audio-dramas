@@ -6,7 +6,7 @@
 
 | Episode | Title | Stage | Arc Beats |
 | --- | --- | --- | --- |
-| S01E01 | Find Midnight | slotted |   |
+| S01E01 | Find Midnight | drafted |   |
 
 ## Season Arc Beats
 
@@ -20,12 +20,12 @@
 | break_into_2 | Jack commits to building the longer case; Mariko commits to keeping him free to do it. | 4 | planned |   |
 | b_story | The partnership itself: help with terms attached. | 4 | planned |   |
 | fun_and_games | The procedural middle; Jack's method against the apparatus's reach. | 6 | planned |   |
-| midpoint | Hinge: the route to Jack's evidence threatens Mariko's route to the certificate. | 5 | planned |   |
+| midpoint | Hinge: Jack needs the debt book whole as evidence; Mariko needs one page torn out. He learns the page is not hers. | 5 | planned |   |
 | bad_guys_close_in | Gratitude converted to obedience closes around someone Jack helped. | 9 | planned |   |
 | all_is_lost | Jack's distance-as-mercy costs a client badly. | 10 | planned |   |
 | dark_night_of_the_soul | Jack alone with what the distance bought. | 11 | planned |   |
-| break_into_3 | Costly mutual reliance, chosen rather than conceded. | 12 | planned |   |
-| finale | The season operation is concretely stopped; the larger power survives. | 13 | planned |   |
+| break_into_3 | Costly mutual reliance, chosen rather than conceded: Mariko shows Jack the lot in the tower's shadow and tells him about her sister. | 12 | planned |   |
+| finale | The season operation is concretely stopped with the book whole; Mariko leaves her sister's page in it. The larger power survives. | 13 | planned |   |
 | final_image | Jack takes one further connection the finished case does not require. | 13 | planned |   |
 
 Arc density: 0 / 3 (arc episodes / budget).

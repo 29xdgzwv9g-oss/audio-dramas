@@ -43,9 +43,9 @@ section and no head-hopping.
 
 I begin their relationship with a deceptive commission. Mariko hires Jack to find or protect a
 woman called Midnight, concealing that Midnight is her own professional persona. She intends his
-visible investigation to distract watchers and flush out a courier carrying her target certificate.
-A real captive endangered by her scheme gives Jack a rescue to pursue. Mariko forfeits her chance
-at the prize to help save that person. Jack uncovers the connection by the end of episode one through
+loud questions to frighten the owners of the debt book into moving it, so that she can reach it.
+A real captive endangered by her scheme gives Jack a rescue to pursue. She has time to tear out one
+page. She takes the captive's, not the one she came for, and that frees him. Jack uncovers the connection by the end of episode one through
 fair evidence, not an unexplained intuition or a copied-voice trick. The reveal answers the opening
 mystery; the cost and deception create the next question: why work together again?
 
@@ -59,23 +59,21 @@ closure does not erase trust, resentment, favors or consequences. Jack need not 
 to accept helpful technology or attachments beyond duty. Mariko remains glamorous and dangerous;
 her growth is choosing freely offered closeness over manufactured dependence.
 
-I give Mariko a moral center: she can deceive, exploit an adversary's vanity and make hard bargains,
-but does not casually sacrifice innocents or sell another person's intimate life for convenience.
-If fear drives her across a line, the story recognizes the harm and requires consequences and repair;
-Jack's attraction does not excuse it. She can enjoy beauty, wit and desire without every gesture
+I let Mariko look selfish and do real harm. She deceives, ruins people and has let people die for what
+she wants. She does not hurt people for pleasure or sell another person's intimate life for
+convenience. What she wants is small and is for somebody else: her dead sister. The story recognizes
+the harm and requires consequences and repair. Neither Jack's attraction nor her grief excuses it.
+She softens toward Jack by degrees, and each step costs her. She can enjoy beauty, wit and desire without every gesture
 being a trap. Their competence and pleasure together matter as much as their wounds.
 
-## Bearer certificates — purchased privacy
-I use `bearer-certificates.md` as the mechanical authority. Bearer instruments hold transferable
-wealth and registered assets without automatically naming their human holder. The original conveys
-control; the ledger follows instruments and assets. This buys privacy from routine personal-account
-and ownership searches, not invisibility from cameras, witnesses, telemetry or physical investigation.
-Repeated use creates patterns. Brokers and discreet services make privacy expensive.
+## The debt book
+I use `debt-book.md` as the authority. One old paper book has a page for everyone in the Harbor held
+by debt. Whoever holds the page holds the person; no page, no claim. A listener must be able to follow
+it from one spoken sentence.
 
-Mariko pursues a particularly valuable instrument worth a secure home, independent transport and
-years without dangerous commissions. It cannot erase records or supply immunity. Money can give her
-a real exit without curing fear of intimacy. Exact balance, holder and transaction-specific details
-remain to be chosen; no acquisition of the target in season one.
+Mariko wants one page out of it. Jack and the audience take it for her own. It is her sister's, and the
+truth comes out late in season one. She does not get the page in season one. The Jubilee is a
+legend behind it, a night when the book is shut and everyone goes home. No story ends with that.
 
 ## Season and production shape
 I replace the pilot with Mariko’s deceptive commission and park The Singer’s Consent for possible

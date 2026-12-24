@@ -6,12 +6,12 @@ role: guest
 status: active
 performer: ai
 concept: >
-  Freelance repossession crew lead holding Ren to pressure Midnight into surfacing. Episode
-  pressure, not the season recovery-corp antagonist. Thin guest only.
-flaw: "Treats people as leverage instruments and calls it professionalism."
-want: "Force Midnight to trade information or surface before the clock ends."
+  Debt collector for the people who own the book. Holds Ren to make Midnight come in, because she is
+  after the book. Episode pressure, not the season recovery-corp antagonist. Thin guest only.
+flaw: "Treats people as paperwork and calls it order."
+want: "Bring in Midnight by twelve."
 need: "None this episode — he is obstacle, not arc."
-broken_compass: "A runner is inventory until the client pays."
+broken_compass: "If there is a page, it is allowed."
 relationships:
   guest-ren-hale: "Captive leverage."
   char-002-mariko: "Hunting Midnight; does not know Mariko is the mask."

@@ -1,8 +1,8 @@
 # Series Bible Index — Emerald Harbor
 
 ## Core
-- [Bearer certificates](bearer-certificates.md) — value, ownership, privacy and tracking limits
-- [Series foundation](series-foundation.md) — current case, viewpoint and certificate decisions
+- [The debt book](debt-book.md) — the page Mariko wants, how the book works, the Jubilee
+- [Series foundation](series-foundation.md) — current case, viewpoint and debt-book decisions
 - [Authorial intent](authorial-intent.md) — taste and moral throughline
 - [Character arc principles](character-arc-principles.md) — wound, season facet and episode want
 - [x] city-snapshot.md (draft — 1-page ep01 teach; points to worksheet)
@@ -21,7 +21,7 @@
 ## Characters
 - [x] characters/00-character-roster.md
 - [x] characters/character-001-jack-rainer.md — full card; W/N/L **locked**
-- [x] characters/character-002-mariko.md — full card; W/N/L + agenda **locked**
+- [x] characters/character-002-mariko.md — full card; need/lie **locked**, motive and agenda per creator direction 2026-12-23
 
 Note: **Full cards for consistency**; episode packets stay thin excerpts (`framework/workflow/bible-and-packets.md`).
 

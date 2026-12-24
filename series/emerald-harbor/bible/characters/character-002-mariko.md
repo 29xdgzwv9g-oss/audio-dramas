@@ -37,12 +37,37 @@ Rename note: Claude keepers used Miyuki / Nao; canon public mononym is **Mariko*
 ## Core W/N/L
 - **Concept:** Femme fatale seat — glamorous, feminine, dangerous, brilliant. Identity architect / information power. Constructs lives (histories, faces, voices), not mere data dumps.
 - **Public role / cover:** Information broker and identity architect. Clients buy Midnight’s results; few meet Mariko in meatspace. No corporate loyalty badge.
-- **Private wound (LOCKED):** She once made a private declaration of love (intimate recording / unguarded self); later she heard that voice — or a persona forged from it — selling fake devotion to strangers. Identity-commodification horror; not platform-lecture, not VTuber-core.
+- **Private wound (creator direction, 2026-12-23):** Her sister is dead, and there was one small thing her sister wanted. Mariko feels bound to finish it. See **The garden** below.
+- **Older wound (LOCKED, kept; now second):** She once made a private declaration of love (intimate recording / unguarded self); later she heard that voice — or a persona forged from it — selling fake devotion to strangers. This is why she tells nobody about the garden. Not platform-lecture, not VTuber-core.
 - **Need (LOCKED):** To ask someone to stay without forging a dependency — no leverage, debt, trap, or manufactured reason they cannot leave.
-- **Want / agenda prize (LOCKED):** A physical bearer certificate she believes offers substantial independence and control. It holds substantial transferable wealth and permits bearer asset ownership; see `../bearer-certificates.md`. (Weekly case wants still ride on case files; this is her longer prize.)
+- **Want / agenda prize (creator direction, 2026-12-23):** One page out of the debt book; see `../debt-book.md`. She lets everyone think it is her own page. It is her sister's. (Weekly case wants still ride on case files; this is her longer prize.)
 - **Strength:** Social engineering, systems fluency, calm under masks, strategic femininity, reading rooms two moves ahead.
 - **Flaw:** Cannot stop performing; intimacy feels like exposure; will choose control over honesty when scared.
 - **Lie she believes (LOCKED):** Every intimate truth becomes a weapon once another person possesses it.
+
+## The garden (author-side secret; not on-mic in episode one)
+**From the creator:** she should appear selfish and only out for herself, then soften toward Jack. Her
+tragedy is about somebody else, a dead sister who wanted something small. She is willing to kill and
+destroy people to finish it. What stands out is how minor the goal is beside the damage she does.
+
+**Proposed details, open to change:**
+- Her younger sister wanted sunflowers on one small lot by the old docks. She signed a page in the debt
+  book to get the lot, and she died owing. (Given name still open. Never give the family name.)
+- The page still holds the lot. While it stays in the book, nobody can plant there.
+- A tower keeps the lot in shadow, and sunflowers need sun. So Mariko is ruining the tower's owners, one
+  by one, until somebody has to pull it down. She has never told anyone what the tower is for.
+- Her sister asked her for help once. Mariko was busy becoming Midnight and told her to ask later.
+- She carries the seeds in a paper packet in her coat pocket. She lays them in a row when she thinks.
+  They rattle. That is the sound of her secret, and it is there from her first scene.
+
+**The harm is real.** Three owners ruined by episode one, one of them dead. A guard crippled at the
+pier. A nineteen-year-old left on a chain because she had a use for the time. Some of the people in
+the tower only work there. The story never lets the garden excuse this. Love explains her; it does not
+clear her. Each time she softens it costs her something she can't get back, and she owes repair to
+living people, not only to the dead.
+
+**How it turns:** in the pilot she can take one page and takes a living boy's in place of her sister's. That
+is the first crack. She passes it off as nothing, and Jack doesn't learn what it cost until later.
 
 ## Physical
 - **Age band:** Late twenties to early thirties.
@@ -88,7 +113,8 @@ Rename note: Claude keepers used Miyuki / Nao; canon public mononym is **Mariko*
 
 ## Personality (keepers)
 - Highly intelligent / perceptive; identifies leverage fast.
-- Strategic and pragmatic toward her agenda; makes hard bargains; does not casually sacrifice innocents. Harmful manipulation carries consequences and requires repair.
+- Strategic and ruthless toward her agenda; will ruin people for it, and has let people die for it. She tells herself they were rich, careless or in the way. The show knows better: harm carries consequences and requires repair.
+- Plays the selfish woman in front of everyone, because selfish people don't get asked why.
 - Independent and control-focused; fiercely protects autonomy.
 - Uses femininity as multifaceted tool: charm, aesthetic, intuition, curated vulnerability — conscious competence, not weakness.
 - Guarded / secretive; trust earned slowly if ever.
@@ -100,7 +126,7 @@ Rename note: Claude keepers used Miyuki / Nao; canon public mononym is **Mariko*
 | --- | --- | --- |
 | Jack Rainer | Strategy + chemistry + threat of real attachment; mutual exploitation with grudging respect | Makes him need tech; makes her risk being seen without a forged bind; tests Need vs Lie |
 | Underworld clients | Transactional via Midnight | Demand results; threaten exposure if deals sour |
-| Corps / Verified power (unnamed until locked) | Adversaries / prey relative to bearer-certificate agenda | Hunt, buy, or revoke identities; embody what she wants to escape |
+| Corps / Verified power (unnamed until locked) | Adversaries / prey: the tower's owners, the book's owners | Hunt, buy, or revoke identities; stand in the way of the page and the lot |
 | Compartmentalized contacts | Useful, disposable | Pull her into other people’s wars |
 
 ## Investigation function
@@ -119,8 +145,8 @@ Rename note: Claude keepers used Miyuki / Nao; canon public mononym is **Mariko*
 
 ## Arc compact
 - **Season start:** Mononym + Midnight mask; surname sealed; forged-dependency method default; agenda humming under weekly help.
-- **Reveal policy:** Katsura drip is a mid/late-season (or later) landmine — never ep01 monologue. Midnight vs Mariko gap also drips. Bearer-certificate hunt crumbs ≤ season budget.
-- **Season end:** TBD.
+- **Reveal policy:** Katsura drip is a mid/late-season (or later) landmine — never ep01 monologue. Midnight vs Mariko gap also drips. The garden: seeds in ep01, "the page isn't hers" at the hinge (~ep05), the lot and the sister in ep12. Hunt crumbs ≤ season budget.
+- **Season end (proposed):** She has the page within reach again and leaves it in the book, because Jack needs the book whole to free other people. She has not given up the garden.
 - **Episodes that move her:** TBD (moments she almost asks Jack to stay cleanly; moments the wound voice returns; agenda collisions with a case).
 - **Lie upgrade history:** None yet — use locked Lie until Showrunner files an upgrade.
 
@@ -128,7 +154,7 @@ Rename note: Claude keepers used Miyuki / Nao; canon public mononym is **Mariko*
 - **Hard locks:**
   - Public mononym Mariko; Katsura secret until reveal note.
   - Midnight = glam **feminine** noir mask — not androgynous.
-  - Wound / Need / Lie / Agenda as above.
+  - Need / Lie / stolen-voice wound as above. Motive and agenda follow the creator's direction of 2026-12-23.
   - Dual private meanings: long-distance child + truth child (author-side only; never lecture on-mic).
   - Femme fatale seat with interiority; forged-dependency method.
   - Identity architect (builds/erases selves), not VTuber-industry protagonist.
@@ -146,7 +172,7 @@ Rename note: Claude keepers used Miyuki / Nao; canon public mononym is **Mariko*
 ## Open questions (forbidden to invent in drafts)
 - The fair clues by which Jack uncovers her Midnight persona in episode one, and the actions she conceals afterward.
 - When anyone learns Katsura.
-- The target certificate’s current holder, exact balance and issuer name; general rules are locked in `../bearer-certificates.md`.
+- Who owns the debt book. Her sister's given name, how she died, and which tower it is. General rules are in `../debt-book.md`.
 - Whether the stolen love-voice was a literal recording, a forged persona, or both.
 - Origin story beats (family / flight / Stacks years) — texture available from keepers, not locked chronology.
 - Full contact web and safehouse address — add when used.
@@ -158,7 +184,8 @@ Midnight is her professional persona; the identity reveal resolves in the pilot.
 first-person viewpoint deferred, without a debut date. Under Jack-only narration I reveal her actions
 through evidence available to him, not omniscient cutaways. Her surname remains separately gated.
 
-I give her a moral center beneath her methods: she does not casually trade innocent lives or sell
-another person’s intimate life for convenience. When she causes harm, allure does not erase its
-consequences. Beauty, flirtation and pleasure need not always be manipulation. She seeks the physical
-certificate for independence and control, but possession would not make genuine trust unnecessary.
+She looks selfish, and she does real damage: she ruins people and has let people die. Under that is a
+promise to somebody she loved. She does not hurt people for pleasure or sell another person’s intimate
+life for convenience. When she causes harm, neither allure nor grief erases its consequences. Beauty,
+flirtation and pleasure need not always be manipulation. She wants one page out of the debt book, and
+the goal behind it is small. Finishing it would not bring her sister back or make trust unnecessary.

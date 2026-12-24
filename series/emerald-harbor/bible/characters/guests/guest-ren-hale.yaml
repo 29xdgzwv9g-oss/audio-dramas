@@ -6,14 +6,15 @@ role: guest
 status: active
 performer: ai
 concept: >
-  Young Harbor runner (off-ledger go-between) who moved a sealed package for Midnight and saw
-  enough of the courier’s pattern to become leverage. Episode guest only — not a series regular.
+  Nineteen-year-old bicycle runner who carried an empty letter to Pier Nine for Midnight, so she could
+  see which door opened for it. He signed a page in the debt book for his mother's hospital bed.
+  Episode guest only — not a series regular.
 flaw: "Trusted the wrong job because the money was clean and the client was careful."
-want: "Get out alive and stay off the next ledger."
+want: "Get home to his mother without frightening her."
 need: "Someone who treats him as a person, not a bag."
 broken_compass: "Keep quiet and the city forgets you — until it doesn’t."
 relationships:
-  char-002-mariko: "Did Midnight a real favor; she owes him protection she can’t explain to Jack."
+  char-002-mariko: "Carried a letter for Midnight. She knew where he was held and left him there, then gave up the page she wanted for his."
   char-001-jack-rainer: "The PI who makes Ren the case instead of the bait."
 speech:
   diction: "Street Harbor, short and careful. Not pulp tough-guy pastiche."

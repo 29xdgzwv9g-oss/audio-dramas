@@ -20,7 +20,7 @@ Series regular. Full bible card for AI consistency. Episode packets use thin exc
 - **Public role / cover:** Discredited-but-still-working PI; the man you hire when the Verified world won’t help. Office in the city’s margins (Stacks-adjacent; exact address per episode).
 - **Private wound (LOCKED):** He promised men under his care they would live; some died believing him.
 - **Need (LOCKED):** To allow attachments that are not only duty, protection, or a wrong to fix.
-- **Want:** Solve the case in front of him; slowly assemble the longer case against whoever weaponizes identity. (Season prize TBD on season compact — Jack has no separate “agenda prize” like Mariko’s certificate.)
+- **Want:** Solve the case in front of him; slowly assemble the longer case against whoever weaponizes identity. (Season prize TBD on season compact — Jack has no separate “agenda prize” like Mariko’s page in the debt book.)
 - **Strength:** Observation, physical courage, moral stubbornness, ear for lies, reading people in meatspace without Spectrum overlays.
 - **Flaw:** Isolation; self-medication (whiskey / smokes); refuses help until late; tech blind spots that force dependence he resents.
 - **Lie he believes (LOCKED):** Anyone he lets close will eventually pay for it — so distance is mercy.

@@ -122,7 +122,7 @@ Before drafting a scene, confirm:
 - [ ] The crime or intrigue remains an intelligible A-plot
 - [ ] Jack stays heroic (flawed ≠ nihilist); analog kit intact
 - [ ] Midnight stays glam feminine; no androgyny rewrite
-- [ ] Katsura / bearer-certificate / war-wound details not invented past cards
+- [ ] Katsura / debt-book / garden / war-wound details not invented past cards
 - [ ] New districts/factions get index rows when first used — not silent invention later treated as ancient canon
 
 ## 15. War memory (Jack’s generation)
@@ -153,12 +153,14 @@ Prefer Fallout-mannequin unease over mythos dumps. One uncanny beat well placed 
 
 
 ## Foundation update
-I use `series-foundation.md` for case scope, viewpoint and certificate policy. I allow murder,
+I use `series-foundation.md` for case scope, viewpoint and debt-book policy. I allow murder,
 disappearance, blackmail, fraud, sabotage, protection and espionage as well as identity crime.
 I show useful technology in ordinary life; abuse comes from particular choices and incentives.
 Jack can misjudge a beneficial system. No episode needs to prove that all technology is dangerous.
 
 ## Purchased privacy
-I use `bearer-certificates.md`: physical instruments hold wealth and assets without naming their
-human holders. Wealthy clients buy privacy; poorer residents cannot routinely afford equivalent
-services. Instruments leave transaction patterns and vehicles remain physically trackable.
+Wealthy people pay brokers to keep their names off cars and buildings; poorer residents can't. A car
+with no owner on record can still be seen, followed and written down in a notebook.
+
+## The debt book
+I use `debt-book.md`: one old paper book has a page for everyone in the Harbor held by debt.

@@ -4,15 +4,15 @@ season: 1
 episode: 1
 title: Find Midnight
 stage: drafted
-logline: 'Mariko hires Jack to find a missing woman named Midnight; the trail is bait to flush a bearer-certificate
-  courier, and when Jack finds captive Ren Hale he forces a choice between fortune and a life — while
-  learning his client is Midnight.
+logline: 'Mariko hires Jack to find a missing woman named Midnight so that his loud questions will scare
+  the debt book out of hiding; with time to tear out only one page, she takes captive Ren Hale''s instead
+  of the one she came for, and Jack learns his client is Midnight.
 
   '
 standalone: false
 arc_beats: []
 threads:
-- thr-bearer-certificate
+- thr-debt-book
 - thr-mariko-private-agenda
 cell:
   story_engine: escalating_lie
@@ -37,8 +37,8 @@ cast:
 - character_id: guest-cole-reeves
   speaking: true
   performer: ai
-- character_id: guest-courier
-  speaking: false
+- character_id: guest-broker
+  speaking: true
   performer: ai
 locations:
 - loc-jack-office
@@ -50,60 +50,60 @@ storylines:
 - letter: A
   dna:
     hero: Jack Rainer
-    goal: Find Midnight as hired; then save Ren Hale before the clock runs out.
-    obstacle: The client built the trail to manipulate him; Reeves holds Ren; privacy can be bought.
-    stakes: Ren's life; responsibility for the heat Jack brought; whether distance stays mercy.
+    goal: Find Midnight as hired; then get Ren Hale home before twelve.
+    obstacle: His client is using his noise; Reeves holds Ren and has the page that says he may.
+    stakes: Ren's life; Jack's promise that people get home; whether distance stays mercy.
   cast:
   - char-001-jack-rainer
   - char-002-mariko
   - guest-ren-hale
   - guest-cole-reeves
+  - guest-broker
   beats:
-    opening_image: Rain boulevard; a quiet untracked car; Jack pencils what Spectrum won't.
-    theme_stated: Mariko hires him to treat a missing person as a person; he writes Midnight under the
-      cash.
-    set_up: Street and broker-lounge hunt; Harbor texture; witness seed of Midnight's manner; Mariko too
-      precise.
-    catalyst: Ren Hale, tied to Midnight, is gone; Mariko steers back to Midnight-first.
-    debate: Jack almost walks; returns for Ren; optional Mist flavor not a clue.
-    break_into_2: Double hunt committed; he won't bury a captive for a client's story.
-    b_story: Buddy Love friction — attraction, competence, unanswered questions.
-    fun_and_games: Untracked car pays; token plant; witness hardens; Mariko steers him into visibility.
-    midpoint: Ren found alive on a clock; the commission was bait; rescue becomes the spine.
-    bad_guys_close_in: Same-hour pier and warehouse; Mariko leaves for the fortune; Jack stays with Ren.
-    all_is_lost: Can't buy Ren's life; client gone — every sign she chose the pier.
-    dark_night_of_the_soul: Ren confirms the knowledge-tell Mariko already 'corrected' as client.
-    break_into_3: Mariko arrives having burned the pier window; clues ready under fire.
-    finale: Rescue in scene; fair reveal she is Midnight; fortune lost; lie remains.
-    final_image: Cash still on desk; recovery-service crumb; she waits one unanswered beat, then leaves.
+    opening_image: A car with no owner and a box belted in like a child; Jack pencils the plate.
+    theme_stated: Mariko says everybody is a price; Jack says not in this office.
+    set_up: The Broker sells the walk, the three ruined tower owners, and the book everyone whispers about.
+    catalyst: Ren Hale is gone; Mariko calls him weather and corrects the wax.
+    debate: Jack almost gives the money back; he goes on because of a bicycle.
+    break_into_2: If it comes to one of them it's the boy; she warns him she would leave the boy.
+    b_story: She wants a place in the sun, and she walks around a weed.
+    fun_and_games: Three seeds in a row; Jack shouts and the book runs for the water; she knew where Ren was.
+    midpoint: Ren alive on a chain with a page that says it's allowed; the job becomes getting him home.
+    bad_guys_close_in: The book sails at twelve and Ren dies at twelve; Mariko says she didn't pay for him and goes.
+    all_is_lost: No answer from her; Jack can't promise Ren home, so he promises Sunday.
+    dark_night_of_the_soul: The wax tells Jack his client is Midnight; Ren tells the story of the bell.
+    break_into_3: Mariko comes back with one page, and Reeves reads Ren's name off it.
+    finale: She burns the page and the crew walks; Jack names her as Midnight; she says what she wants.
+    final_image: The guard will live, crippled; one sunflower seed left on the cash.
 - letter: B
   dna:
     hero: Mariko
-    goal: Flush the courier and take the fortune certificate without burning her alias until she must.
-    obstacle: Jack's conscience; same-hour choice; Ren's life as the cost of the scheme.
-    stakes: Independence money vs becoming someone who lets Ren die; the partnership after the lie.
+    goal: Scare the debt book into the open and tear out one page.
+    obstacle: One captive boy, the same hour, and a man who won't trade him.
+    stakes: Six years of work for one page against somebody living.
   cast:
   - char-002-mariko
   - char-001-jack-rainer
   - guest-ren-hale
   beats:
-    opening_image: She arrives as a client who already chose the lie.
-    catalyst: Ren's disappearance threatens the operation she won't explain.
-    break_into_2: She accepts Jack's captive-first rule with a smile that costs her.
-    midpoint: His finding Ren collapses her clean timeline.
-    bad_guys_close_in: She leaves for the pier window.
-    all_is_lost: Pier and warehouse demand two bodies; Jack believes she chose fortune.
-    break_into_3: She burns the pier window and opens the warehouse.
-    finale: Rescue; she does not deny she is Midnight.
-    final_image: Known as Midnight; unpaid cash on the desk; unanswered partnership question.
+    opening_image: The book goes by, belted in, and nobody knows what it is.
+    catalyst: The boy she used has been taken, and her hand goes to the seeds.
+    break_into_2: She sees a poor man refuse money for a stranger, and it stops her for a second.
+    midpoint: Her plan works, and it has a boy chained to it.
+    bad_guys_close_in: She hears where the book is and leaves the boy for it.
+    all_is_lost: Jack believes she chose the page.
+    break_into_3: She had time for one page and took his.
+    finale: She lets Jack think the page she lost was her own.
+    final_image: She leaves a seed and says nothing about it.
 runtime_target_minutes: 24
 approvals:
 - stage: premised
   by: Creator
   at: '2026-09-12T22:52:25+00:00'
-  note: ''
-notes: 'Premise and STC pilot beat sheet locked 2026-09-12 after Showrunner story pass (Mariko Act 2B
-  causality, early clue plants, cold_open harbor_texture, Final Image locked). Guests thin under bible/characters/guests/.
-  Singer package remains parked.
+  note: 'Covers the 2026-09-12 premise only. The 2026-12-23 rewrite awaits the creator''s approval.'
+notes: 'Premise, beats, scene cards and draft script rewritten 2026-12-23 at the creator''s request: the debt
+  book replaces the certificate, and Mariko''s motive is a small thing her dead sister wanted (never said
+  aloud in this episode). Awaiting creator approval. Guests thin under bible/characters/guests/. Singer
+  package remains parked.
 
   '

@@ -85,7 +85,8 @@ I keep Jack as the sole active first-person viewpoint, potentially for multiple 
 my second protagonist; her first-person sections are deferred with no debut date. Jack discovers Midnight is Mariko by the end of episode one. Secrets concern her actions; her surname remains separately protected.
 
 I preserve earned relationship changes between cases. Mariko's glamour and moral center coexist;
-coercion of innocents has consequences, and attraction does not excuse harm. The physical bearer
-certificate holds wealth and permits private bearer ownership as defined in `bearer-certificates.md`.
-I preserve physical tracking and transaction-pattern risks; wealth buys independence, not immunity.
-Earlier founding-issue privileges are superseded proposals. These decisions govern older examples throughout the bible.
+coercion of innocents has consequences, and neither attraction nor grief excuses harm.
+Mariko appears selfish and only out for herself, then softens toward Jack. What drives her is a small
+thing her dead sister wanted, and the contrast between that small goal and the destruction she causes
+is the point. On-mic she wants one page out of the debt book, as defined in `debt-book.md`. The bearer
+certificate plot is retired. These decisions govern older examples throughout the bible.

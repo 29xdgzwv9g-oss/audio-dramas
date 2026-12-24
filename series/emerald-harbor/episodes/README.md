@@ -4,17 +4,17 @@
 
 | Season | Episode | Title | Stage | Standalone | Story Engine | Pairing | Ending Type | Arc Beats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | S01E01 | Find Midnight | slotted | no |   |   |   |   |
+| 1 | S01E01 | Find Midnight | drafted | no | escalating_lie | char-001-jack-rainer, char-002-mariko | pyrrhic |   |
 
 ## By Stage
 
 | Stage | Count |
 | --- | --- |
-| slotted | 1 |
+| slotted | 0 |
 | premised | 0 |
 | beated | 0 |
 | outlined | 0 |
-| drafted | 0 |
+| drafted | 1 |
 | voiced | 0 |
 | logged | 0 |
 | locked | 0 |

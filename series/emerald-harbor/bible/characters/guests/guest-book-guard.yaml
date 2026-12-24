@@ -1,0 +1,31 @@
+schema_version: 1
+character_id: guest-book-guard
+name: "The Guard"
+aliases: ["GUARD"]
+role: guest
+status: active
+performer: ai
+concept: >
+  The man who carries the debt book in its box and guards it on the boat at Pier Nine. Never heard.
+  Mariko gets past him, and he goes into the water. He lives, and loses the use of a hand.
+flaw: ""
+want: "Keep the box shut until the boat sails."
+need: ""
+broken_compass: ""
+relationships: {}
+speech:
+  diction: "Minimal. Functional."
+  rhythm: "Sparse."
+  sentence_length: "Short."
+  verbal_tics: []
+  signature_phrases: []
+  never_says:
+    - "explaining the book to the audience"
+voice:
+  provider: "TBD"
+  voice_id: "TBD"
+  settings: {}
+  notes: "Not voiced in S01E01."
+
+first_appearance: S01E01
+notes: "Reported only. The harm done to him is real, and Jack makes Mariko hear about it."

@@ -11,7 +11,8 @@ performer: ai
 
 concept: >
   Information broker and forged-persona specialist who works the Harbor as Midnight. Glamorous,
-  dangerous, intelligent; her femininity is the instrument, not the apology.
+  dangerous, intelligent; her femininity is the instrument, not the apology. Appears selfish and only
+  out for herself, then softens toward Jack.
 flaw: "Treats intimacy as exposure; manages people with forged dependency."
 want: >
   Preserve Jack as an independent investigator she can still work with, even when binding him would
@@ -21,8 +22,8 @@ broken_compass: "Intimate truth is a weapon she is handing over."
 
 transformation_map:
   "1": >
-    Accepts a real setback to the certificate pursuit without abandoning the prize. Still
-    Mariko/Midnight; no acquisition in season one.
+    Leaves the page in the book when she could have taken it, without giving up the garden. Still
+    Mariko/Midnight; she does not get the page in season one.
 
 relationships:
   char-001-jack-rainer: >
@@ -56,7 +57,8 @@ first_appearance: S01E01
 notes: >
   Secret family name Katsura remains gated. Jack discovers Mariko works as Midnight by the end of episode one.
   She is the second protagonist; her first-person viewpoint is deferred with no debut date.
-  Her target bearer certificate holds substantial wealth and can own assets without a named human
-  beneficiary. Original possession authorizes control; ledgers track instruments. Cameras, telemetry,
-  witnesses and repeated use can still expose her. See bearer-certificates.md; no magical immunity.
-  She does not casually sacrifice innocents; harmful manipulation carries consequences.
+  She wants one page out of the debt book and lets everyone assume it is her own (see debt-book.md).
+  AUTHOR-SIDE SECRET: it is her dead sister's page, and it holds the small lot where her sister wanted to
+  grow sunflowers. She ruins people to finish it. Never state this on-mic before the season reveal; the
+  sunflower seeds rattling in her coat pocket are the only clue. The harm she does is real and carries
+  consequences; love explains it and does not excuse it.

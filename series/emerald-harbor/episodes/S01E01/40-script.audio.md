@@ -13,15 +13,15 @@ title: Find Midnight
 
 AMBIENCE: rain on asphalt, tram hum distant, neon buzz, light traffic.
 
-NARRATION: Rain finds every seam in the coat. Verified boulevard — Spectrum ads reading coats, not faces. A quiet car slides past that doesn't ping an ordinary owner lookup.
+NARRATION: Rain finds every seam in the coat. The signs on the boulevard read my collar, price me, and go back to selling to somebody else. Then a black car comes up the hill with no name on it.
 
 SFX: soft tire hiss on wet street; pencil scratch on paper.
 
-NARRATION: I clock the plate the old way. Pencil. Not the overlay. Then I let it go. Up the block a lounge door seals out the weather like a secret.
+NARRATION: Look up any car in the Harbor and you get an owner. Look up this one and you get a blank. Somebody paid a lot of money to be nobody. I write the plate down the old way, with a pencil.
 
 SILENCE: 800
 
-NARRATION: Harbor sells privacy by the mile. Tonight somebody bought a quiet car. I put the number away and keep walking.
+NARRATION: There's one thing on the back seat. A square box, about the size of a birthday cake, with the belt done up across it like it was somebody's child. The car goes by. I put the pencil away. It's none of my business. That's what I tell the rain.
 
 ## SCENE 2 — THE OFFICE, CLIENT
 @location: loc-jack-office
@@ -31,47 +31,51 @@ NARRATION: Harbor sells privacy by the mile. Tonight somebody bought a quiet car
 @beats: theme_stated
 @storyline: A
 
-AMBIENCE: rain on glass, muted street, chair creak.
+AMBIENCE: rain on glass, muted street, radiator knock.
 
-SFX: office door; soft heels on wood.
+SFX: heels on wood, slow. Four steps, then a stop. A chair. A small dry rattle, paper on paper, as a coat settles.
 
-NARRATION: She sits where clients sit. Cash first. Name second. That order tells you something.
+NARRATION: She puts the cash down before she gives me a name. That order tells you something. So does the coat, which cost more than my building. Something small and dry rattles in the pocket when she crosses her legs. I'm looking at the pocket. That's my story.
 
-MARIKO: I need someone who still believes a missing person is a person — not a file.
+JACK: What's in the coat?
 
-JACK: I look like a man who needs a better coat. Who's missing.
+MARIKO: Nothing you could smoke, Mister Rainer. Do you always start with the client's pockets?
 
-MARIKO: Midnight. Find her before the people looking for her do.
+JACK: They lie less. Who's missing?
 
-SFX: pencil; paper; cash set on desk.
+MARIKO: A woman called Midnight. She sells people new names. New faces, if they can afford one. Half the city is looking for her tonight, and I would like to be first.
 
-NARRATION: I write the cash. Under it I write Midnight. Then I ask the dangerous questions.
+JACK: Friend of yours?
 
-JACK: Last place seen. Friends who lie for her. Enemies who don't. What she was carrying that made her worth hunting.
+MARIKO: I don't keep friends. They're expensive, and they die on you. She's worth more to me alive. That's all you need.
 
-MARIKO: Start with the places that sell discretion. She used them. You'll hear her name before you see her face.
+JACK: That's a price. I asked what she is.
 
-JACK: Discretion shops keep lists. They also keep knives for people who ask wrong. You want loud or you want careful.
+MARIKO: Everybody is a price. Some of us have simply been told the figure.
 
-MARIKO: I want her found. Careful enough to live through it. Loud enough that the wrong people notice somebody's looking.
+JACK: Not in this office.
 
-JACK: And you. Who are you to her.
+SILENCE: 600
 
-MARIKO: Ask a better question, Rainer — like who already paid to make her disappear.
+MARIKO: How sweet. Is that extra?
 
-JACK: I ask both. Cash doesn't buy a free pass on the second one.
+SFX: pencil on paper.
 
-MARIKO: Tonight you get a name and a door. Tomorrow you can buy yourself a conscience if you still have the receipt.
+NARRATION: I write down the cash. Under the cash I write Midnight. Then I ask the questions that get a man thrown out of places.
 
-NARRATION: She smiles like a contract. I take the job anyway. Truth is going to cost. I already know that much.
+JACK: Where do I start?
 
-JACK: Midnight. Missing. Hunted. I'll walk the discretion circuit. You stay reachable. If your phone dies, I assume the hunters found you first.
+MARIKO: Anywhere people pay to be left alone. And don't be delicate about it. Go in loud. I want everyone in the Harbor to know that somebody is asking for her.
 
-MARIKO: My phone never dies, Rainer. People do.
+JACK: Loud gets people hurt.
+
+MARIKO: Then it's a good thing I'm paying you, and not them.
+
+NARRATION: She smiles like a contract. She has a name of her own, just the one. Mariko. I take the job. The rent is late, and I'd like to know what rattles.
 
 ## SCENE 3 — BROKER LOUNGE, DISCRETION FOR SALE
 @location: loc-broker-lounge
-@cast: char-001-jack-rainer, char-002-mariko
+@cast: char-001-jack-rainer, char-002-mariko, guest-broker
 @time: night
 @act: act_one
 @beats: set_up
@@ -81,37 +85,49 @@ AMBIENCE: soft synth undercurrent, ice in glass, low voices.
 
 SFX: door seal cutting off rain.
 
-NARRATION: Neon through fog outside. Inside, ice and soft lies. Spectrum knows your coat on the street. In here it pretends not to.
+NARRATION: This is where you go to buy a closed mouth. A man with careful hands sits by the mirror and sells what he knows about people. I ask him for Midnight, loud enough to stop the ice in three glasses.
 
-JACK: Midnight. Runner who worked her jobs. Who talks without selling me a fairy tale.
+BROKER: Softly, please. People pay extra for softly.
 
-MARIKO: Try the booth by the mirror. Men who measure walks instead of names. They charge for silence and tip for vanity.
+JACK: What does she look like?
 
-SFX: ice settle; low chair scrape.
+BROKER: Nobody has seen her face. She sits in the dark and she wears a hat. You hear her first. Slow heels. Four steps, and then she stops, as if the room should catch up.
 
-NARRATION: A man with careful hands measures a woman I can't see — walk, height, the way she owns a quiet room. He never says Mariko. He doesn't have to put a street name on the sketch. I write it down anyway.
+MARIKO: That's any woman who ever owned good shoes. What else are you selling?
 
-JACK: He just sold me a silhouette. Tall when she wants to be. Owns a room without raising her voice. That sound like your Midnight.
+BROKER: Advice. Don't find her. Three men met Midnight this year, and each one lost everything inside a month. The house, the name, the bank. The third is dead. By then he owed people who don't send letters.
 
-MARIKO: It sounds like half the women who buy privacy in this city. Keep asking.
+JACK: What did the three of them have in common?
 
-JACK: I'm asking the booth. You're steering the aisle. Coincidence, or do you know which rumor pays.
+BROKER: That's extra.
 
-MARIKO: You're louder than the room likes.
+SFX: a coin on the table; another.
 
-JACK: Loud finds runners. Quiet finds graves.
+BROKER: An address. There's a tower down by the old docks. They each owned a piece of it.
 
-MARIKO: Then be loud in the right places. Ask about a sealed job two nights ago. Not the certificate talk — the runner who moved it.
+JACK: What does she want with a tower?
 
-JACK: Sealed job. Runner. Two nights. You handed me that like a menu.
+BROKER: Nothing. She only wanted them out of it. Some say she does it for fun.
 
-MARIKO: I hire people who can tell a tip from a trap. Prove it.
+SILENCE: 500
 
-NARRATION: She finishes a thought I leave half-said. Helpful. Precise. The rumor sticks: a runner moved a sealed job for Midnight two nights ago. I underlining nothing yet. The night is still soft.
+MARIKO: Well. A girl should enjoy her work.
 
-JACK: If the runner talks, I buy him a drink. If he vanished, I buy myself trouble. Either way your cash is already working.
+JACK: What's she after now?
 
-MARIKO: Good. Trouble is cheaper than a body.
+BROKER: Lean in. She wants the book.
+
+SFX: a glass set down, not quite steady.
+
+NARRATION: Everybody whispers it. One old book, ink on paper, with a page for everyone in the Harbor who borrowed what they couldn't pay back. Whoever holds your page holds you. They keep it on paper because Midnight, and people like her, can change anything that isn't.
+
+JACK: You didn't tell me about the book.
+
+MARIKO: You didn't ask. You were busy with my pockets.
+
+JACK: What does she want with it?
+
+MARIKO: What would anyone want? Find her and she can tell you herself. And ask again, Rainer. The gentlemen at the back didn't hear you.
 
 ## SCENE 4 — BAD LINE, REN'S NAME
 @location: loc-harbor-street
@@ -123,37 +139,39 @@ MARIKO: Good. Trouble is cheaper than a body.
 
 AMBIENCE: rain harder, traffic, distant foghorn.
 
-SFX: cheap phone line buzz; voice tinny then gone.
+SFX: cheap phone line buzz; a tinny voice, then gone.
 
-NARRATION: Tip comes over a bad line. Somebody tied to Midnight — Ren Hale — vanished after a job. Not a file. A kid who runs packages in the places that don't print names.
+NARRATION: A dispatcher I used to know calls on a bad line. One of her runners is missing. Nineteen years old. He carried a letter for Midnight two nights ago and never came back for his bicycle.
 
-JACK: Ren Hale. You know the name.
+JACK: Ren Hale. You know the name?
 
-MARIKO: Find Midnight first. Ren is weather. Midnight is the storm.
+MARIKO: Should I?
+
+JACK: He took a letter down to the piers for Midnight. City stamp on it, all proper.
+
+MARIKO: No stamp. Red wax, with nothing pressed in it.
+
+SFX: pencil stops on paper.
+
+MARIKO: That's how she seals things. So I'm told.
+
+JACK: You're told a lot.
+
+MARIKO: I pay for the good seats. Runners go missing every night, Rainer. The boy is weather. Midnight is the storm. Find me the storm.
 
 JACK: Weather drowns people.
 
-SFX: pencil underlining hard.
+SFX: pencil, underlining, hard.
 
-NARRATION: Her face doesn't break. Mine does the work for both of us. I smell the wrong priority and keep Ren's name anyway.
+MARIKO: You're spending my money on a stranger.
 
-JACK: Kid moved a sealed package two nights ago. Same rumor you fed me in the lounge. Now he's gone. That isn't weather. That's a receipt.
+JACK: He left his bicycle. A kid that age doesn't leave his bicycle.
 
-MARIKO: You're drifting from the commission.
+MARIKO: And if he's bait?
 
-JACK: The commission can wait in the rain. A body's on a clock.
+JACK: Then somebody's holding him. That's still a kid with somebody holding him.
 
-MARIKO: If you chase every missing courier in the Harbor, Midnight stays missing. That's the point of a hunt — one target.
-
-JACK: One target who used runners. Runners who disappear when the job turns hot. I follow blood before I follow perfume.
-
-MARIKO: And if the blood is bait.
-
-JACK: Then I step on it carefully. I don't leave it to dry alone.
-
-MARIKO: You are stubborn in a city that sells easier coats.
-
-JACK: Stubborn keeps people breathing. Easy coats don't.
+NARRATION: Her face doesn't move. It's a good face for that. But her hand has gone into the coat pocket, and I hear that dry little rattle, over and over, like a woman counting.
 
 ## SCENE 5 — SHUTTERED SHOP, ALMOST WALKING
 @location: loc-shuttered-shop
@@ -165,13 +183,13 @@ JACK: Stubborn keeps people breathing. Easy coats don't.
 
 AMBIENCE: rain on shutters; then wrong quiet.
 
-NARRATION: I almost walk. Client lying — or steering, which is the polite word. Distance would be mercy to myself. I've sold that mercy before. People paid for it.
+NARRATION: I send her home and I nearly go home myself. She's steering me, which is the polite word for lying. I could give the money back. Nobody ever died of a job I didn't take.
 
 SILENCE: 1200
 
-SFX: shutter fitting tick; soft scrape behind glass.
+SFX: shutter fitting ticks; soft scrape behind glass.
 
-NARRATION: Mannequin nearer than memory. Mist flavor. Not a clue. I don't ask it questions. Ren is a body, not a rumor. I turn back into the rain.
+NARRATION: The Mist has come up the street and taken the sound out of it. There's a mannequin in the shop window, nearer the glass than I remember, with its head on one side like it wants to know what I'll do. I told some men once that I'd get them home. I was good at telling them. I think about a bicycle. Then I turn my collar up and go back to work.
 
 ## SCENE 6 — OFFICE, DOUBLE HUNT TERMS
 @location: loc-jack-office
@@ -183,37 +201,39 @@ NARRATION: Mannequin nearer than memory. Mist flavor. Not a clue. I don't ask it
 
 AMBIENCE: rain on glass, harder now.
 
-SFX: office door shut.
+SFX: office door shut. Heels, slow. Four steps, a stop.
 
-JACK: Double hunt. Midnight as advertised. Ren as the real blood. I don't bury a captive to protect a client's story.
+JACK: I thought I sent you home.
+
+MARIKO: You did. I didn't care for it. What have you got?
+
+JACK: Terms. I'll look for your Midnight. But I'm looking for the boy too, and if it comes down to one of them, it's the boy.
+
+MARIKO: I'm the one paying.
+
+JACK: Then stop.
+
+SILENCE: 700
+
+MARIKO: You would give that back? All of it? You have a hole in your shoe.
+
+JACK: It's a good shoe otherwise.
+
+MARIKO: For somebody you've never met.
+
+JACK: I'll meet him when I find him.
+
+NARRATION: For a second there's nobody posing in the chair. Then she's back.
+
+MARIKO: Fine. Your boy and my storm. But understand me, Rainer. If he slows us down, I'll leave him where he is. I'm not a kind woman. I've had it priced.
+
+JACK: You can lie to me about most things. I'll sort it out later. Don't lie to me about the kid.
 
 MARIKO: Agreed.
 
-NARRATION: Too easy. Partnership terms spoken like a toast. I hear the door seal on the street in my head and wonder which of us just got locked in.
+NARRATION: Too easy. I've had harder handshakes from men who were robbing me.
 
-JACK: If Ren dies because I asked loud questions in a lounge, that's on me. You help me pull him out or you find another coat to hire.
-
-MARIKO: Then we move. Before the city finishes its paperwork without him.
-
-JACK: Rules. You don't vanish when the trail gets ugly. You don't steer me off a body to protect a legend. You answer when I call.
-
-MARIKO: And your rules for yourself.
-
-JACK: I don't trade a living kid for a missing name. Not for cash. Not for a smile that looks like a contract.
-
-MARIKO: Spoken like a man who has made that trade and hated the mirror after.
-
-JACK: Hated it enough to stop. You still in.
-
-MARIKO: I'm in. Double hunt. Midnight and Ren. Same rain. Same night.
-
-JACK: Good. Because if you're lying about either half, the Harbor's going to hear about it from me — not from a quiet car.
-
-MARIKO: Then stop talking and start finding. Captives don't wait for speeches.
-
-JACK: Neither do I. Stacks edge first. Lounges already spent their honesty for the night.
-
-## SCENE 7 — SHARED STREET, BETTER QUESTIONS
+## SCENE 7 — SHARED STREET, A PLACE IN THE SUN
 @location: loc-harbor-street
 @cast: char-001-jack-rainer, char-002-mariko
 @time: night
@@ -221,43 +241,65 @@ JACK: Neither do I. Stacks edge first. Lounges already spent their honesty for t
 @beats: b_story
 @storyline: B
 
-AMBIENCE: rain, tram, neon, their footsteps out of sync then matching.
+AMBIENCE: rain, tram, neon, their footsteps out of step, then matching.
 
-NARRATION: She smells like perfume that isn't trying to be forgotten. I notice what Spectrum misses — a glance held too long at a pier alley, a name she doesn't correct.
+SFX: a lighter, struck twice; a slow breath of smoke.
 
-MARIKO: Who benefits if Midnight stays missing.
+NARRATION: We work the hill together, door by door. She gets answers by standing near people. I get them by not leaving. Around the ninth door our feet fall in step. I notice, and I wish I hadn't.
 
-JACK: People with boats. People with ledgers. People who hired me to look the wrong way.
+MARIKO: That doorman lied to you.
 
-MARIKO: And you still walk beside me.
+JACK: I know. He looked at his shoes.
 
-JACK: Your partner theory can wait in the rain. Who is Midnight to you.
+MARIKO: He told me the truth. He looked at mine.
+
+SFX: a few steps, matching now.
+
+MARIKO: You're staring, Rainer.
+
+JACK: I'm a detective.
+
+MARIKO: And what have you detected?
+
+JACK: You've got money. You've got looks, and you know what they're for. You could be somewhere dry. So what is it you want?
+
+MARIKO: A place in the sun. Doesn't everyone?
+
+JACK: In this city?
+
+MARIKO: That's what makes it so expensive. And you? What does a man like you want, once he's paid for the coat?
+
+JACK: Eight hours' sleep.
+
+MARIKO: Liar.
+
+JACK: Everybody home by midnight. Will that do?
+
+MARIKO: Yes. I'm afraid that one was true.
+
+SFX: footsteps slow. One pair steps wide, and comes back.
+
+NARRATION: There's a weed coming up through a crack in the pavement. Yellow, about the size of a button. I've watched this woman walk through a crowd like it was wheat. She goes around the weed.
+
+JACK: Who is Midnight to you?
 
 SILENCE: 600
 
-MARIKO: A woman who needs finding. Keep up, Rainer.
+MARIKO: The only person who ever did a thing I asked her to. Ask me about somebody else.
 
-JACK: That's not an answer. That's a coat hung over a door.
+JACK: What happens to the people she ruins?
 
-MARIKO: Doors open for people who don't kick them. Ask what the Harbor already knows — Reeves' crew has been smiling at dry-stacks all week.
+MARIKO: They find out what the rest of us knew already. Don't look at me like that. They were rich, they were careless, and they were standing in the way.
 
-JACK: Reeves repossesses people with a clock and a smile. You knew that before I said the name.
+JACK: In the way of what?
 
-MARIKO: I know the Harbor's furniture. You hired for the soft chairs. I rearrange them.
+MARIKO: Keep up. It's wet out here.
 
-JACK: You rearrange me. That's the part I don't like naming.
+NARRATION: She walks ahead. I've met thieves with more shame, and I've never wanted so badly to be wrong about somebody.
 
-MARIKO: Then don't name it. Follow the pier alley you keep pretending not to watch. Something's warming there that isn't the weather.
-
-NARRATION: She finishes the sentence I won't. I catch myself watching her and it bothers me. Partnership with a hole in it.
-
-JACK: When this is over, you still owe me who Midnight is to you.
-
-MARIKO: When this is over, you may not want the answer.
-
-## SCENE 8 — LOUNGE AGAIN, HEAT AND TOKEN
+## SCENE 8 — LOUNGE AGAIN, THREE SEEDS
 @location: loc-broker-lounge
-@cast: char-001-jack-rainer, char-002-mariko
+@cast: char-001-jack-rainer, char-002-mariko, guest-broker
 @time: night
 @act: act_two
 @beats: fun_and_games
@@ -265,43 +307,67 @@ MARIKO: When this is over, you may not want the answer.
 
 AMBIENCE: ice, synth, door seal, low voices tighter than before.
 
-NARRATION: Toys at play. Paper notes. A certificate-adjacent vehicle that won't resolve to a civic name — same quiet breed as the boulevard car. The plate I penciled earlier pays interest.
+NARRATION: Ten o'clock. The man with the careful hands isn't pleased to see me.
 
-SFX: glass set down; paper fold.
+BROKER: You are bad for trade, Mister Rainer.
 
-JACK: Same quiet breed as the boulevard plate. Someone's moving heat that doesn't want a civic father.
+JACK: Sell me something and I'll go. Where does she sit?
 
-MARIKO: Heat draws eyes. Eyes draw deadlines. Keep your pencil moving.
+BROKER: The corner, with her back to the wall. She was here last night. I haven't let anyone wipe the table. One gets sentimental.
 
-NARRATION: Reeves' crew in the margins — repossession with a smile and a clock. At a Midnight contact booth I find cloth with perfume that isn't the room's. I keep it.
+SFX: three tiny dry clicks on a tabletop, one after another.
 
-JACK: Cloth from the contact booth. Perfume that isn't the ice and synth. Somebody left a manner behind.
+JACK: Seeds. Striped ones. Sunflower.
 
-MARIKO: You're collecting laundry.
+MARIKO: Somebody had a snack.
 
-JACK: I'm collecting manners. Your broker friend measured a walk. You're standing in the room matching it. I'm filing that. Not accusing. Yet.
+JACK: Nobody's cracked them. They're laid out in a line, about an inch apart.
 
-MARIKO: Careful. Files get people killed.
+BROKER: She does that when she's thinking. She puts them down in a row, and she looks at them, and she picks them up again. Last night somebody told her that a boy had been taken, and she went out without them.
 
-JACK: So do missing runners. Talk to me about the dry-stack at the Stacks edge. Reeves' smile showed up in three separate mouths tonight.
+SILENCE: 500
 
-MARIKO: Then stop tasting mouths and go taste metal. If Ren's breathing, he's breathing under corrugated roof, not velvet.
+MARIKO: You say a great deal, for a man who sells silence.
 
-SFX: distant boat idle under the door seal, almost imagined.
+BROKER: Silence is the expensive one, miss.
 
-JACK: Pier window's warming. I can hear a boat pretending it's furniture. You're steering me into rooms that make that heat visible.
+SFX: seeds swept into an envelope; paper folded.
 
-MARIKO: Visibility is a tool. Use it. Or stand here matching walks until the hour eats your captive.
+JACK: I'll keep them.
 
-NARRATION: Somewhere a pier window is opening. Mariko steers me into lounges that make heat visible. I let her. Ren's name is getting expensive.
+MARIKO: As you like. Is that really the best you can do? There are thirty people in this room, and one of them knows where the book is. Ask them.
 
-JACK: Token stays in my coat. Walk stays in my notebook. When the story breaks, those two get to testify.
+JACK: You want me to stand up in here and ask where the book is?
 
-MARIKO: Stories break people, Rainer. Try to break the right ones.
+MARIKO: I want to watch you do it.
 
-JACK: Reeves' name in three mouths. Quiet car back on the boulevard breed. Pier warming. That's not a fairy tale. That's a schedule.
+SFX: chair pushed back hard.
 
-MARIKO: Then stop admiring the schedule and interrupt it.
+JACK (loud): Midnight's after the book. Anybody want to tell me where it is before she gets there?
+
+SILENCE: 900
+
+SFX: a chair; quick footsteps; the door seal opens, rain, the door seal closes.
+
+NARRATION: One man leaves without his hat. I get to the window in time to see that black car pull off the curb with its lights out. Same plate. The box is on the back seat with its belt on. It isn't going up the hill this time. It's going down, to the water.
+
+JACK: He just ran to move it. You knew somebody would.
+
+MARIKO: I hoped somebody would. You have a wonderful voice for frightening people.
+
+JACK: What did I just do for you, Mariko?
+
+MARIKO: What I paid for. Now, your boy. There's a collector called Cole Reeves, who's been sleeping at the dry-stacks all week, and he has a perfectly good apartment. If I were holding somebody, I'd want a tin roof and no neighbors.
+
+JACK: How long have you known that?
+
+MARIKO: Since before I hired you.
+
+JACK: He's been sitting there two days.
+
+MARIKO: And I needed one more night of you being loud. I told you, Rainer. I had it priced.
+
+NARRATION: I should be angry. I will be. Right now I'm running.
 
 ## SCENE 9 — DRY-STACK, REN ALIVE
 @location: loc-dry-warehouse
@@ -313,43 +379,45 @@ MARIKO: Then stop admiring the schedule and interrupt it.
 
 AMBIENCE: corrugated metal, drip, distant forklift, wrong quiet in the hold.
 
-SFX: chain; wet breath; boots on concrete.
+SFX: chain drag; wet breath; boots on concrete, several men.
 
-NARRATION: Dry-stack warehouse at the Stacks edge. Spectrum maps this place poorly. Bodies wait on clocks here.
+REEVES: That's close enough, Mister Rainer. The gun goes on the crate. Thank you. It's ten past eleven, if you're keeping notes.
 
-REN: Don't — don't make it louder. They hear loud.
+NARRATION: Four of them, and one of me. The kid's sitting against a pillar with a chain on his ankle. Somebody's worked on his face. He's got bicycle clips on his trousers.
 
-REEVES: Rainer. You're early for a man who asks questions in lounges. Midnight doesn't show, the runner moves. Accident paperwork is cheap.
+JACK: Ren Hale?
 
-JACK: Ren Hale. Blink if you're still a person and not inventory.
+REN: Yes, sir. I only took a letter. Pier Nine, for the man on the boat. I didn't read it.
 
-REN: I'm here. Job went wrong. Sealed package. Two nights. I saw the berth pattern. That's why—
+REEVES: There was nothing in it to read. She only wanted to see which door would open for it. He was a piece of string she tied to somebody's coat.
 
-REEVES: Enough.
+JACK: Let him go, Reeves. That's kidnapping.
 
-JACK: You holding him for Midnight, or for the courier who never learned his name.
+REEVES: It's collecting. His mother needed a hospital bed, and he signed for it. He has a page in the book like anyone else, and the page says he's ours until it's paid. I do like things to be in order.
 
-REEVES: I'm holding leverage. Leverage has a shelf life. Yours ends inside the hour unless a prettier story walks through that door.
+JACK: So what do you want?
 
-REN: They keep saying accident like it's a brand on a crate. I don't want to be a crate.
+REEVES: Midnight. She's after the book, and the people who own it are nervous. This boy knows her. So she comes to me by twelve, or he has an accident.
 
-JACK: You're not a crate. You're a clock with a pulse. Reeves — you move him before I find your buyer, and the Harbor hears your smile without the teeth filed off.
+JACK: He's worth nothing to you dead.
 
-REEVES: Threats from coats that drip on my floor. Cute. The runner stays. The hour ticks. Bring Midnight, or bring a eulogy.
+REEVES: You'd think so. But his page is insured. It pays either way.
 
-JACK: Midnight's a rumor with perfume. This kid's got lungs. I came for the rumor. I'm leaving with the lungs.
+SILENCE: 700
 
-REEVES: Then you'll leave poorer. The courier's window and this boy's chain share a clock. I didn't invent that symmetry. I just bill it.
+NARRATION: He says it like a man reading out a timetable. All night I've been hunting a woman. That job's over. There's a kid at the bottom of it.
 
-REN: I saw the berth marks. Red wax. Blank under it. That's why they cuffed me instead of paying me. I know too much of a door.
+JACK: How bad are you hurt?
 
-REEVES: And now Rainer knows you know. Congratulations. You've both become inventory.
+REN: I can walk. I don't know about the bicycle.
 
-NARRATION: Alive. Hurt. On a clock. The Midnight missing-person story collapses into leverage and bait. Hunt redefines itself without asking my permission. Save Ren. The commission can choke on its own cash.
+JACK: We'll get the bicycle.
 
-JACK: Ren. Stay small. Stay breathing. I'm not leaving you to paperwork.
+REN: Is she coming? Midnight?
 
-REN: Then don't talk so much. Talking gets measured.
+JACK: I'm here now. That's what you've got.
+
+REEVES: Then sit with him. You've been calling for her all night. If she won't come for him, perhaps she'll come for you.
 
 ## SCENE 10 — TWO CLOCKS, HEELS LEAVING
 @location: loc-dry-warehouse
@@ -359,47 +427,53 @@ REN: Then don't talk so much. Talking gets measured.
 @beats: bad_guys_close_in
 @storyline: A
 
-AMBIENCE: drip; Reeves' crew murmur; rain on roof.
+AMBIENCE: drip; the crew murmuring; rain on a tin roof.
 
-SFX: heels on wet concrete entering; phone buzz.
+SFX: heels on wet concrete, slow. Four steps, a stop.
 
-MARIKO: Both clocks. Say it.
+REEVES: And who is this?
 
-JACK: Reeves moves Ren inside the hour. Courier's pier window opens the same hour. I can't be two men.
+MARIKO: I'm the client. I paid that man for a missing woman, and I find him sitting on the floor. Is this usual?
 
-REEVES: Then pick. Fortune or the bagman. Midnight's friends always pick wrong.
+JACK: Mariko, go home.
 
-MARIKO: Fortune has a berth and a window. The bagman has a chain and a drip. Which one dies if we hesitate.
+REEVES: By all means wait, miss. It won't be long. Midnight has until twelve. So does the book, as it happens. It's on a boat at Pier Nine. At twelve it sails, and she'll never get this close to it again.
 
-JACK: The one with lungs. I stay. You —
+SILENCE: 600
 
-REEVES: She already decided. Watch the heels. Listen to the same hour. Pier gets a certificate. Stack gets a quiet body. I can hear both clocks from here.
+MARIKO: Pier Nine.
 
-MARIKO: Then stop advertising the invoice. You've made your point.
+REEVES: The noise in the lounge gave us all a fright. We thought it best to move it.
 
-REEVES: My point is simple. One hour. Two destinations. Midnight's friends always think they can split themselves. They can't.
+NARRATION: I'm watching her when he says it. Her hand goes to the coat pocket and closes. She looks like a woman whose horse came in.
 
-NARRATION: I tell her both. She leaves — destination unnamed to me. Clear to her. Heels toward the fortune.
+JACK: You wanted it moved. That's what the shouting was for.
 
-SFX: heels leaving; warehouse door.
+MARIKO: You were very good.
 
-REN: She's going to the boat.
+JACK: They'll kill him at twelve. You've got money. You've got a silver tongue. Stay here and use them.
 
-JACK: Or she's going to get you killed quieter. Stay breathing.
+MARIKO: What does he owe?
 
-REEVES: Same hour, Rainer. Pier gets rich. Stack gets quiet. Your lounge questions made this boy expensive. Expensive things get collected.
+REEVES: More than your coat, miss. Less than your ring. But it isn't for sale tonight. The page is the claim. If there were no page, there'd be no claim, and I'd open the door for him myself. As it is, there's a page.
 
-JACK: Collected or broken.
+MARIKO: Then there's nothing here for me.
 
-REEVES: Same invoice. Different stamp. Crew already has the accident language warm. Don't make them practice on your watch.
+JACK: There's a kid here.
 
-REN: Please — don't let the hour finish without me in it. I can hear the boat from here. Or I think I can. Maybe that's just fear doing foghorn work.
+MARIKO: I paid for Midnight. I didn't pay for him.
 
-JACK: Hour isn't finished. Neither are you. Fear can wait outside with the rain.
+REN: Miss? Please.
 
-REEVES: Fear's already on the payroll. Tick.
+MARIKO: Don't look at me, darling. I'm not the one you want. I never have been.
 
-NARRATION: My lounge questions made Ren more valuable. More doomed. Reeves smiles like a schedule.
+JACK: You walk out of here, you know what you are.
+
+MARIKO: I've always known. You're the one who keeps being surprised.
+
+SFX: heels leaving, quicker than before. No stop this time. The warehouse door. Rain.
+
+REEVES: Well. Twenty-five to twelve.
 
 ## SCENE 11 — CORRUGATED RAIN, NO LINE
 @location: loc-dry-warehouse
@@ -411,35 +485,47 @@ NARRATION: My lounge questions made Ren more valuable. More doomed. Reeves smile
 
 AMBIENCE: rain on corrugated roof; drip; Ren's quiet breathing.
 
-NARRATION: I cannot buy Ren's life with what I have. Midnight still "missing." The client is gone when I need the truth. Every sign says she chose the pier.
+SFX: a phone line ringing out, unanswered. A click.
 
-JACK: Line's dead. Of course it is.
+NARRATION: I call her six times. I've tried the chain. I've tried the pillar. I offered Reeves the client's cash, and he wrote me a receipt for the offer.
 
-REN: They'll move me. They always say accident like it's a brand.
+REN: She's not coming, is she?
 
-JACK: How many minutes did Reeves give the crew after she walked.
+JACK: No.
 
-REN: He didn't say minutes. He said the same hour as the boat. Like the Harbor only owns one clock and everybody shares it.
+REN: Thanks for not dressing it up.
 
-JACK: Pier and warehouse. Same blood on two ledgers. I can't split myself.
+JACK: It's my fault you're worth killing. I went all over town saying her name.
 
-REN: Then pick me. Please. I ran a package. I didn't buy a war. I just wanted the run money and a night without Spectrum reading my coat.
+REN: I'm the one who took the letter. It was double pay. I was going to pay my page down by a whole month.
 
-JACK: You got a night under corrugated rain instead. My questions put a price on you. That's on my pencil.
+JACK: How long's she had the bed?
 
-REN: Your pencil didn't put the chain on. Reeves did. She walked toward the fortune. That's the part that won't leave my head.
-
-JACK: Mine either.
+REN: Since spring. She doesn't know I signed. She thinks the hospital was being nice.
 
 SILENCE: 1000
 
-NARRATION: Distance looks like what killed people before. I promised men they'd live. Some died believing me. The roof doesn't care. Ren's breath is the only honest clock left.
+REN: Would you tell my mother it was the bicycle? That I came off it? She worries about the bicycle.
 
-JACK: I hear you. I hear the drip. I don't hear her. That may be the whole story.
+NARRATION: I've had boys ask me that kind of thing before, in the mud, in the dark. I said I'd get them home. Every one of them believed me. I open my mouth to say it again, and I can't.
 
-REN: Stories kill slower than chains. Chains are honest.
+JACK: What's she like, your mother?
 
-## SCENE 12 — BREATHING AND THE DETAIL
+REN: Loud.
+
+JACK: Tell me about loud.
+
+REN: You can hear her from the tram. She sings when she does the washing, and she doesn't know the words to anything. The neighbors bang on the wall, and she thinks they're keeping time.
+
+JACK: I'd like to hear that.
+
+REN: You'd have to come on a Sunday.
+
+JACK: Sunday, then.
+
+NARRATION: And there it is. I went and promised.
+
+## SCENE 12 — WAX, AND AN OLD STORY
 @location: loc-dry-warehouse
 @cast: char-001-jack-rainer, guest-ren-hale
 @time: late
@@ -449,39 +535,55 @@ REN: Stories kill slower than chains. Chains are honest.
 
 AMBIENCE: warehouse quiet; drip slowed; rain softer.
 
-NARRATION: I sit with his breathing and the ledger of what I asked aloud in the lounge. Back to the first permission she gave me — find a person. Back to the detail she knew too soon. Cash on a desk. Midnight under it. A smile like a contract. A steer toward sealed jobs and runners. A face that didn't break when Ren's name hit the rain. I stack it like unpaid invoices and wait for one line to bleed.
+NARRATION: Ten to twelve. He's run out of things to tell me about his mother. So I do the only thing I've ever been any good at. I ask.
 
-JACK: The sealed job. Berth pattern. Which mark did Midnight's side use that the courier would recognize.
+JACK: The letter. What did it look like?
 
-REN: Red wax over a blank stamp. Not civic. She said — the woman who hired me — said if anyone asked, the stamp never happened. Only her people knew that.
+REN: Just a letter. Red wax on it.
 
-JACK: Say it again. Slow. The stamp.
+JACK: City stamp?
 
-REN: Blank under red wax. No civic crest. No Spectrum seal. She corrected me when I almost called it a city stamp. Got sharp about it. Like the wrong word could sink the berth.
+REN: No, sir. Nothing pressed in it. I told dispatch it was a city stamp, so they wouldn't ask. She'd said to. She said nobody would know about the wax except her and me.
 
-SFX: pencil; soft paper.
+SFX: pencil; a page turned back in a notebook.
 
-JACK: Sharp how.
+JACK: Say that again.
 
-REN: Like someone protecting a door she still needed open. Not like a client reading a script. Like the owner of the lock.
+REN: Nobody would know but her and me.
 
-JACK: When she hired you — voice, manner, perfume. Anything that wasn't a shadow.
+NARRATION: I go back through the book. My book, the honest one. Mariko, on a street corner, in the rain. No stamp. Red wax, with nothing pressed in it. I had it in my own handwriting the whole time.
 
-REN: Soft when she paid. Hard when I almost said civic stamp. Perfume that didn't belong to the room. Walk like she owned quiet. I didn't get a street name. I got a warning and a berth number.
+JACK: Did you see her? When she hired you?
 
-NARRATION: Mariko corrected that stamp detail when she was only "the client." Ren confirms it independent. I have enough to accuse. I don't have her in the room. Yet.
+REN: She stayed in the dark. She had a hat. She paid double. She asked how old I was, and then she didn't say anything for a bit. Then she said I had a nice face and I should get out of this line of work.
 
-JACK: If she walks back through that door, the stamp walks with her. You keep breathing long enough to say it once more where she can hear it.
+JACK: Anything else?
 
-REN: And if she doesn't walk back.
+REN: I heard her walk off. Slow. Like she wanted me to listen.
 
-JACK: Then I carry the stamp alone. And I hate the coat for it.
+SILENCE: 900
 
-REN: For what it's worth — she told me finders don't get buried if they stay quiet. Guess quiet has a half-life.
+NARRATION: So I've found Midnight. I found her in my own office, at nine o'clock tonight, and she paid me in advance. She's down at Pier Nine, getting whatever it is she wants, and the price is sitting next to me in bicycle clips.
 
-JACK: Everything in this city does.
+REN: You all right, Mister Rainer?
 
-## SCENE 13 — DOOR OPENS ON A SPENT CHOICE
+JACK: I just finished a job.
+
+REN: Did you find her?
+
+JACK: Yes. Don't think about it.
+
+REN: My gran used to say there's a night coming when the big bell rings for everybody. They shut the book, and everybody who owes just goes home.
+
+JACK: When's it due?
+
+REN: That's the thing. Nobody can tell you. Gran said the people who own the book like it that way.
+
+JACK: I'd like to hear that.
+
+SFX: far off, a harbor clock begins to strike.
+
+## SCENE 13 — TWELVE O'CLOCK
 @location: loc-dry-warehouse
 @cast: char-001-jack-rainer, char-002-mariko, guest-ren-hale, guest-cole-reeves
 @time: late
@@ -489,39 +591,45 @@ JACK: Everything in this city does.
 @beats: break_into_3
 @storyline: A
 
-AMBIENCE: drip; crew tension; rain.
+AMBIENCE: the clock striking under the rain; boots coming closer.
 
-SFX: door breach — metal; boots; her voice cutting through.
+REEVES: That's twelve. I'm sorry, Mister Rainer. Would you stand away from him, please?
 
-MARIKO: Window's burned. Fortune moves without me. Open your hands, Reeves — or lose the hour.
+JACK: No.
 
-REEVES: You picked the wrong pier.
+REEVES: I'd have to add you to the paperwork.
 
-JACK: She picked a person. Get clear of Ren.
+JACK: Then spell it right.
 
-REEVES: Burned a fortune for a bagman. Sentiment makes ugly invoices.
+SFX: a long boat horn, out on the water, moving away.
 
-MARIKO: Your invoice just lost its buyer. The pier window's ash. You want a war with me in a corrugated box, or you want a night you can still sell tomorrow.
+NARRATION: That's the boat, with the book on it. She got what she came for. I stand in front of the kid, because it's a thing to do with your feet.
 
-REN: Please — the chain —
+REN: Mister Rainer, you don't have to.
 
-JACK: Keys. Now. Crew backs to the wall. Nobody invents an accident while I'm listening.
+JACK: I know I don't. Stay behind me.
 
-MARIKO: You heard him. Fortune's already moving without me. Your leverage just lost its twin clock. Cut the boy loose before the hour makes you look greedy and stupid in the same breath.
+SFX: the warehouse door thrown open. Rain. Heels on concrete, fast, uneven. One of them is broken.
 
-REEVES: Greedy keeps the lights on. Stupid is burning a pier window for sentiment.
+MARIKO (out of breath): Gentlemen. You started without me.
 
-JACK: Call it whatever sells. Keys first. Philosophy later.
+NARRATION: She's soaked to the skin, and there's blood on her sleeve. I've never seen her look worse. I've never been so glad to see anybody in my life.
 
-NARRATION: Not from nowhere — from a choice already spent. Knowledge-tell, token, witness ready in my coat. Her arrival is the missing piece of the rescue and the indictment. B-story pays A under fire.
+REEVES: Miss, unless you've brought me Midnight--
 
-MARIKO: Move him. Now.
+MARIKO: I brought you something better. Read it out, Mister Reeves. You like things to be in order.
 
-REEVES: This is a postponement, not a pardon.
+SFX: a single sheet of heavy old paper, unfolded and laid on a crate.
 
-JACK: Postponements keep lungs working. I'll take it.
+REEVES: Where did you get this?
 
-## SCENE 14 — EXTRACT AND THE THREE CLUES
+MARIKO: Read the name.
+
+SILENCE: 800
+
+REEVES: Ren Hale.
+
+## SCENE 14 — NO PAGE, NO CLAIM
 @location: loc-dry-warehouse
 @cast: char-001-jack-rainer, char-002-mariko, guest-ren-hale, guest-cole-reeves
 @time: late
@@ -529,67 +637,95 @@ JACK: Postponements keep lungs working. I'll take it.
 @beats: finale
 @storyline: A
 
-AMBIENCE: struggle; metal; rain blowing in; breath hard.
+AMBIENCE: rain blowing in through the open door; the chain; breath.
 
-SFX: impact; chain break; boots fleeing; Ren's gasp of air.
+MARIKO: No page, no claim. I believe that was how you put it.
 
-REEVES: Hold the line — hold —
+REEVES: That page belongs in the book. Hand it to me and we'll say no more about the door.
 
-MARIKO: Line's gone. Your hour's empty. Move or become inventory.
+SFX: a lighter, struck once. A small flame.
 
-JACK: Ren — weight on me. Left. Door. Don't look back at smiles.
+MARIKO: Do you smoke, Mister Reeves?
 
-REN: I can't — legs —
+REEVES: Don't be foolish. That's a man's whole debt.
 
-MARIKO: You can. The Harbor owes you one ugly exit. Take it.
+MARIKO: Yes. It's very dry.
 
-JACK: I've got him. Watch the crew's hands — smiles hide tools.
+SFX: old paper catching, a quick rush of flame.
 
-MARIKO: Hands empty or hands broken. Choose fast.
+REEVES: Take it off her! Take it--
 
-SFX: metal scrape; crew shout; rain louder through open bay.
+SFX: boots; a crate goes over; a hard punch; a man goes down.
 
-REEVES: This isn't over —
+JACK: Stay down. I've had a long night and I liked that.
 
-JACK: It is for tonight. Run while the paperwork's still optional.
+MARIKO: You three. Is anybody paying you for him now? There's no page. That makes it plain murder, and I don't think Mister Reeves has a form for that.
 
-SFX: boots fleeing into rain; bay door slam distant.
+SILENCE: 700
 
-NARRATION: Extract in the room — not in my head. Reeves scatters. Cost is audible. Ren is weight and breath and alive. After, quiet enough to hear the lie wait for its name.
+SFX: one pair of boots walking away. Then two more. The door.
 
-REN: Flyer in their kit. Recovery service. Puts lives back together. Fine print like gratitude with teeth. Take it. I don't want it.
+REEVES: You've burned a man out of the book. They'll never stop looking for you.
 
-SFX: paper pocketed.
+JACK: Keys.
 
-JACK: Sit. Breathe. You're not a crate.
+SFX: keys thrown on concrete; a lock; a chain falls.
 
-REN: Red wax. Blank stamp. She — the woman who hired me — owned that mark. Tell her I kept it quiet as long as the chain held.
+REN: Is that it? Is that me done?
 
-JACK: She can hear you.
+JACK: That's you done. Go home to your mother. I'll see you Sunday.
 
-MARIKO: I hear him.
+REN: They gave me this, in case I lived. It's a place that pays off your page for you. All you do is sign theirs. I don't think I want it.
 
-JACK: Three things. You corrected a stamp detail I never gave a client. Token from Midnight's contact matches your coat when you aren't performing. Broker measured a walk you're wearing right now. You're Midnight.
+SFX: a paper flyer, folded away.
+
+JACK: I'll hold on to it. Outside, son. Get some air. I need a word with the lady.
+
+SFX: uneven young footsteps, going; rain.
+
+JACK: You knew about the wax. That kid lied about the wax to his own dispatcher. You walk four steps and stop, when you've got both your shoes. And there were seeds on Midnight's table, and I've been listening to them rattle in your pocket since you sat down in my office. You're Midnight.
 
 SILENCE: 900
 
-MARIKO: I'm not going to insult you with a denial. I chose him over the certificate. That has to be enough for one night.
+MARIKO: I did tell you to find her. I'm glad one of us does honest work.
 
-JACK: Victory's real. The lie still stands between us.
+JACK: You knew where that boy was before you ever climbed my stairs.
 
-MARIKO: Then we're even on unfinished business.
+MARIKO: Yes.
 
-REN: You — you're Midnight. You hired me. You almost let the hour eat me.
+JACK: You let him sit there.
 
-MARIKO: Almost is the word that kept you breathing. Spend it wisely.
+MARIKO: Yes. I had a use for the time.
 
-JACK: Get him somewhere Spectrum maps better than this. Then we talk about coats and names — later.
+JACK: What for? What's worth that?
 
-REN: The flyer. Don't lose it. Whatever that recovery service is — it smelled like a second chain.
+MARIKO: There's a book of everybody held by debt, and I want one page out of it. I have wanted it for six years. You made enough noise to bring it out into the open.
 
-JACK: Pocketed. One mystery at a time.
+JACK: And you had it. Tonight, in your hands.
 
-MARIKO: Later is a door. Don't kick it tonight.
+MARIKO: For about as long as it takes to tear out one page.
+
+SILENCE: 1100
+
+JACK: You took his.
+
+MARIKO: Don't make a hymn of it, Rainer. He had a nice face. I'll get another night.
+
+JACK: So yours is still in there.
+
+MARIKO: Who else would I go to all this trouble for?
+
+JACK: Whose blood is that?
+
+MARIKO: The man who guards the book. He was looking at me when he should have been looking at the book. They always do. He went into the water.
+
+JACK: Can he swim?
+
+MARIKO: I didn't stay to see.
+
+JACK: That's not a small thing.
+
+MARIKO (quiet): No. I had it down as a small thing. Until I heard you say it.
 
 ## SCENE 15 — CASH ON THE DESK
 @location: loc-jack-office
@@ -601,22 +737,34 @@ MARIKO: Later is a door. Don't kick it tonight.
 
 AMBIENCE: rain on glass; street muted; office quiet.
 
-NARRATION: Ren gone to safety. Her cash still on the desk — unpaid debt, unfinished contract. Name-free recovery-service flyer in my pocket. Season silhouette without a face yet.
+SFX: a telephone set back on its cradle.
 
-SFX: flyer fold; pencil idle.
-
-MARIKO: You could ask why we'd work together again.
-
-JACK: I could. Night's already full of answers I didn't order.
+JACK: That was the harbor patrol. They pulled a man out at Pier Nine. He'll live. He won't use that hand again.
 
 SILENCE: 700
 
-NARRATION: She waits one beat for a question I don't ask yet.
+MARIKO: You called them.
 
-MARIKO: The cash stays until the debt has a better name.
+JACK: Somebody had to. And there's a man dead over that tower. You're going to tell me about him.
 
-JACK: Debt's got a name. I'm just not writing it under the bills tonight.
+MARIKO: Not tonight.
 
-SFX: heels toward the door; door; rain louder for a second; door seal.
+JACK: No. But you are.
 
-NARRATION: Rain unchanged. Harbor still selling quiet. I leave the cash where it is and write nothing under it. Not tonight.
+MARIKO: You could ask why I came back.
+
+JACK: I could. I've got a feeling you'd tell me something clever.
+
+SFX: she stands. Uneven heels. One step, two. A stop.
+
+MARIKO: Keep the money, Rainer. Buy a shoe. You found her.
+
+JACK: I'm not sure I did.
+
+SFX: the door; rain louder for a moment; the door shut.
+
+NARRATION: The cash is still on the desk where she left it. I don't pick it up. There's a flyer in my pocket from some people who want to put my life back together. And there's something on top of the money that wasn't there before.
+
+SFX: one tiny dry click, on wood.
+
+NARRATION: A sunflower seed. All night long I heard them in her pocket, and I never once saw her eat one. I don't know what grows in this town without any sun. I put it in the drawer, with the things I mean to ask about. Outside it's still raining.

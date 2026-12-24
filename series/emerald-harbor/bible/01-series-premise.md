@@ -15,4 +15,4 @@ her own first-person sections remain a future option with no scheduled debut. Ja
 
 The full creative contract is `series-foundation.md`. Season one retains its specific recovery
 apparatus story. The new pilot begins with Mariko hiring Jack to find Midnight, her own persona.
-The Singer’s Consent is parked for possible later use. Certificate rules live in `bearer-certificates.md`.
+The Singer’s Consent is parked for possible later use. The debt book is defined in `debt-book.md`.

@@ -20,12 +20,15 @@ Never: MCU quips; therapy; nihilist sermons; sounding like Mariko.
 ## Mariko / Midnight
 Jack does not know they are the same until the finale; on the page early she is **Mariko the client**. Midnight is spoken of, maybe briefly heard by others, not as a second on-mic identity Jack converses with as if separate in the same scene unless carefully designed.
 Fluid, teasing, better questions, measured silence. Metaphor: coats, mirrors, contracts, doors.
-Never: Jack’s dockyard compression; gender seminar; Katsura; certificate mechanics lecture.
+Never: Jack’s dockyard compression; gender seminar; Katsura; explaining the debt book twice.
 
-**Mariko (client):** Ask a better question, Rainer — like who already paid to make her disappear.
+**Mariko (client):** Everybody is a price. Some of us have simply been told the figure.
 
 ## Ren Hale (guest — working name)
-Practical, scared, loyal to a fault. Not hardboiled. Speaks in jobs, docks, who hired whom.
+Nineteen, polite, scared, plain. Not hardboiled. Speaks in jobs, his bicycle, his mother.
 
 ## Cole Reeves (guest — working name)
-Professional pressure. Money and clocks. Not cartoon evil; not Jack’s weather talk.
+A courteous clerk. Pages, forms and the time. Not cartoon evil; not Jack’s weather talk.
+
+## The Broker (guest)
+Soft, fussy, formal. Names what is extra. Never threatens.
