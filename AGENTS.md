@@ -12,7 +12,7 @@ thing on this page.
 1. **`series/emerald-harbor/bible/authorial-intent.md`** — the creator's taste lock. It outranks any model's instinct to
    modernise, soften, or add irony. If a draft conflicts with it, the draft is wrong. It is injected
    into every drafting context pack automatically; you will not have to go looking for it.
-2. **`series/emerald-harbor/bible/series-foundation.md`** — case scope, protagonist and viewpoint policy, technology, relationship progression and unresolved certificate limits.
+2. **`series/emerald-harbor/bible/series-foundation.md`** — case scope, protagonist and viewpoint policy, technology, relationship progression and the debt book.
 3. **`series/emerald-harbor/bible/`** — locked canon. The prose character cards and world documents are
    the authority on everything except the structured fields listed in their YAML mirrors.
 4. **`framework/`** — the method and the format: beat sheets, premise taxonomy, script grammar,

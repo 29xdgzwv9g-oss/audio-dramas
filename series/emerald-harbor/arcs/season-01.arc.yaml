@@ -27,12 +27,12 @@ beats:
   - {beat_id: break_into_2, description: "Jack commits to building the longer case; Mariko commits to keeping him free to do it.", target_episode: 4, status: planned}
   - {beat_id: b_story, description: "The partnership itself: help with terms attached.", target_episode: 4, status: planned}
   - {beat_id: fun_and_games, description: "The procedural middle; Jack's method against the apparatus's reach.", target_episode: 6, status: planned}
-  - {beat_id: midpoint, description: "Hinge: the route to Jack's evidence threatens Mariko's route to the certificate.", target_episode: 5, status: planned}
+  - {beat_id: midpoint, description: "Hinge: Jack needs the debt book whole as evidence; Mariko needs one page torn out.", target_episode: 5, status: planned}
   - {beat_id: bad_guys_close_in, description: "Gratitude converted to obedience closes around someone Jack helped.", target_episode: 9, status: planned}
   - {beat_id: all_is_lost, description: "Jack's distance-as-mercy costs a client badly.", target_episode: 10, status: planned}
   - {beat_id: dark_night_of_the_soul, description: "Jack alone with what the distance bought.", target_episode: 11, status: planned}
   - {beat_id: break_into_3, description: "Costly mutual reliance, chosen rather than conceded.", target_episode: 12, status: planned}
-  - {beat_id: finale, description: "The season operation is concretely stopped; the larger power survives.", target_episode: 13, status: planned}
+  - {beat_id: finale, description: "The season operation is concretely stopped; the larger power survives. Mariko loses a chance at the page by helping.", target_episode: 13, status: planned}
   - {beat_id: final_image, description: "Jack takes one further connection the finished case does not require.", target_episode: 13, status: planned}
 threads_opened: [thr-recovery-apparatus, thr-jack-longer-case]
 threads_closed: []

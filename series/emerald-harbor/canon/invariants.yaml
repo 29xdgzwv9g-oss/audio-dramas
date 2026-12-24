@@ -44,8 +44,8 @@ invariants:
     kind: always
     severity: error
     tripwires: []
-  - invariant_id: inv-bearer-certificate-rules
-    rule: "Bearer originals authorize transferable wealth and asset ownership without naming a human holder. Ledgers track instruments; cameras, witnesses and use patterns still expose holders. No immunity or remote-copy control."
+  - invariant_id: inv-debt-book-rules
+    rule: "The debt book is one paper book with a page for everyone in the Harbor held by debt. Whoever holds the page holds the person; no page, no claim. No copies, no other terms for it, no lecture."
     kind: always
     severity: error
     tripwires: []
@@ -55,12 +55,27 @@ invariants:
     until_season: 3
     severity: error
     tripwires: ["Katsura"]
-  - invariant_id: inv-no-certificate-in-s1
-    rule: "Mariko does not acquire her target fortune-bearing certificate in season one; this does not ban ordinary bearer transactions."
+  - invariant_id: inv-no-page-in-s1
+    rule: "Mariko does not get the page she wants out of the debt book in season one. Other people's pages may be torn out."
     kind: not_before
     until_season: 2
     severity: error
-    tripwires: ["acquires the certificate", "bearer certificate in hand"]
+    tripwires: ["tears out her sister", "my sister's page in my hand"]
+  - invariant_id: inv-garden-secret-in-pilot
+    rule: "In episode one nobody says whose page Mariko wants or what the seeds are for. She never says 'my page'; she lets people assume it."
+    kind: always
+    severity: error
+    tripwires: []
+  - invariant_id: inv-mariko-protects-innocents
+    rule: "Mariko destroys people who stand in her way. She does not casually sacrifice innocents; she goes out of her way to save them, then deflects. Never pure evil."
+    kind: always
+    severity: error
+    tripwires: []
+  - invariant_id: inv-mariko-harm-is-real
+    rule: "The harm Mariko does to people in her way is real, seen and answered for. Love for her sister explains it and never excuses it."
+    kind: always
+    severity: error
+    tripwires: []
   - invariant_id: inv-no-real-world-war
     rule: "The war is WWI-textured but unnamed: no real names, dates, or sides on-mic."
     kind: never

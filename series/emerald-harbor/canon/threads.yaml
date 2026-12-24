@@ -9,16 +9,16 @@ threads:
       gratitude and contractual debt into obedience. Its lie: if we gave your life back, you owe
       us its use.
     target_close: "1"
-  - thread_id: thr-bearer-certificate
-    title: "Mariko's physical bearer certificate"
+  - thread_id: thr-debt-book
+    title: "One page out of the debt book"
     scope: series
     status: open
-    summary: "Mariko seeks a physical bearer fortune that can finance private asset ownership and independence. Tracking remains possible. No target acquisition in season one; payoff unscheduled."
+    summary: "Mariko wants one page out of the book that lists everyone held by debt. Everyone assumes it is her own. She does not get it in season one. A want built to stay open for years."
   - thread_id: thr-mariko-private-agenda
     title: "Mariko's undisclosed actions"
     scope: series
     status: dormant
-    summary: "The pilot reveals her Midnight persona to Jack through her deceptive commission; later secrets concern specific withheld actions."
+    summary: "The pilot reveals her Midnight persona to Jack. What stays hidden is why she ruins the owners of one tower: her dead sister wanted sunflowers on the lot in its shadow. A slow burn across seasons: seeds and one crack in the pilot, no answers in season one."
   - thread_id: thr-jack-longer-case
     title: "Jack's longer case against identity traffickers"
     scope: series

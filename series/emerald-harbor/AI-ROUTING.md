@@ -18,7 +18,7 @@ Where to go. Do not invent a second knowledge base.
 | Authorial intent | `bible/authorial-intent.md` |
 | City snapshot | `bible/city-snapshot.md` |
 | Mist rules | `bible/mist-rules.md` |
-| Bearer certificates | `bible/bearer-certificates.md` |
+| The debt book | `bible/debt-book.md` |
 | Locations (YAML sound beds) | `bible/locations/` |
 | Season arc | `arcs/` (season compact / arc yaml) |
 
@@ -36,8 +36,8 @@ Full prose sheets = human SoT + deep voice. Weekly drafting models should get **
 ## Current episode (S01E01 Find Midnight)
 | Need | Path |
 | --- | --- |
-| Premise (locked) | `episodes/S01E01/10-premise.md` |
-| Beats (locked) | `episodes/S01E01/20-beats.md` |
+| Premise (revised, awaiting approval) | `episodes/S01E01/10-premise.md` |
+| Beats (revised, awaiting approval) | `episodes/S01E01/20-beats.md` |
 | Voice excerpts | `episodes/S01E01/15-voice-excerpts.md` |
 | Episode mirror | `episodes/S01E01/episode.yaml` |
 | Generated briefs / bake-offs | `episodes/S01E01/packets/` |
@@ -50,4 +50,4 @@ drama brief S01E01 --stage scenes --out series/emerald-harbor/episodes/S01E01/pa
 ## Out of bounds for writers
 - `development/parked/` (Singer’s Consent) — do not restore into live draft
 - Dual-editing `noir-procedural` archive
-- Inventing Katsura, certificate wins in S1, Mist-as-solver, recurring police captain in this pilot
+- Inventing Katsura, Mariko getting her page in S1, explaining the seeds or the sister in ep01, Mist-as-solver, recurring police captain in this pilot

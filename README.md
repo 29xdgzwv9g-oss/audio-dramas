@@ -84,7 +84,7 @@ it by the finale through fair clues. The Singer’s Consent package is parked an
 | Rolling memory | `…/50-summary.md` (~150 words) | Last few *locked* episodes only. |
 | Season question + crumb budget | `episodes/season-01-compact.md` and `arcs/season-01.arc.yaml` | Premise packs include the season beats. |
 | Never-break rules | `canon/invariants.yaml` plus `bible/authorial-intent.md` | Injected into every writing pack. |
-| Bearer-certificate physics | `bible/bearer-certificates.md` | Injected into writing packs. |
+| The debt book (what Mariko wants) | `bible/debt-book.md` | Injected into writing packs. |
 
 Do not store canon in ChatGPT Projects, Gemini Gems, or chat history. The repo is the memory.
 
@@ -94,7 +94,7 @@ The Python tools do not call a model and need no API credits. Subscription chat 
 
 1. `drama status` — the board. S01E01's next action is currently **write the premise**.
 2. **In Cursor** (repo access): `drama brief S01E01 --stage premise`, continue `10-premise.md` from
-   that pack (captive, courier, fair clues, guests, locations, ledger cell), `drama validate S01E01`,
+   that pack (captive, debt book, fair clues, guests, locations, ledger cell), `drama validate S01E01`,
    and stop for premise review. Do not board the parked singer episode.
 3. **In ChatGPT or Gemini** (paste window): run the same `drama brief` command, paste the block,
    bring the reply back to Cursor. Chat is not storage.

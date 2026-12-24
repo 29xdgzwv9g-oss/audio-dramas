@@ -16,6 +16,7 @@ This file outranks any model’s “helpful” modernization. If a draft conflic
 ## Heroic throughline
 - Reject nihilistic “everyone is equally corrupt” noir.
 - The detective is a **good man under pressure** — flawed, lonely, stubborn — not an antihero who sneers at virtue.
+- He is jaded and guarded, with a thick shell grown from everything that has happened to him. He didn't give up. He strikes back at a relentless world by getting justice in the little ways he can, and he wants to be the one good light in it. Something like the superhero of a noir world: never the morally gray, typical noir detective, and never a goody two-shoes either.
 - Cases resolve with moral clarity even when institutions are rotten.
 - Strong, competent masculinity in the lead is allowed and desired. Do not “fix” him into embarrassment comedy or perpetual apology.
 
@@ -85,7 +86,9 @@ I keep Jack as the sole active first-person viewpoint, potentially for multiple 
 my second protagonist; her first-person sections are deferred with no debut date. Jack discovers Midnight is Mariko by the end of episode one. Secrets concern her actions; her surname remains separately protected.
 
 I preserve earned relationship changes between cases. Mariko's glamour and moral center coexist;
-coercion of innocents has consequences, and attraction does not excuse harm. The physical bearer
-certificate holds wealth and permits private bearer ownership as defined in `bearer-certificates.md`.
-I preserve physical tracking and transaction-pattern risks; wealth buys independence, not immunity.
-Earlier founding-issue privileges are superseded proposals. These decisions govern older examples throughout the bible.
+coercion of innocents has consequences, and neither attraction nor grief excuses harm.
+Mariko appears selfish and only out for herself, then softens toward Jack. She will destroy people who
+stand in her way, and she goes out of her way to protect innocents. She is never pure evil. What drives her is a small
+thing her dead sister wanted, and the contrast between that small goal and the destruction she causes
+is the point. On-mic she wants one page out of the debt book, as defined in `debt-book.md`. The bearer
+certificate plot is retired. These decisions govern older examples throughout the bible.

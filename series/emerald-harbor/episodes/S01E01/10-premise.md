@@ -1,66 +1,78 @@
 ---
-status: locked
+status: revised_awaiting_approval
 episode_id: S01E01
 title: "Find Midnight"
-note: "Locked 2026-09-12 after Showrunner story pass (Mariko Act 2B causality, early clue plants, cold-open cell aligned)."
+note: "Locked 2026-09-12; revised 2026-12-23 at the creator's request to replace the certificate plot. The earlier approval does not cover this version."
 ---
 
 # S01E01 — Find Midnight
 
 ## Logline
-Mariko hires Jack to find a missing woman named Midnight; the trail is bait to flush a bearer-certificate courier, and when Jack finds a real captive in the blast radius he has to choose the person over the story he was sold — while learning his client *is* Midnight.
+Mariko hires Jack to find a missing woman named Midnight. She really wants his loud questions to scare the debt book out of hiding. When a nineteen-year-old turns up chained on account of it, she has time to tear out one page: the one she has wanted for six years, or his.
 
-## Accepted direction (locked)
-Mariko presents Midnight as a separate woman in danger. The commission is designed to make Jack’s visible questions look like heat, forcing a courier to move her target fortune-bearing certificate. Someone who helped Midnight has been taken. Jack makes the rescue his priority. Mariko chooses rescue over intercepting the certificate. Jack discovers she is Midnight by fair clues. Captive safe; lie exposed; unfinished “why work together again.”
+## What Mariko wants, in one sentence
+"There's a book of everybody held by debt, and I want one page out of it."
 
-## Causal chain (locked)
+Jack and the listener take it for her own page. It is her dead sister's. **This episode never says so.** See `bible/debt-book.md` and the garden section of Mariko's card.
 
-### Captive
-- **Name:** Ren Hale — young Harbor runner / go-between (not a corp prince; a person who did Midnight a real favor).
-- **Relationship to Mariko:** Ren moved a sealed package for Midnight two nights ago and saw enough of the courier’s pattern to be dangerous. Mariko owes Ren protection; disclosing that to Jack would expose her operation and her alias.
-- **Who holds Ren:** A freelance repossession crew led by **Cole Reeves** — hired to pressure “Midnight” into surfacing, chasing the same certificate fortune. They are **not** the season recovery apparatus (crumb only).
-- **Why hold Ren:** Leverage. They believe Midnight will trade herself or information for Ren’s life. Clock: Ren moves to a worse site / “accident” if Midnight doesn’t show by tonight.
+## Causal chain
 
-### Courier
-- **Role:** Handler moving Mariko’s target bearer certificate between discreet berths.
-- **Why move tonight:** Jack asking loud questions about Midnight in broker spaces trips a standing protocol — *if Midnight is being hunted, relocate the instrument.* Mariko counted on that protocol.
-- **Trackability:** Vehicle/boat registered to a certificate pattern can be tailed in meatspace (cameras, pier traffic); the ledger won’t print Mariko’s name.
+### The book
+One old paper book, carried in a square box. It moves when somebody comes looking for it. No page, no claim.
 
-### Why Jack’s questions trigger the move
-Mariko seeds a trail that sends Jack into the **quiet broker lounge** and street contacts who report to Reeves’ watchers and the courier’s people. Competent PI heat looks like a raid coming. The move is causal, not magical.
+### Ren
+- **Ren Hale,** nineteen, bicycle runner. He signed a page for his mother's hospital bed.
+- Two nights ago he carried an empty letter to Pier Nine for Midnight, so she could see which door opened for it.
+- **Cole Reeves,** a debt collector, took him to make Midnight come in. She has until twelve. Ren's page is insured, so it pays either way.
+- Mariko believed the errand was safe. She heard last night that he'd been taken, and left her seeds on the table. She doesn't know where he is.
+- She hires the one detective who can't walk past a stray. She tells Jack the boy is weather, and she tells him it was only about the noise. Neither is true, and the show lets the listener work that out.
 
-### Rescue vs interception (same clock)
-Reeves’ deadline on Ren and the courier’s pier window land in the same hour. Mariko can be at the **rain pier** for the fortune or at the **dry-stack warehouse** with Jack. She chooses the warehouse. Fortune slips. Ren lives.
+### Why Jack's questions matter
+Jack asks for Midnight and the book out loud, everywhere. The book's owners take fright and put it on the boat at Pier Nine, which sails at twelve. That is what Mariko paid for.
 
-### Fair Midnight = Mariko clues (ordered; plant before pay)
-1. **Knowledge tell (plant: Dark Night; pay: Finale):** Mariko corrects a detail about Ren’s last job that Jack never told “the client” — only Midnight’s principal would know. Ren can confirm the same detail independently.
-2. **Physical corroboration (plant: Fun and Games; pay: Finale):** At a Midnight contact site, Jack finds a distinctive token / perfume-on-cloth; later it matches Mariko’s private coat (independent of voice).
-3. **Witness (plant: Fun and Games / Set-Up; pay: Finale):** A broker describes Midnight’s walk/height/manner in terms that lock to Mariko in the room with Jack — not a psychic leap.
-4. **Confrontation pay:** In the finale aftermath, Jack lays the three together; she does not insult him with a denial. No unseeded confession-only, no “I recognized her voice” alone.
+### The choice
+Same hour, two places. She goes to the pier and leaves Jack and Ren in the warehouse. She gets the book open for as long as it takes to tear out one page. She takes Ren's.
 
-### Season crumb
-Reeves’ crew mentions — or Ren overheard — a polished **recovery service** that “puts lives back together” with fine-print gratitude. Jack keeps the name-free flyer / phrase. Plants season antagonist silhouette without making Reeves the corp.
+The choice happens off-mic, so its proof comes into the room: she lays the page on a crate, Reeves reads the name, and she burns it. Without a page the crew has no claim and no pay, and they leave.
+
+### Fair Midnight = Mariko clues (all heard before they pay)
+1. **The wax.** Sc 4: Jack says the letter had a city stamp. The client corrects him: no stamp, red wax, nothing pressed in it. Sc 12: Ren says he lied to dispatch about the stamp.
+2. **The walk.** Sc 2, 6, 10: her heels take four steps and stop. Sc 3: the broker says that is how you know Midnight.
+3. **The seeds.** Sc 2, 4: something small and dry rattles in her pocket. Sc 8: three sunflower seeds in a row on Midnight's table.
+4. **Confrontation.** Sc 14: Jack lays the three together. She doesn't deny it.
+
+### What she costs people
+Three owners of one tower ruined, one dead. The guard at the pier crippled in one hand. Jack makes her hear about it.
+
+The owners and the guard were in her way. Ren was not, and she turns the whole night around to get him out. The people who only worked in the tower were paid to leave before it fell. She destroys people who stand in her way; she does not casually sacrifice innocents.
+
+### Crumbs (two)
+- The recovery service: a flyer from "a place that pays off your page for you. All you do is sign theirs."
+- The garden: the seeds, the tower, "a place in the sun." Nobody explains them.
 
 ## Story DNA
 ### A storyline
 - **Hero:** Jack Rainer
-- **Goal:** Find Midnight; then save Ren Hale before the clock runs out
-- **Obstacle:** The client built the trail to manipulate him; Reeves controls Ren; the Harbor sells privacy to people who don’t want to be found
-- **Stakes:** Ren’s life; Jack’s responsibility for the heat he brought; whether he stays a man who only trusts paper
+- **Goal:** Find Midnight; then get Ren Hale home before twelve
+- **Obstacle:** His client is using him; Reeves holds Ren and has the page to prove it
+- **Stakes:** Ren's life; whether Jack still lets himself care if people get home
 
 ### B storyline
 - **Hero:** Mariko (as client / as Midnight unseen)
-- **Goal:** Flush the courier and take the fortune-bearing certificate; keep Ren alive without burning her alias to Jack until she must
-- **Obstacle:** Jack’s competence and conscience; same-hour pier vs warehouse; her Need vs agenda
-- **Stakes:** Years of independence vs becoming the kind of person who lets Ren die for money; the cost of the lie once Jack knows
+- **Goal:** Scare the book into the open and tear out one page
+- **Obstacle:** One boy, the same hour, and a man who won't trade him
+- **Stakes:** Six years of work against somebody living
 
 ## Theme facet
-**Desire and deception without nihilism** — attraction and useful partnership can begin in a lie; the show refuses “everyone’s rotten.” Rescue is real. Trust is earned after.
+**Desire and deception without nihilism.** She says everybody is a price. Jack says not in this office. The night proves him right, and it costs her.
 
 ## Lead flaw under pressure
-Jack’s distance-as-mercy: he almost walks when the trail smells wrong; staying means owning what his questions cause.
+Jack’s distance-as-mercy: he almost walks when the trail smells wrong. He won't promise Ren he'll get home, and he won't come on Sundays.
 
-## Cell (locked)
+## What Jack is
+Jaded, guarded, and not beaten. He strikes back at a town that leans on people. He gets the kid out and won't take thanks for it. He doesn't let Mariko off.
+
+## Cell (unchanged)
 | Axis | Value |
 | --- | --- |
 | story_engine | escalating_lie |
@@ -71,20 +83,12 @@ Jack’s distance-as-mercy: he almost walks when the trail smells wrong; staying
 | theme_facet | desire and deception without nihilism |
 | ending_type | pyrrhic |
 
-Why this engine: Mariko’s “find Midnight” lie requires larger maintenance every time Jack gets closer to Ren and the truth.
-
-Why this cold open: street teach (rain, untracked car, Jack’s pencil) that pays when certificate-adjacent heat returns in Fun and Games / Midpoint — not a tour, not client-in-the-door before the Harbor exists.
+Why this cold open: a car with no owner and a box belted in like a child. Both come back.
 
 ## Reset / permanent change
-- **Returns:** Ren safe; weekly case closed; Harbor still raining.
-- **Persists (change budget):** Jack knows Mariko is Midnight; resentment + unfinished partnership question; certificate fortune escaped (no S1 acquisition); season crumb planted.
-
-## Pilot job (STC TV)
-Teach the Harbor (rain, Verified vs street, purchased privacy as *texture*), commit the audience to Jack’s method and moral north, make Mariko irresistible and dangerous, promise Blank-of-the-Week cases + Buddy Love friction — then pay the rescue and the reveal.
-
-## Guests / locations
-- Guests (thin YAML under `bible/characters/guests/`): Ren Hale; Cole Reeves; Courier.
-- Locations: loc-jack-office, loc-harbor-street, loc-broker-lounge, loc-dry-warehouse, loc-rain-pier.
+- **Returns:** Ren home and free of the book; weekly case closed; Harbor still raining.
+- **The one crack:** she took his page. She passes it off as nothing ("He had a nice face"), and nobody makes more of it tonight.
+- **Persists:** Jack knows Mariko is Midnight and knows what she did; her page is still in the book; both crumbs planted.
 
 ## Out of bounds
-No Katsura; no Mariko certificate acquisition; no Mist as solution; no omniscient Mariko cutaways; no recurring police captain; singer-case material stays parked.
+No Katsura; no sister, garden or lot said aloud; Mariko does not get her page; no Mist as solution; no omniscient Mariko cutaways; no recurring police captain; singer-case material stays parked.

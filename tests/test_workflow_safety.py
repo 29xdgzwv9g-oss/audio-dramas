@@ -160,7 +160,7 @@ def test_real_harbor_find_midnight_keeps_durable_locks():
 
     packet = build_pack(repo, "S01E01", "premise").render()
     assert "Find Midnight" in packet
-    assert "## Bearer Certificates" in packet
+    assert "## Debt Book" in packet
     assert "discovers it by the end of episode one" in packet
     assert "char-s01e01-singer" not in packet
     assert "Do not reveal Midnight as Mariko" not in packet

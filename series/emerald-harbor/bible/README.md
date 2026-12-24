@@ -16,14 +16,26 @@
 | --- | --- | --- | --- |
 | char-002-mariko | Mariko | ai | TBD |
 
+### Guest
+
+| Character | Name | Performer | Voice |
+| --- | --- | --- | --- |
+| guest-book-guard | The Guard | ai | TBD |
+| guest-broker | The Broker | ai | TBD |
+| guest-cole-reeves | Cole Reeves | ai | TBD |
+| guest-ren-hale | Ren Hale | ai | TBD |
+
 ## Locations
 
 | Location | Name | Type |
 | --- | --- | --- |
+| loc-broker-lounge | Quiet broker lounge | interior |
+| loc-dry-warehouse | Dry-stack warehouse (Stacks edge) | interior |
 | loc-harbor-street | The Harbor Streets | exterior |
 | loc-hired-studio | The Hired Studio | interior |
 | loc-jack-office | Jack's Office | interior |
 | loc-nightclub | The Nightclub | interior |
+| loc-rain-pier | Private rain pier | exterior |
 | loc-shuttered-shop | The Shuttered Shop | exterior |
 
 ## Factions
@@ -32,4 +44,4 @@ No factions yet.
 
 ## Pronunciation
 
-9 entries recorded.
+18 entries recorded.
