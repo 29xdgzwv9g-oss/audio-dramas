@@ -67,7 +67,7 @@ Twelve. The boat horn goes. Jack stands in front of the kid. The door opens: Mar
 She burns the page. Jack puts Reeves down. She asks the crew who is paying them now, and they leave. Ren goes free and hands over the flyer. Jack lays out the wax, the walk and the seeds. He asks why she picked him; she says he was cheap and that it was only about the noise. She says what she wants in one sentence, and that she had time for one page. Jack assumes hers is still in the book. She lets him. He asks whose blood it is, and it matters. **Played in scene.**
 
 ### Final Image
-The guard will live and lose the use of a hand. Jack tells her she'll answer for the tower. She tells him to buy a shoe. One sunflower seed on the floor by her chair. He never once saw her eat one.
+The guard will live and lose the use of a hand. Jack tells her she'll answer for the tower. Ren's bicycle is in his hall, waiting for a wheel, and nobody is paying him for it. She tells him to buy a shoe. One sunflower seed on the floor by her chair. He never once saw her eat one.
 
 ## Audio pass notes
 - **Signature Foley:** four steps and a stop; the seed rattle; pencil; lighter and burning paper; one seed on wood.

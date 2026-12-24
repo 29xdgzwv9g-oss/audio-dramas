@@ -69,6 +69,9 @@ The owners and the guard were in her way. Ren was not, and she turns the whole n
 ## Lead flaw under pressure
 Jack’s distance-as-mercy: he almost walks when the trail smells wrong. He can't bring himself to promise Ren he'll get home, and then he promises to come on Sunday.
 
+## What Jack is
+A good man doing what little good he can. He goes back for the bicycle. He is civil to people who don't deserve it, and he doesn't give up on Mariko or let her off.
+
 ## Cell (unchanged)
 | Axis | Value |
 | --- | --- |

@@ -18,6 +18,7 @@ Series regular. Full bible card for AI consistency. Episode packets use thin exc
 ## Core W/N/L
 - **Concept:** Analog private investigator in Emerald Harbor who takes dangerous crimes and private intrigues, including identity crimes.
 - **Public role / cover:** Discredited-but-still-working PI; the man you hire when the Verified world won’t help. Office in the city’s margins (Stacks-adjacent; exact address per episode).
+- **Who he is at bottom (creator direction, 2026-12-23):** A hard-boiled detective who is trying to do what little good he can in the world. Something like the superhero of a noir world, and never the morally gray, bitter detective the genre is known for. Columbo is the comparison for his decency and persistence only; don't borrow that character's mannerisms or lines.
 - **Private wound (LOCKED):** He promised men under his care they would live; some died believing him.
 - **Need (LOCKED):** To allow attachments that are not only duty, protection, or a wrong to fix.
 - **Want:** Solve the case in front of him; slowly assemble the longer case against whoever weaponizes identity. (Season prize TBD on season compact — Jack has no separate “agenda prize” like Mariko’s page in the debt book.)
@@ -69,7 +70,10 @@ Coat joke = deflect personal bait. Then plain case ask. Weather = we’re done t
 > The Mist leans in like a bartender who’s heard too many last words. For a breath I’m eloquent — debts and ghosts and the soft arithmetic of survivors — then I shut it. Ornate is a luxury. Luxury gets men killed.
 
 ## Personality (keepers)
-- **Cynical idealist:** Deeply cynical about systems; stubborn buried belief that truth and the vulnerable still matter.
+- **Decent, and it shows:** He is courteous to frightened people, remembers the small thing they lost, and goes back for it. The good he does is small and real: a bicycle wheel, a Sunday visit.
+- **Persistent:** He wins by not leaving. He asks one more question, and he comes back.
+- **Cynical idealist:** He doubts systems, never people's worth. The belief that truth and the vulnerable still matter is out in the open in what he does, even when he won't say it.
+- **Thinks better of people than they do themselves,** Mariko included, and he is sometimes wrong. He still holds them to what they did.
 - **Stoic / guarded:** Masculine stoicism as default shield; vulnerability leaks through action and sensory cost, not therapy talk.
 - **Independent:** Distrusts large organizations; values autonomy; still keeps a personal code under pressure.
 - **Dry dark humor:** Coping mechanism; understated; never undercuts every sincere beat.
@@ -126,7 +130,7 @@ Growth direction (authorial, not a speech): learn that non-duty attachment is no
 - Describe tech by what it *does* to people, not manuals.
 - Morality is lived: protect the vulnerable, chase truth, keep his word — no speeches.
 - When Mist hits: sound wrongness → body cost → what he narrates seeing. Never tidy ontology lecture.
-- Ban: MCU undercut after sincerity; “as a man I must unlearn…”; turning analog preference into Luddite sitcom.
+- Ban: bitterness as a personality; enjoying violence; contempt for clients, victims or the weak; trading one person for another; MCU undercut after sincerity; “as a man I must unlearn…”; turning analog preference into Luddite sitcom.
 
 ## Series function
 - Audience surrogate body in the Harbor: we hear rain, Mist wrongness, and moral cost through him.
@@ -152,7 +156,8 @@ Growth direction (authorial, not a speech): learn that non-duty attachment is no
 
 
 ## Current foundation
-I write Jack as a cynical idealist and sole active first-person narrator. His analog methods
+I write Jack as a good man doing what little good he can: a cynical idealist whose doubt is for systems
+and whose faith is in people. He is the sole active first-person narrator. His analog methods
 can catch what a system misses, but reliable technology can catch what he misses. His distrust
 can cost time, unfairly distance an ally or refuse effective help. Learning discernment does not
 require implants. Jack discovers Mariko works as Midnight at the pilot’s end; later actions can remain unknown to him.

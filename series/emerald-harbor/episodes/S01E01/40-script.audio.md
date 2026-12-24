@@ -451,10 +451,6 @@ REEVES: The noise in the lounge gave us all a fright. We thought it best to move
 
 NARRATION: I'm watching her when he says it. Her hand goes to the coat pocket and closes. She looks like a woman whose horse came in.
 
-JACK: You wanted it moved. That's what the shouting was for.
-
-MARIKO: You were very good.
-
 JACK: They'll kill him at twelve. You've got money. You've got a silver tongue. Stay here and use them.
 
 MARIKO: What does he owe?
@@ -471,9 +467,9 @@ REN: Miss? Please.
 
 MARIKO: Don't look at me, darling. I'm not the one you want. I never have been.
 
-JACK: You walk out of here, you know what you are.
+JACK: Stay anyway. You're better than you let on.
 
-MARIKO: I've always known. You're the one who keeps being surprised.
+MARIKO: I'm exactly what I keep telling you I am. Do try to listen.
 
 SFX: heels leaving, quicker than before. No stop this time. The warehouse door. Rain.
 
@@ -569,13 +565,9 @@ SILENCE: 900
 
 NARRATION: So I've found Midnight. I found her in my own office, at nine o'clock tonight, and she paid me in advance. She's down at Pier Nine, getting whatever it is she wants, and the price is sitting next to me in bicycle clips.
 
-REN: You all right, Mister Rainer?
+REN: Did you find her, Mister Rainer?
 
-JACK: I just finished a job.
-
-REN: Did you find her?
-
-JACK: Yes. Don't think about it.
+JACK: Yes. Don't you worry about it.
 
 SFX: far off, a harbor clock begins to strike.
 
@@ -653,7 +645,7 @@ REEVES: Take it off her! Take it--
 
 SFX: boots; a crate goes over; a hard punch; a man goes down.
 
-JACK: Stay down. I've had a long night and I liked that.
+JACK: Stay down. Please. It's been a long night for everybody.
 
 MARIKO: You three. Is anybody paying you for him now? There's no page. That makes it plain murder, and I don't think Mister Reeves has a form for that.
 
@@ -750,6 +742,16 @@ JACK: Somebody had to. And there's a man dead over that tower. You're going to t
 MARIKO: Not tonight.
 
 JACK: No. But you are.
+
+MARIKO: There's a bicycle in your hall.
+
+JACK: It was behind the dry-stacks. It needs a wheel. I've got till Sunday.
+
+MARIKO: Nobody's paying you for that.
+
+JACK: No.
+
+SILENCE: 600
 
 MARIKO: You could ask why I came back.
 
