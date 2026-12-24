@@ -1,4 +1,4 @@
-# Emerald Harbor — AI routing map
+# Rainer & Midnight: AI routing map
 
 Where to go. Do not invent a second knowledge base.
 
@@ -6,6 +6,9 @@ Where to go. Do not invent a second knowledge base.
 | Need | Path |
 | --- | --- |
 | What stage is live | `WORKING-STATE.md` |
+| How the show runs for decades | `framework/long-run.md` |
+| Which rung each slow story is on | `bible/long-clocks.md` |
+| Where it's all going | `arcs/long-arcs.md` |
 | How to feed any model | `framework/workflow/model-handoff.md` |
 | Pipeline stages / prompts | `prompts/README.md` |
 | Bible vs packets | `framework/workflow/bible-and-packets.md` |

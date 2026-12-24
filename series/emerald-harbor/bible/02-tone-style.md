@@ -21,6 +21,8 @@ The Shadow (radio/pulp sincerity), pulp magazine adventure (Black Mask / early h
 - Dry deadpan / Leiber-sharp turns that do not joke away feeling
 - Sensory audio first (heard / smelled / touched / silence that means something)
 
+**Big, and meant:** campy is welcome when it's played completely straight. The test: would the character be hurt if you laughed? Then don't let the script laugh first.
+
 **Not:**
 - Shakespeare / Jacobean (thee, thou, ornate clause piles)
 - Tolkien / high-fantasy landscape poetry

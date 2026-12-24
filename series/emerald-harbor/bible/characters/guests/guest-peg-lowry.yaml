@@ -1,0 +1,31 @@
+schema_version: 1
+character_id: guest-peg-lowry
+name: Peg Lowry
+aliases:
+- PEG
+role: guest
+status: active
+performer: ai
+concept: Writer of The Night Warden for nineteen years. Pays Jack ten dollars a Thursday to tell her what
+  things sound like. They've never met.
+flaw: Tells people the truth as if it were a present.
+want: To finish the Warden, and to get Jack to dinner.
+need: ''
+broken_compass: ''
+relationships: {}
+speech:
+  diction: Newsroom fast. Questions.
+  rhythm: Rattles, over typing.
+  sentence_length: Short.
+  verbal_tics:
+  - Steals a good line and says so.
+  signature_phrases: []
+  never_says:
+  - a wink at her own work
+voice:
+  provider: TBD
+  voice_id: TBD
+  settings: {}
+  notes: Cast when the show is voiced.
+first_appearance: S01E04
+notes: Killed in the first scene.

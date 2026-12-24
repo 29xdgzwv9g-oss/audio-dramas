@@ -17,7 +17,7 @@ Can Jack and Mariko defeat those who trade in human identities without making ow
 **Stakes in plain speech:** Freedom of self — and whether their bond stays chosen partnership rather than another form of ownership (corp papers/debt/personas, **or** him managing her as a case / her binding him with leverage).
 
 ## Antagonist Force
-- **Who:** A corporate “rescue” / recovery apparatus with predatory agents (specific corp name **flexible** until locked).
+- **Who:** A corporate “rescue” / recovery apparatus with predatory agents (specific corp name **flexible** until locked). Proposed 2026-12-24: its clinic is Pickett House, and its face is the Caseworker.
 - **Method:** Genuinely restore stolen or broken lives, then convert gratitude and contractual debt into obedience and continuing control.
 - **Lie:** “If we gave your life back, you owe us its use.”
 - **Contrast:** Jack helps without a predatory backend — the season’s moral silhouette.
@@ -45,20 +45,27 @@ Their separate objectives become impossible to keep apart: the debt book is the 
 ## Finale promise
 Jack secures a concrete defeat of the **season** identity operation; Mariko loses a second chance at the page because she helps him, **without abandoning it**. Mutual reliance costs them; the larger corporate power can survive for later seasons. No surname reveal required. No lie upgrade required unless separately approved.
 
-## Crumb ledger
-| Ep | Crumb spent | Resulting lock |
-| --- | --- | --- |
-| 01 | Name-free recovery-service flyer/phrase via Ren/Reeves orbit (unnamed corp) | Season antagonist silhouette planted |
-| 02 |  |  |
-| 03 |  |  |
-| 04 |  |  |
-| 05 (hinge) |  |  |
-| … |  |  |
+## The thirteen cases (proposed 2026-12-24, awaiting approval)
 
-## Episodes at a glance
-| Ep | Case title | Mystery question (short) | Status |
-| --- | --- | --- | --- |
-| 01 | Find Midnight (working) | Who is Mariko actually asking Jack to save? | premise development |
+| Ep | Title | Shape | The case | What moves slowly | State |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **Find Midnight** | The client's lying | A woman in a dark blue coat pays Jack to find somebody called Midnight. She'd like him to be loud about it. | The debt book, the seeds. | script, retuned |
+| 2 | **The Fighter Who Won** | One night | Lou Tanaka falls down for a living. Tonight the other man fell first, and somebody has to pay for it by six. | Nothing. Most weeks should be like this. | script |
+| 3 | **The Widow's Telephone** | Somebody's gone | A widow's dead husband has stopped telephoning. She always knew it wasn't him, and she's worried about whoever it was. | The Caseworker. Mariko's stolen voice. | script |
+| 4 | **Dead Air** | We know who did it | The city's favorite radio hero shot his writer while a million people were listening to him on the air. | Another tower owner falls. | script |
+| 5 | **The Thief Who Put It Back** | The job | A safecracker has stolen the wrong thing, and hires Jack and Mariko to help him break back in and return it. | The hinge. It's the key to the box that holds the debt book. Jack needs the book whole, and she needs one page. | idea |
+| 6 | **Paid in Crabs** | The light one | A fishing boat's crew can only pay Jack in live crabs, and somebody keeps letting the crabs out. | Nothing. Mariko won't share a taxi with them. | idea |
+| 7 | **The Last Tram Up the Hill** | Nobody can leave | The Mist stops a tram halfway up. There are eight people on it when the lights go out, and seven alive when they come on. | Mariko sits up all night with a frightened child, and denies it. | idea |
+| 8 | **The Man Who Didn't Enter** | Who did it? | On bell night the winner runs. He never put his name in. | Somebody chose him. Jack knows it and can't prove it. | idea |
+| 9 | **What Lou Owes** | Who did it? | Lou Tanaka's bad eye has been mended for nothing. Then a night watchman dies, and Lou can't say why he was holding the door. | The recovery service calls in a favor from somebody Jack saved. | idea |
+| 10 | **Come Back Tomorrow** | The one he loses | A frightened girl asks Jack to walk her home. It's late, and he tells her to come back tomorrow. | It's his fault, and it can't be fixed. | idea |
+| 11 | **Closed Until Further Notice** | Somebody's gone | Jack's shut the office. The seven-year-old from the third floor puts a nickel through the letter slot, and wants her father found. | He opens the door again. That's all. | idea |
+| 12 | **The Kindest People in the Harbor** | The job | Mariko checks into Pickett House as a patient, and on the third day she stops sending messages. | Finale, part one. He goes in after her. | idea |
+| 13 | **One Good Light** | One night | Forty lonely people pick up the telephone at twenty to twelve, and this time somebody tells them the truth. | Finale, part two. The service is stopped. Mariko has the debt book within reach, and lets it go by to get Jack out. | idea |
+
+Nine of the thirteen are only cases. Four move the season: 3, 5, 12 and 13. No regular dies.
+
+The nine stops on Jack's beat, which the creator approved on December 23, don't count as new recurring characters. The Caseworker is the season's one.
 
 ## Parked (NOT canon — see proposals packet)
 - Innocent-girl last-second save as finale shape

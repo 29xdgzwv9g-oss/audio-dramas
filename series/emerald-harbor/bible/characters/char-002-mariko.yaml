@@ -11,8 +11,9 @@ performer: ai
 
 concept: >
   Information broker and forged-persona specialist who works the Harbor as Midnight. Glamorous,
-  dangerous, intelligent; her femininity is the instrument, not the apology. Appears selfish and only
-  out for herself, then softens toward Jack.
+  dangerous, intelligent, funny, about thirty; her femininity is the instrument, not the apology. Appears
+  selfish and only out for herself, then softens toward Jack. The look never changes: razor-cut black bob, long
+  dark blue coat with a red lining, one black glove on the left hand, Jack's stolen lighter.
 flaw: "Treats intimacy as exposure; manages people with forged dependency."
 want: >
   Preserve Jack as an independent investigator she can still work with, even when binding him would
@@ -38,6 +39,8 @@ speech:
     - "Measured silence instead of an answer."
     - "Restates a request as a price."
     - "Courtesy that narrows the other party's options."
+    - "Makes the first move, enjoys the result, and leaves."
+    - "One crack an episode, covered at once with a joke."
   signature_phrases: []
   never_says:
     - "an academic or identity-seminar register"
@@ -55,6 +58,8 @@ voice:
 
 first_appearance: S01E01
 notes: >
+  Sounds: heels, four steps and a stop; a glove drawn off one finger at a time; the lighter that misses once.
+  Each episode: one move on Jack, one moment of real danger, one crack. Nothing explicit.
   Secret family name Katsura remains gated. Jack discovers Mariko works as Midnight by the end of episode one.
   She is the second protagonist; her first-person viewpoint is deferred with no debut date.
   She wants one page out of the debt book and lets everyone assume it is her own (see debt-book.md).

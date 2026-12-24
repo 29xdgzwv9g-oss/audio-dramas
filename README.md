@@ -1,8 +1,10 @@
-# Emerald Harbor
+# Rainer & Midnight
+
+*One good light.*
 
 A production system for a long-running audio drama written mostly by AI, and the show it produces.
 
-**Emerald Harbor** is a heroic pulp noir procedural: in a rain-choked megaport where faces can be
+**Rainer & Midnight** is a heroic pulp noir procedural set in the city of Emerald Harbor: in a rain-choked megaport where faces can be
 stolen, analog PI Jack Rainer takes the dangerous cases the Verified world ignores, with dangerous help
 from the information broker who calls herself Midnight. Jack narrates in first person, present tense.
 The creator performs Jack; every other voice is synthesised (ElevenLabs at export). The design target
@@ -48,6 +50,8 @@ stops an unattended writer escalating until there is no premise left to reset to
 
 ## The method
 
+**Start with `framework/long-run.md`:** how this show is meant to run for decades. Decide the truth first, then let it out by the spoonful. The beats below come second.
+
 Structure follows *Save the Cat! Writes for TV* by Jamie Nash, encoded as data in `framework/stc-tv/` at
 three scales: the fifteen beats for an episode, the same beats at season scale placed as fractions of the
 season, and again across a planned multi-season run. Franchise types, pillar beats, single-scene beats
@@ -68,7 +72,7 @@ That is one `performer` field per character, and it can be recast later because 
 each line. `framework/narration-doctrine.md` is the series-agnostic method; Emerald Harbor's live
 settings are `series.yaml` plus Jack's character file.
 
-S01E01 is **Find Midnight**, stage `slotted`. Jack starts unaware that Mariko is Midnight and discovers
+S01E01 is **Find Midnight**. S01E02 to S01E04 have full scripts, held at `slotted` until approved. All four wait for the creator's yes. Jack starts unaware that Mariko is Midnight and discovers
 it by the finale through fair clues. The Singer’s Consent package is parked and is not this episode.
 
 ## Where the work lives

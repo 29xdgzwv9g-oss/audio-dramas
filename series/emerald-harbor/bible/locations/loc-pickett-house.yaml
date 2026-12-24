@@ -1,0 +1,12 @@
+schema_version: 1
+location_id: loc-pickett-house
+name: Pickett House
+type: interior
+status: active
+description: The recovery service's clinic, built over a filled-in basin. A fire, flowers, thick carpet,
+  and a low voice on a telephone behind every door.
+story_use: Kindness that keeps the receipt.
+sound_bed: fire in a grate, soft shoes on carpet, murmuring behind doors
+sound_cues:
+- switchboard click
+first_appearance: S01E03

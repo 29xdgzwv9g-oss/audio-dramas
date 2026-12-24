@@ -91,4 +91,13 @@ invariants:
     kind: never
     severity: error
     tripwires: ["cured of", "no longer believes that distance"]
-
+  - invariant_id: inv-war-stays-unexplained
+    rule: "The war is never explained. All the audience gets is Jack's bit of a limp. No arc, clue, reveal, comrade, letter, flashback or recording, and no true answer about the leg."
+    kind: never
+    severity: error
+    tripwires: ["during the war", "war wound", "how he got the limp", "old comrade"]
+  - invariant_id: inv-played-straight
+    rule: "Big and stylish is welcome, and it's always meant. No line winks at the listener or apologizes for the show."
+    kind: always
+    severity: error
+    tripwires: []

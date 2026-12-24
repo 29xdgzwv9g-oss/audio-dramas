@@ -24,4 +24,8 @@ threads:
     scope: series
     status: advancing
     summary: "The private hunt Jack assembles case by case."
-
+  - thread_id: thr-stolen-voice
+    title: "Mariko's stolen voice"
+    scope: series
+    status: open
+    summary: "Somebody recorded Mariko saying something she meant, and copies of it are for sale. Jack has had one in his hand and didn't play it. Who took it, and who she was talking to, stay shut in season one. (Proposal, 2026-12-24.)"

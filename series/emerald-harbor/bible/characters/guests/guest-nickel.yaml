@@ -1,0 +1,33 @@
+schema_version: 1
+character_id: guest-nickel
+name: Nickel
+aliases:
+- NICKEL
+role: recurring
+status: active
+performer: ai
+concept: Runs the newsstand at the foot of the tram hill, and is Jack's best informant. Sells to the other
+  side too, and says so.
+flaw: Never picks a side.
+want: To be first with it.
+need: ''
+broken_compass: ''
+relationships: {}
+speech:
+  diction: Newspaper headlines, spoken aloud. Prices.
+  rhythm: Quick, hard stops.
+  sentence_length: Very short.
+  verbal_tics:
+  - Answers in headlines.
+  - Something is always worth a nickel.
+  signature_phrases: []
+  never_says:
+  - a feeling
+  - a long sentence
+voice:
+  provider: TBD
+  voice_id: TBD
+  settings: {}
+  notes: Cast when the show is voiced.
+first_appearance: S01E02
+notes: One of the nine regular stops the creator approved on December 23. The headline habit is a proposal.

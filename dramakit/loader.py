@@ -38,6 +38,7 @@ EPISODE_DIR_RE = re.compile(r"^S\d{2,}E\d{2,}$")
 SEASON_ARC_RE = re.compile(r"^season-(\d{2,})\.arc\.yaml$")
 
 #: Episode file names, by pipeline stage.
+TRUTH_FILE = "05-truth.md"
 PREMISE_FILE = "10-premise.md"
 BEATS_FILE = "20-beats.md"
 #: Thin voice packet for the episode's speakers. Optional; included in writing packs when present.

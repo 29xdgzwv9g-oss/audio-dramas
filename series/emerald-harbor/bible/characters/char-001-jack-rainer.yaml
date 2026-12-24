@@ -17,7 +17,8 @@ performer: human
 concept: >
   Analog private investigator in Emerald Harbor who takes dangerous crimes and intrigues, including stolen faces, forged
   personas, people erased behind masks. Jaded and guarded, with a thick shell; he never gave up, and
-  strikes back by getting justice in small ways. Never morally gray, never a goody two-shoes.
+  strikes back by getting justice in small ways. Never morally gray, never a goody two-shoes. Reads as cool:
+  unhurried, dry, smokes and drinks, quick and quiet in a fight, a bit of a limp nobody explains.
 flaw: >
   Isolation; self-medication; refuses help until late; tech blind spots that force a dependence he
   resents.
@@ -47,6 +48,8 @@ speech:
     - "Answers personal questions with the case, the rain, or the drink."
     - "Deadpan line that might be a joke or a threat."
     - "Notices physical fact before emotional interpretation."
+    - "Plays slower than he is. Asks the small dull question."
+    - "A daft answer if anybody asks about the leg."
   signature_phrases: []
   never_says:
     - "MCU ping-pong quips"
@@ -55,6 +58,7 @@ speech:
     - "nihilist sermons that virtue is naive"
     - "Mariko's brand of wit"
     - "hustle-culture or influencer metaphor"
+    - "anything about the war, or how he got the limp"
 
 voice:
   provider: "TBD"
@@ -68,5 +72,7 @@ voice:
 first_appearance: S01E01
 notes: >
   Narration lock: first person is the show's spine, present tense, sensory, weary. Metaphor domain is
-  weather, docks, guns, debts, animals, old tools, mud, paper, smoke.
+  weather, docks, guns, debts, animals, old tools, paper, smoke. THE WAR IS NEVER EXPLAINED (creator,
+  2026-12-24): all the audience gets is a bit of a limp. Sounds: a step and a drag; a lighter that misses
+  once and catches on the second. In a fight he puts the light out first.
 

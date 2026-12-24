@@ -1,0 +1,11 @@
+schema_version: 1
+location_id: loc-peg-apartment
+name: Peg Lowry's Apartment
+type: interior
+status: active
+description: Paper, ashtrays, a typewriter, a table laid for one.
+story_use: Used once.
+sound_bed: a small room, neighbors in a hallway
+sound_cues:
+- typewriter roller
+first_appearance: S01E04

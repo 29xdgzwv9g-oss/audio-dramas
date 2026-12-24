@@ -1,0 +1,11 @@
+schema_version: 1
+location_id: loc-ito-room
+name: The Second Floor Back
+type: interior
+status: active
+description: One tidy room and its stairwell. A pipe carries the kitchen up.
+story_use: You can hear everything from here.
+sound_bed: one clock, a pipe in the wall, rain on a skylight
+sound_cues:
+- tuning fork
+first_appearance: S01E03

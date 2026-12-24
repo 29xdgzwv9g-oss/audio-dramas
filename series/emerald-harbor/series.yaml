@@ -1,6 +1,7 @@
 schema_version: 1
 series_id: emerald-harbor
-title: "Emerald Harbor"
+# The show was named on 2026-12-24. The city in it is still Emerald Harbor, and the folder keeps its old id.
+title: "Rainer & Midnight"
 status: production
 
 # Structured mirror of the locks in bible/. Those prose documents are the authority on
