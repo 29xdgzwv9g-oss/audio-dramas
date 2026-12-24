@@ -13,7 +13,7 @@ note: "Proposal of 2026-12-24. Not approved."
 - **Set up:** Lou explains his trade, politely, and won't have a drink because he's in training.
 - **Catalyst:** He beat me to it. If nobody claims the ticket by six, Crisp will say it was Lou's.
 - **Debate:** Jack offers him a boat out. Lou has left by the back for six years.
-- **Break into 2:** Two men on the stairs; Jack puts out the light, wins, and takes Lou out by the front.
+- **Break into 2:** Two men on the stairs; Jack puts out the light, frightens them more than he hits them, and takes Lou out by the front.
 - **B story:** Mariko, rich and insufferable, dresses his cut in the back of a car.
 - **Fun and games:** Nickel sells the buyer: young, wintergreen, a pencil in his fist, an X.
 - **Midpoint:** Lou can't write, and the ticket is in his own robe.

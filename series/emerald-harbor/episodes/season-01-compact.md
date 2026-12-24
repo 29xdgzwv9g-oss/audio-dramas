@@ -63,6 +63,8 @@ Jack secures a concrete defeat of the **season** identity operation; Mariko lose
 | 12 | **The Kindest People in the Harbor** | The job | Mariko checks into Pickett House as a patient, and on the third day she stops sending messages. | Finale, part one. He goes in after her. | idea |
 | 13 | **One Good Light** | One night | Forty lonely people pick up the telephone at twenty to twelve, and this time somebody tells them the truth. | Finale, part two. The service is stopped. Mariko has the debt book within reach, and lets it go by to get Jack out. | idea |
 
+Fights are kept for where they count. The season's one real shoot-out is proposed for episode 9, on the docks, at the door Lou was holding.
+
 Nine of the thirteen are only cases. Four move the season: 3, 5, 12 and 13. No regular dies.
 
 The nine stops on Jack's beat, which the creator approved on December 23, don't count as new recurring characters. The Caseworker is the season's one.

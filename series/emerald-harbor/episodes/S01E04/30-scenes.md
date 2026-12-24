@@ -99,7 +99,7 @@ Taken from the finished draft.
 @storyline: A
 
 - **Conflict:** The shop's burning, and she won't leave the spools.
-- **Turn:** proof → ashes
+- **Turn:** the man with the can, or the door → proof lost, both alive
 
 ## SCENE 10 — THAT WAS STUPID
 @location: loc-harbor-street

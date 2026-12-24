@@ -99,7 +99,7 @@ Taken from the finished draft.
 @storyline: A
 
 - **Conflict:** Crisp has what he needs; Jack has one good question.
-- **Turn:** caught → shut in
+- **Turn:** free to go → walks into the ice with Lou
 
 ## SCENE 10 — THE ICE ROOM
 @location: loc-ice-room

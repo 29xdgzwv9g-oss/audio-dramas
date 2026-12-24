@@ -345,11 +345,17 @@ SFX: cloth dropped.
 
 JACK: Evening. I left my hat.
 
-SFX: a wet sheet, snapped open and thrown. A man swearing inside it. A blow; the sheet goes down. The other one comes in quick, low, into the bad leg. A bin goes over. A kick, a yell, bottles. Then a hard, flat crack, and a body on wet stone.
+SILENCE: 1300
+
+NARRATION: I listen for them. That's how I've lasted. A man's going to hit you, his shoe tells you first.
+
+SFX: rain. The vent. No footsteps at all.
+
+SFX: one flat crack. A body on wet stone.
 
 SILENCE: 900
 
-NARRATION: The stone's cold. I got one of them. The other one's kneeling on my neck, and he's sorry about it. He says so.
+NARRATION: The stone's cold. I never heard him move. He's kneeling on my neck, and he's sorry about it. He says so.
 
 SFX: an umbrella, opened. Rain on it, close.
 

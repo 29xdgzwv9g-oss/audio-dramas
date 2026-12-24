@@ -359,11 +359,17 @@ JACK (loud): Midnight's after the book. Anybody want to tell me where it is befo
 
 SILENCE: 900
 
-SFX: heavy steps; cloth bunched in a fist. Two short blows, close together. A large man goes through a small table.
+SFX: a chair, pushed back. Heavy steps, coming over. They stop, very close.
 
-BROKER: That is a customer, Mister Rainer.
+JACK (quiet): Sit down.
 
-JACK: He's resting.
+SILENCE: 1200
+
+SFX: the steps, going away again. A chair takes the weight.
+
+BROKER: That gentleman breaks legs for a living, Mister Rainer.
+
+JACK: I've got one already.
 
 MARIKO (low): Do that again.
 
@@ -653,7 +659,7 @@ SFX: old paper catching, a quick rush of flame.
 
 REEVES: Take it off her! Take it--
 
-SFX: boots. A lamp kicked over, and glass. Then no voices, only cloth and breath. Three short blows. A man goes down hard.
+SFX: boots. A lamp kicked over, and glass. One blow. A man goes down hard.
 
 JACK: Stay down. I've been saving that one.
 

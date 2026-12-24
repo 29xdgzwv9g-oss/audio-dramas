@@ -185,15 +185,29 @@ SFX: a light bulb squeaks in its socket. A tick. Dark.
 
 SILENCE: 900
 
-SFX: the feet stop. Teeth click, twice. The feet come on, slower. Then a stair tips under somebody's boot, with a crack.
+SFX: the feet stop. Teeth click, twice. The feet come on, slower.
 
-SFX: one body moving, fast, uneven, a step and a drag. A fist into a stomach. A long clatter downward. Cloth tearing. Two short blows and a third. A knife skittering on boards. Something heavy goes down one whole flight, and lies there and groans.
+JACK (easy, in the dark): Evening, boys. Mind the ninth one. It's loose.
+
+SILENCE: 1100
+
+SFX: two men, not moving. One of them breathing through his mouth.
+
+JACK: That's it. You're on it.
+
+SFX: a stair tips under a boot, with a crack. A man goes down one whole flight, and lies there and groans.
 
 SILENCE: 700
 
+SFX: a step and a drag, coming down to them in no hurry. One stair. Another.
+
+SFX: a knife, opened. A rush in the dark. Cloth tearing. One blow, and something heavy sits down.
+
+SFX: the other man's feet, going. Down, and down, and the street door.
+
 SFX: the bulb, turned back. A tick.
 
-NARRATION: One of them's on the third-floor landing, asleep. The other one's leaving, on his hands. I've got a cut on the ribs, and my own blood on my last clean shirt. My leg would like a word.
+NARRATION: The one with the knife is on the third-floor landing, asleep. I've got a cut on the ribs, and my own blood on my last clean shirt. My leg would like a word.
 
 LOU: You got to six.
 
@@ -379,9 +393,17 @@ CRISP: You're a funny man. I like you. Do you know this room? It's never been wa
 
 JACK: And me?
 
-CRISP: You I'm sorry about. Four hours, is it? Whatever's still warm at six, we'll talk to.
+CRISP: You? You go home, my friend. Nobody's paid me for you. I'd only ask you to forget it.
 
-SFX: a scuffle, short; a punch, and a man swears; three more blows, dull. A heavy door dragged. It shuts like a safe. A bolt.
+SILENCE: 900
+
+NARRATION: There are five of them, and the door to the street's open behind me. I can feel the rain on my neck. Ten minutes ago I'd have said he did it.
+
+JACK: I've got a good memory.
+
+CRISP: What a pity. Four hours, is it? Whatever's still warm at six, we'll talk to.
+
+SFX: a step and a drag, going in. Lou's heavy feet, after. A door dragged. It shuts like a safe. A bolt.
 
 ## SCENE 10 — THE ICE ROOM
 @location: loc-ice-room
@@ -619,7 +641,9 @@ MARIKO (very low): Get up, you beautiful old man.
 
 SFX: canvas creaking. One knee. A breath like a saw. Feet.
 
-SFX: gloves, gloves, gloves. Down again. Up again, sooner. Men's voices now, Crisp's own men, all of them shouting for the wrong side.
+JACK: That's twice! Stay up, Lou!
+
+SFX: gloves, gloves, gloves. A big body on canvas, and up again, sooner. Men's voices now, Crisp's own men, all of them shouting for Lou.
 
 JACK: Ten seconds! Stand there, Lou! That's all it is! Just stand there!
 

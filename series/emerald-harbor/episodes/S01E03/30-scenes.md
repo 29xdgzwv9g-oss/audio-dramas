@@ -99,7 +99,7 @@ Taken from the finished draft.
 @storyline: A
 
 - **Conflict:** The door that isn't locked has two men on it.
-- **Turn:** a fight → what his own mouth did
+- **Turn:** he can't hear them coming → what his own mouth did
 
 ## SCENE 10 — IT'S ONLY A HOUSE
 @location: loc-ada-kitchen

@@ -25,9 +25,11 @@ Bebop and Columbo are for the feeling only. Never use their characters, looks, l
 **How that plays (proposed):**
 - **He's easy in his skin.** He doesn't hurry, he doesn't raise his voice, and he isn't trying to impress
   anybody. He's most relaxed when a room turns dangerous.
-- **He's good in a fight, and it's quick.** One or two moves, then it's over. He likes to put the light out
-  first: he knows the stairs and they don't. We hear breath, cloth, a step and a drag, and then somebody falling.
-  It costs him. He's cut, or limping worse, in the next scene.
+- **He's dangerous, and he seldom has to prove it.** The creator, December 24: he doesn't need to be fighting
+  constantly. He says "sit down" quietly and a big man sits. He puts the light out and talks to them in the dark.
+  Sometimes all they get is a step and a drag, coming closer, in no hurry.
+- **When he does hit somebody, it's once, and it costs him.** He's cut, or limping worse, in the next scene. A fight
+  has to pass the three questions in `framework/long-run.md`. There's no fight per episode, and most need none.
 - **He smokes and he drinks, on mic.** The lighter is old and always misses the first time. The bottle lives in
   the desk drawer. Drinking helps nothing and sometimes costs him: in episode 4 it's why nobody believes him.
 - **He plays slow.** People tell him things because he looks like a man who has missed something. He asks the
@@ -35,7 +37,7 @@ Bebop and Columbo are for the feeling only. Never use their characters, looks, l
 - **He gives as good as he gets from Mariko.** He's dry with her, never flustered into a clown.
 - **He'll do anything for a person except sit down to dinner with them.**
 
-**One of these in every script:** something cool he does without remarking on it, something it costs him, and
+**One of these in every script:** something cool he does without remarking on it (it doesn't have to be a fight, and usually isn't), something it costs him, and
 one small kindness that he disguises as something else.
 
 ## Core W/N/L

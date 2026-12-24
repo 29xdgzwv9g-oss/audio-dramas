@@ -45,6 +45,7 @@ So the beats stay, and they move to second place. The first thing written for an
 - The shape of the case (below), the way it opens, the way it ends.
 - Who carries it with Jack.
 - The main sound.
+- The kind of danger. If somebody got hit last week, somebody gets frightened this week.
 
 **The shapes:**
 1. **Who did it?** The classic.
@@ -56,6 +57,31 @@ So the beats stay, and they move to second place. The first thing written for an
 7. **Nobody can leave.**
 8. **The light one.** Nobody dies, and it's funny. Twice a season.
 9. **The one he loses.** Once a season, never two running.
+
+## Danger you can hear
+
+The creator, December 24: Jack doesn't need to be fighting constantly, and noir still gets some fights and shoot-outs. Do what's best for the story in audio.
+
+*The Shadow* ran on the radio in its best-known form from 1937 to 1954, and it had to solve the same problem. We take the lessons and leave the character, his powers, his lines and his laugh alone.
+
+| What the radio show did | What we do with it |
+| --- | --- |
+| There wasn't time to explain where he was hiding, so they made him invisible. The crooks knew him only as a voice, just as the listener did | Build the scare on what can't be seen. Frightened men hear a step and a drag on a dark stair, coming down in no hurry |
+| His voice arrived when they thought they were alone. One had just told the other it was only the wind | Let the listener notice first. Plant the sound, let somebody explain it away, then bring it back |
+| He was less ruthless than in the magazines, and caught people more often than he shot them | Jack wins by what he knows and what he says. A fist is what's left when that runs out |
+| Half an hour meant a small cast and a simple plot. Margo Lane came in partly because too many men's voices were hard to tell apart | Keep the four-voice limit. Jack has somebody to talk to in the dark |
+| The fight was short, near the end, and mostly one sound: a body going down | One sound we know, one blow, one body, then quiet |
+
+**When a fight stays in.** It needs a yes to all three:
+1. Does something change that talk couldn't change?
+2. Could you follow it with your eyes shut? One attacker at a time, a sound for each person that we already know, and a plain line afterward that says how it came out.
+3. Does it cost somebody something in the next scene?
+
+**How often.** There's no quota. Plenty of episodes have none, and most need one at the most. An episode about a fighter can have more. Don't put one in because the last ten minutes were quiet.
+
+**Guns.** One shot, heard once, is worse than twenty. A real shoot-out is an event: about one a season, set up so we know who's where before the first shot. Season one's belongs in *What Lou Owes* (proposed).
+
+**What to use first:** a sound that stops. Someone polite. A clock. Footsteps you should be hearing and aren't. A threat said kindly. Jack telling a big man to sit down, and the man sitting.
 
 ## What nobody ever answers
 
@@ -106,3 +132,9 @@ I wrote episodes 2, 3 and 4 this way.
 - [AI judges prefer their own writing](https://arxiv.org/html/2404.13076v1)
 - [How Columbo worked](https://www.museum.tv/tv-encyclopedia-4/columbo)
 - [Dick Wolf on why procedurals last](https://www.npr.org/transcripts/127019083)
+- [The Shadow: how radio changed him](https://en.wikipedia.org/wiki/The_Shadow)
+- [An afternoon in the studio with The Shadow](https://www.americanheritage.com/afternoon-shadow)
+- [The Shadow: radio against the magazines](https://www.radioarchives.com/The_Shadow_s/57.htm)
+- [Julian Simpson on writing action for audio](https://www.cartoongravity.com/on-writing-audio-action-sequences)
+
+I read about *The Shadow* for this. I haven't listened to its episodes.

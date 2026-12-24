@@ -363,9 +363,9 @@ AMBIENCE: a street before dawn. Rain. Under it, a low roar, and glass going.
 
 NARRATION: I left it with her. I went across town to wake a judge I know, and he said come back at eight. I turn the corner at five, and the front of the building's orange.
 
-SFX: running, a step and a drag, a step and a drag. A man comes the other way with an empty can, and it clangs. One blow, on the run. He goes over a wall of crates.
+SFX: running, a step and a drag, a step and a drag. A man comes the other way with an empty can. It clangs against the wall, and he's past.
 
-JACK: Stay there.
+NARRATION: I could catch him. I've got one good leg and one door, and I pick the door.
 
 SFX: a door, kicked. The roar, close.
 
@@ -409,7 +409,7 @@ SILENCE: 800
 
 SFX: something small and ruined, set down on stone.
 
-NARRATION: It's a spool. It's melted into the shape of a fist. The fellow with the can got up and left while I was busy. The station says their own disc's been mislaid. So there's no wire, and no record. There's what an old man heard, and what a drunk heard, and there's a million people who'll swear that Lionel Gage was with them.
+NARRATION: It's a spool. It's melted into the shape of a fist. The fellow with the can is long gone. The station says their own disc's been mislaid. So there's no wire, and no record. There's what an old man heard, and what a drunk heard, and there's a million people who'll swear that Lionel Gage was with them.
 
 JACK: I told him you had it. I stood there on a rug, in a tie, and I told him.
 
