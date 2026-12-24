@@ -223,7 +223,7 @@ MARIKO: For somebody you've never met.
 
 JACK: I'll meet him when I find him.
 
-NARRATION: For a second there's nobody posing in the chair. Then she's back.
+NARRATION: She looks at me like I'd said it in some other language. Then she smiles, and it's business again.
 
 MARIKO: Fine. Your boy and my storm. But understand me, Rainer. If he slows us down, I'll leave him where he is. I'm not a kind woman. I've had it priced.
 
@@ -323,7 +323,7 @@ MARIKO: Somebody had a snack.
 
 JACK: Nobody's cracked them. They're laid out in a line, about an inch apart.
 
-BROKER: She does that when she's thinking. She puts them down in a row, and she looks at them, and she picks them up again. Last night somebody told her that a boy had been taken, and she went out without them.
+BROKER: She does that when she's thinking. She puts them down in a row, and she looks at them, and she picks them up again. Last night somebody came in with news, and she went out without them.
 
 SILENCE: 500
 
@@ -525,7 +525,7 @@ JACK: Sunday, then.
 
 NARRATION: And there it is. I went and promised.
 
-## SCENE 12 — WAX, AND AN OLD STORY
+## SCENE 12 — RED WAX
 @location: loc-dry-warehouse
 @cast: char-001-jack-rainer, guest-ren-hale
 @time: late
@@ -555,7 +555,7 @@ NARRATION: I go back through the book. My book, the honest one. Mariko, on a str
 
 JACK: Did you see her? When she hired you?
 
-REN: She stayed in the dark. She had a hat. She paid double. She asked how old I was, and then she didn't say anything for a bit. Then she said I had a nice face and I should get out of this line of work.
+REN: She stayed in the dark. She had a hat. She paid double. She said I had a nice face and I should get out of this line of work.
 
 JACK: Anything else?
 
@@ -572,14 +572,6 @@ JACK: I just finished a job.
 REN: Did you find her?
 
 JACK: Yes. Don't think about it.
-
-REN: My gran used to say there's a night coming when the big bell rings for everybody. They shut the book, and everybody who owes just goes home.
-
-JACK: When's it due?
-
-REN: That's the thing. Nobody can tell you. Gran said the people who own the book like it that way.
-
-JACK: I'd like to hear that.
 
 SFX: far off, a harbor clock begins to strike.
 
@@ -725,7 +717,7 @@ MARIKO: I didn't stay to see.
 
 JACK: That's not a small thing.
 
-MARIKO (quiet): No. I had it down as a small thing. Until I heard you say it.
+MARIKO: No? I'll have to take your word for it.
 
 ## SCENE 15 — CASH ON THE DESK
 @location: loc-jack-office
@@ -763,8 +755,8 @@ JACK: I'm not sure I did.
 
 SFX: the door; rain louder for a moment; the door shut.
 
-NARRATION: The cash is still on the desk where she left it. I don't pick it up. There's a flyer in my pocket from some people who want to put my life back together. And there's something on top of the money that wasn't there before.
+NARRATION: The cash is still on the desk. I don't pick it up. There's a flyer in my pocket from some people who want to put my life back together. And there's something on the floor by her chair that wasn't there before.
 
-SFX: one tiny dry click, on wood.
+SFX: a chair moved; one tiny dry click, on the desk.
 
-NARRATION: A sunflower seed. All night long I heard them in her pocket, and I never once saw her eat one. I don't know what grows in this town without any sun. I put it in the drawer, with the things I mean to ask about. Outside it's still raining.
+NARRATION: A sunflower seed. She must have dropped it. All night long I heard them in her pocket, and I never once saw her eat one. I don't know what grows in this town without any sun. I put it in the drawer, with the things I mean to ask about. Outside it's still raining.

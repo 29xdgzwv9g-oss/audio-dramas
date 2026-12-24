@@ -71,9 +71,9 @@ I use `debt-book.md` as the authority. One old paper book has a page for everyon
 by debt. Whoever holds the page holds the person; no page, no claim. A listener must be able to follow
 it from one spoken sentence.
 
-Mariko wants one page out of it. Jack and the audience take it for her own. It is her sister's, and the
-truth comes out late in season one. She does not get the page in season one. The Jubilee is a
-legend behind it, a night when the book is shut and everyone goes home. No story ends with that.
+Mariko wants one page out of it. Jack and the audience take it for her own. It is her sister's, and that
+truth comes out over several seasons. She does not get the page in season one. No story ends with
+everyone in the book set free.
 
 ## Season and production shape
 I replace the pilot with Mariko’s deceptive commission and park The Singer’s Consent for possible

@@ -81,6 +81,7 @@ Why this cold open: a car with no owner and a box belted in like a child. Both c
 
 ## Reset / permanent change
 - **Returns:** Ren home and free of the book; weekly case closed; Harbor still raining.
+- **The one crack:** she took his page. She passes it off as nothing, and nobody makes more of it tonight.
 - **Persists:** Jack knows Mariko is Midnight and knows what she did; her page is still in the book; both crumbs planted.
 
 ## Out of bounds

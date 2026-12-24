@@ -34,13 +34,13 @@ Jack almost gives the money back. The Mist takes the sound out of the street; a 
 ## Act Two A
 
 ### Break into Two
-Terms: if it comes to one of them, it's the boy. He'd give the money back with a hole in his shoe, and for a second she stops performing. Then she warns him she'll leave the boy where he is.
+Terms: if it comes to one of them, it's the boy. He'd give the money back with a hole in his shoe, and she doesn't understand it. She warns him she'll leave the boy where he is.
 
 ### B Story
 Working the hill together. What does she want? "A place in the sun." She walks around a weed in the pavement. She says the people she ruins were in the way, and won't say of what.
 
 ### Fun and Games
-Midnight's table: three sunflower seeds in a row. She left without them the night she heard a boy had been taken. Mariko gets Jack to shout about the book. A man runs, and the black car goes down to the water. Then she tells him where Ren is. She has known all along.
+Midnight's table: three sunflower seeds in a row. She left without them last night. Mariko gets Jack to shout about the book. A man runs, and the black car goes down to the water. Then she tells him where Ren is. She has known all along.
 
 ## Midpoint
 
@@ -56,7 +56,7 @@ Mariko walks in as the client. Reeves lets slip that the book sails from Pier Ni
 Six calls, no answer. Ren asks Jack to tell his mother it was the bicycle. Jack can't say he'll get him home. He says he'll come on Sunday.
 
 ### Dark Night of the Soul
-Ten to twelve. Jack asks about the letter, and Ren gives him the wax. Jack has found Midnight, and she's gone. Ren tells him his gran's story of the night the bell rings for everybody. *Plant:* the Jubilee, as a legend. The clock starts to strike.
+Ten to twelve. Jack asks about the letter, and Ren gives him the wax. Jack has found Midnight, and she's gone. The clock starts to strike.
 
 ## Act Three
 
@@ -67,7 +67,7 @@ Twelve. The boat horn goes. Jack stands in front of the kid. The door opens: Mar
 She burns the page. Jack puts Reeves down. She asks the crew who is paying them now, and they leave. Ren goes free and hands over the flyer. Jack lays out the wax, the walk and the seeds. She admits she left Ren there, says what she wants in one sentence, and that she had time for one page. Jack assumes hers is still in the book. She lets him. He asks whose blood it is, and it matters. **Played in scene.**
 
 ### Final Image
-The guard will live and lose the use of a hand. Jack tells her she'll answer for the tower. She tells him to buy a shoe. One sunflower seed left on the cash. He never once saw her eat one.
+The guard will live and lose the use of a hand. Jack tells her she'll answer for the tower. She tells him to buy a shoe. One sunflower seed on the floor by her chair. He never once saw her eat one.
 
 ## Audio pass notes
 - **Signature Foley:** four steps and a stop; the seed rattle; pencil; lighter and burning paper; one seed on wood.
@@ -80,6 +80,7 @@ The guard will live and lose the use of a hand. Jack tells her she'll answer for
 - [x] Every Midnight clue is heard before it pays
 - [x] The harm she does is named, and Jack holds her to it
 - [x] Nobody explains the seeds
+- [x] The case closes; Mariko gets one small crack and no more
 - [x] No Katsura; no sister; no Mist solution; no recurring police captain
 
 ## Out of bounds

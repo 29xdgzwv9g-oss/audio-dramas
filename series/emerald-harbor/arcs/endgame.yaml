@@ -4,7 +4,7 @@ revised_after_season: 0
 seasons_to_land: 2
 steps:
   - {order: 1, season_offset: 0, description: "Bring the recovery apparatus's owner into the open."}
-  - {order: 2, season_offset: 1, description: "Mariko chooses freely offered attachment over control; she stops working for her sister's page alone and starts getting living people out of the debt book, one at a time. No mass freeing ends the story."}
+  - {order: 2, season_offset: 1, description: "Mariko chooses freely offered attachment over control; she stops working for her sister's page alone and starts getting living people out of the debt book, one at a time. Nothing frees everyone."}
   - {order: 3, season_offset: 1, description: "Jack chooses reliance over distance where it costs him most; Mariko is seen and survives it."}
 required_threads: [thr-recovery-apparatus, thr-mariko-private-agenda]
 abandonable_threads: [thr-jack-longer-case, thr-debt-book]

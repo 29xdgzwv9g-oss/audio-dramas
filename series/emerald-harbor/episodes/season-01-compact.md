@@ -26,7 +26,7 @@ Can Jack and Mariko defeat those who trade in human identities without making ow
 - **Jack start:** Alone, analog, distance-as-mercy.
 - **Jack end:** Stops the *season* operation through costly mutual reliance; takes one further connection the finished case does not require — without curing his series lie.
 - **Mariko start:** Looks selfish and out for herself; forged dependency as tool; hunting one page of the debt book and ruining a tower's owners on the way.
-- **Mariko end:** Leaves her sister's page in the book when she could have taken it; has told Jack the truth about it; still Mariko/Midnight; **she does not get the page in S1**.
+- **Mariko end:** Accepts a real setback to her hunt for the page without giving it up; Jack still thinks it is her own; one step softer, no more; still Mariko/Midnight; **she does not get the page in S1**.
 
 ## Season wants
 | Who | Season want |
@@ -40,10 +40,10 @@ Applications of locked lies — not replacements.
 - **Mariko:** Giving a trusted person a genuine private truth inevitably arms them against her; disclosing truth threatens her “intimate truth = weapon” lie.
 
 ## Hinge (~episode 5 of spine)
-Their separate objectives become impossible to keep apart: the debt book is the proof that would break the recovery service, and Jack needs it whole. Mariko needs one page torn out. Jack also learns that the page isn't hers. It carries a dead woman's name.
+Their separate objectives become impossible to keep apart: the debt book is the proof that would break the recovery service, and Jack needs it whole. Mariko needs one page torn out.
 
 ## Finale promise
-Jack secures a concrete defeat of the **season** identity operation; Mariko has her sister's page within reach and leaves it in the book, because pulling it would spoil the proof that frees other people. She does this **without giving up the garden**. Mutual reliance costs them; the larger corporate power can survive for later seasons. No surname reveal required. No lie upgrade required unless separately approved.
+Jack secures a concrete defeat of the **season** identity operation; Mariko loses a second chance at the page because she helps him, **without abandoning it**. Mutual reliance costs them; the larger corporate power can survive for later seasons. No surname reveal required. No lie upgrade required unless separately approved.
 
 ## Crumb ledger
 | Ep | Crumb spent | Resulting lock |
@@ -52,7 +52,7 @@ Jack secures a concrete defeat of the **season** identity operation; Mariko has 
 | 02 |  |  |
 | 03 |  |  |
 | 04 |  |  |
-| 05 (hinge) | The page Mariko wants is not her own (planned) |  |
+| 05 (hinge) |  |  |
 | … |  |  |
 
 ## Episodes at a glance
@@ -65,14 +65,13 @@ Jack secures a concrete defeat of the **season** identity operation; Mariko has 
 - Mariko fallen/estranged high family; young kin as hinge/finale landmine
 
 
-## When the garden comes out (proposed)
-| Ep | What the listener learns |
-| --- | --- |
-| 01 | She carries sunflower seeds and never eats one. She wants one page. The owners of one tower keep being ruined. |
-| 05 | The page isn't hers. |
-| 09–11 | Somebody who only worked in the tower pays for what she is doing. Jack sees it. |
-| 12 | She takes Jack to a bare lot in the tower's shadow and tells him: her sister wanted to grow sunflowers here. |
-| 13 | She leaves the page in the book. |
+## Pacing (creator direction, 2026-12-23)
+A long-running procedural on time-tested beats, built to run for hundreds of episodes. Most episodes are
+complete cases. Big shifts are drawn out over many episodes and seasons, not spent every season. The
+garden, the sister and whose page it is are **not answered in season one**. The seasons table is on Mariko's card.
+
+One episode a season can be bell night, the yearly draw that wipes one person's debt (see `bible/debt-book.md`).
+Proposed for around episode 8 this season.
 
 ## Opening revision
 I begin with Mariko’s deceptive commission and the Midnight reveal in episode one. Purchased privacy

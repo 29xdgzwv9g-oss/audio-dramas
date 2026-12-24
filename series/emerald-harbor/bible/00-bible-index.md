@@ -1,7 +1,7 @@
 # Series Bible Index — Emerald Harbor
 
 ## Core
-- [The debt book](debt-book.md) — the page Mariko wants, how the book works, the Jubilee
+- [The debt book](debt-book.md) — the page Mariko wants, how the book works, what it never does
 - [Series foundation](series-foundation.md) — current case, viewpoint and debt-book decisions
 - [Authorial intent](authorial-intent.md) — taste and moral throughline
 - [Character arc principles](character-arc-principles.md) — wound, season facet and episode want

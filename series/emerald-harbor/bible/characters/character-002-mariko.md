@@ -66,8 +66,22 @@ the tower only work there. The story never lets the garden excuse this. Love exp
 clear her. Each time she softens it costs her something she can't get back, and she owes repair to
 living people, not only to the dead.
 
-**How it turns:** in the pilot she can take one page and takes a living boy's in place of her sister's. That
-is the first crack. She passes it off as nothing, and Jack doesn't learn what it cost until later.
+**How slowly it comes out (proposed):** most episodes are complete cases that never mention it. The
+long-running questions get answered one at a time, at most one a season.
+
+| When | What the listener gets |
+| --- | --- |
+| Pilot | Seeds that rattle. One page. One small crack. |
+| Season 1 | Tower owners keep falling in the background of other cases. Jack still thinks the page is hers. |
+| Season 2 | The page isn't hers. Somebody who only worked in the tower pays for what she is doing. |
+| Season 3 | There was a sister. (The family name can't come out before this.) |
+| Around season 5 | She shows Jack the lot. He is the first person she has ever told. |
+| After that | Whether the garden is worth it, now that he knows. No date for an ending. |
+
+She softens toward Jack at the same pace, and she slips back.
+
+**How it starts:** in the pilot she can take one page and takes a living boy's in place of her sister's. That
+is the only crack in episode one. She passes it off as nothing, and Jack doesn't learn what it cost for years.
 
 ## Physical
 - **Age band:** Late twenties to early thirties.
@@ -145,8 +159,8 @@ is the first crack. She passes it off as nothing, and Jack doesn't learn what it
 
 ## Arc compact
 - **Season start:** Mononym + Midnight mask; surname sealed; forged-dependency method default; agenda humming under weekly help.
-- **Reveal policy:** Katsura drip is a mid/late-season (or later) landmine — never ep01 monologue. Midnight vs Mariko gap also drips. The garden: seeds in ep01, "the page isn't hers" at the hinge (~ep05), the lot and the sister in ep12. Hunt crumbs ≤ season budget.
-- **Season end (proposed):** She has the page within reach again and leaves it in the book, because Jack needs the book whole to free other people. She has not given up the garden.
+- **Reveal policy:** Katsura drip is a mid/late-season (or later) landmine — never ep01 monologue. Midnight vs Mariko gap also drips. The garden is a slow burn over several seasons; see **How slowly it comes out**. Hunt crumbs ≤ season budget.
+- **Season end (proposed):** Helping Jack costs her a second chance at the page. She has not given it up, and he still thinks it is her own.
 - **Episodes that move her:** TBD (moments she almost asks Jack to stay cleanly; moments the wound voice returns; agenda collisions with a case).
 - **Lie upgrade history:** None yet — use locked Lie until Showrunner files an upgrade.
 

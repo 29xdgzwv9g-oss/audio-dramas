@@ -66,7 +66,7 @@ Find Midnight. Fifteen cards; every STC beat owns one scene. A card with no turn
 @storyline: A
 
 - **Conflict:** Jack won't bury a captive for a client's story; Mariko wants the hunt to stay useful to her.
-- **Turn:** -/+ (double hunt agreed; her mask slips for a second)
+- **Turn:** -/+ (double hunt agreed; she doesn't understand him, and covers it)
 
 ## SCENE 7 — SHARED STREET, A PLACE IN THE SUN
 @location: loc-harbor-street
@@ -123,7 +123,7 @@ Find Midnight. Fifteen cards; every STC beat owns one scene. A card with no turn
 - **Conflict:** Ren needs to hear he'll get home; Jack can't make himself say it.
 - **Turn:** -/+ (he promises Sunday instead)
 
-## SCENE 12 — WAX, AND AN OLD STORY
+## SCENE 12 — RED WAX
 @location: loc-dry-warehouse
 @cast: char-001-jack-rainer, guest-ren-hale
 @time: late
@@ -132,7 +132,7 @@ Find Midnight. Fifteen cards; every STC beat owns one scene. A card with no turn
 @storyline: A
 
 - **Conflict:** Jack wants one true answer; the answer is that his client is Midnight and she has left them.
-- **Turn:** -/+ (case solved, nothing saved; Ren's story of the bell)
+- **Turn:** -/+ (case solved, nothing saved)
 
 ## SCENE 13 — TWELVE O'CLOCK
 @location: loc-dry-warehouse
@@ -165,4 +165,4 @@ Find Midnight. Fifteen cards; every STC beat owns one scene. A card with no turn
 @storyline: A
 
 - **Conflict:** Jack wants her to answer for the harm; she wants him to ask why she came back.
-- **Turn:** -/+ (she leaves a seed; he keeps it)
+- **Turn:** -/+ (she drops a seed; he keeps it)
