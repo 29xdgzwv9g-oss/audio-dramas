@@ -1,0 +1,32 @@
+schema_version: 1
+character_id: guest-lionel-gage
+name: Lionel Gage
+aliases:
+- GAGE
+role: guest
+status: active
+performer: ai
+concept: The voice of the Night Warden, and beloved. He has never said a brave thing that Peg didn't write,
+  and without her he has no idea who he is.
+flaw: Has no words of his own.
+want: For the Warden not to end.
+need: ''
+broken_compass: If the Warden goes home, there's nobody left.
+relationships: {}
+speech:
+  diction: Grand, generous, theatrical. Old man, my dear fellow.
+  rhythm: Rolls, until he's asked something nobody wrote. Then it stops.
+  sentence_length: Long, then nothing.
+  verbal_tics:
+  - Quotes the show.
+  - One does, one doesn't.
+  signature_phrases: []
+  never_says:
+  - a plain fact about himself, until the last scene
+voice:
+  provider: TBD
+  voice_id: TBD
+  settings: {}
+  notes: Cast when the show is voiced.
+first_appearance: S01E04
+notes: We know from the first scene that he did it.

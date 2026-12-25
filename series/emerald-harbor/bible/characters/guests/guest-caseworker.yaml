@@ -1,0 +1,35 @@
+schema_version: 1
+character_id: guest-caseworker
+name: The Caseworker
+aliases:
+- CASEWORKER
+role: recurring
+status: active
+performer: ai
+concept: The face of the recovery service. Remembers every patient's birthday, sits up with the ones who
+  can't sleep, and believes all of it is kindness. The service truly heals people, then keeps the receipt.
+flaw: Can't see a difference between caring for somebody and keeping them.
+want: For nobody to leave before they're better.
+need: ''
+broken_compass: If we gave your life back, you owe us its use.
+relationships: {}
+speech:
+  diction: Gentle, warm, unhurried. Endearments.
+  rhythm: Soft landings. Never raises her voice.
+  sentence_length: Medium, trailing into the thing she wants.
+  verbal_tics:
+  - Notices what hurts.
+  - Asks how a name is spelled.
+  signature_phrases: []
+  never_says:
+  - a threat
+  - sarcasm
+  - the word money
+voice:
+  provider: TBD
+  voice_id: TBD
+  settings: {}
+  notes: Cast when the show is voiced.
+first_appearance: S01E03
+notes: Season one's one new recurring character, and still a proposal. She knew Jack's birthday; how she
+  knew is left open.

@@ -1,6 +1,6 @@
 # Working in this repository
 
-This repository produces **Emerald Harbor**, a long-running audio drama written mostly by AI. The
+This repository produces **Rainer & Midnight** (tagline: *One good light*), a long-running audio drama set in the city of Emerald Harbor and written mostly by AI. The
 system exists so that an unattended writer can produce episode 187 without contradicting episode 12,
 without repeating episode 40, and without reading either of them.
 
@@ -23,6 +23,12 @@ The art direction here is deliberately counter to contemporary prestige-TV story
 sincerity, hardboiled compression, moral clarity, a heroic lead, an unapologetically feminine femme
 fatale seat, and no irony armour. Read the authorial intent document before writing a line. Do not
 "improve" it.
+
+## Before any stage: the truth
+
+Read `framework/long-run.md` once. Then, for each episode, write `05-truth.md` first: what really happened, who knows what, and each clue with the two places it's heard. `bible/long-clocks.md` says which rung each slow story is on. Write on that rung. **Never climb one, and never explain the war or Jack's limp.**
+
+After the script passes validation, run `prompts/65-cold-read.md` in a fresh session that has seen nothing else.
 
 ## Two ways to run a stage
 
@@ -88,7 +94,8 @@ creator initiates a bounded task and reviews the result. Prefer `drama brief` ev
 session, so the stage prompt and its context travel together. Use one editing session at a time.
 ChatGPT and Gemini are paste windows when a second opinion is useful; Cursor writes the files.
 
-Live S01E01 is **Find Midnight** (`slotted`). First command: `drama brief S01E01 --stage premise`.
+S01E01 is drafted. S01E02 to S01E04 have full scripts but stay `slotted` until the creator approves their
+premises. All four wait for the creator's yes on premise and script.
 The Singer’s Consent package is parked and is not the active episode.
 
 When a second chat cannot edit the repository, give it one generated brief and bring its response

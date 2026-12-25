@@ -1,0 +1,12 @@
+schema_version: 1
+location_id: loc-noodle-shop
+name: Mrs. Aoki's Noodle Shop
+type: interior
+status: active
+description: Four floors under Jack's office. A counter, eleven stools, one big pot.
+story_use: Who came by while he was out. He has to finish the bowl.
+sound_bed: a big pot, a ladle, rain on an awning
+sound_cues:
+- bowl set down hard
+- chopsticks broken apart
+first_appearance: S01E04

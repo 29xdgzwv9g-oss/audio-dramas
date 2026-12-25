@@ -78,6 +78,7 @@ Rule = Callable[[RuleContext], Iterable[Finding]]
 
 from .rules_canon import (  # noqa: E402
     delta_present_when_logged,
+    echoed_phrases,
     episode_in_ledger,
     invariants_respected,
     ledger_cell_unique,
@@ -85,6 +86,7 @@ from .rules_canon import (  # noqa: E402
     standalone_uses_stable_canon,
     thread_close_targets,
     threads_resolve,
+    truth_page_present,
 )
 from .rules_script import (  # noqa: E402
     banned_phrases,
@@ -156,6 +158,8 @@ RULES: tuple[Rule, ...] = (
     ledger_cell_unique,
     ledger_cooldowns,
     episode_in_ledger,
+    truth_page_present,
+    echoed_phrases,
 )
 
 

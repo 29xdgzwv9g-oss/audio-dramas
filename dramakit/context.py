@@ -13,7 +13,7 @@ from dataclasses import dataclass
 from .dedupe import next_cell_suggestions
 from .errors import ParseError
 from .framework import BeatSheet, load_episode_beats, load_story_engines, read_doc
-from .loader import BEATS_FILE, PREMISE_FILE, SCENES_FILE, VOICE_EXCERPTS_FILE, SeriesRepo
+from .loader import BEATS_FILE, PREMISE_FILE, SCENES_FILE, TRUTH_FILE, VOICE_EXCERPTS_FILE, SeriesRepo
 from .schemas import (
     Character,
     ContinuityDelta,
@@ -663,7 +663,7 @@ def build_pack(
             sections.append(Section("Invariants", "\n".join(
                 f"- {inv.invariant_id}: {inv.rule}" for inv in invariants
             )))
-        for filename, title in (("series-foundation.md", "Series Foundation"), ("debt-book.md", "Debt Book"), ("mist-rules.md", "Mist Rules"), ("city-snapshot.md", "City Snapshot")):
+        for filename, title in (("series-foundation.md", "Series Foundation"), ("debt-book.md", "Debt Book"), ("long-clocks.md", "Slow Stories (write on the rung marked now; never climb)"), ("mist-rules.md", "Mist Rules"), ("city-snapshot.md", "City Snapshot")):
             path = repo.bible_dir / filename
             if path.exists():
                 sections.append(Section(title, path.read_text(encoding="utf-8")))
@@ -677,6 +677,10 @@ def build_pack(
             sections.append(Section("Script Format", grammar))
 
     entities = {c.character_id for c in episode.cast} | set(episode.locations)
+
+    truth = _read_episode_text(repo, episode_id, TRUTH_FILE)
+    if truth and stage in _AUTHORIAL_INTENT_STAGES:
+        sections.append(Section("The Truth (author-side; never quoted on mic)", truth))
 
     if stage == "premise":
         sections.extend(_premise_sections(repo, episode))

@@ -68,6 +68,13 @@ consequences:
 bars and out. `SILENCE: 1200` is often the strongest line available, particularly at All Is Lost. Give
 music an out as well as an in.
 
+## Danger without a fight
+
+Don't add a fight to liven a scene up. Try dread first: a sound that stops, a polite threat, footsteps coming in no
+hurry. If the scene card calls for a fight, keep it to one attacker at a time, sounds we already know, one or two
+blows, and a plain line afterward that says how it came out. It has to change something and cost somebody. The full test is
+in `framework/long-run.md`.
+
 ## What generated scenes get wrong
 
 - Everyone is articulate and nobody interrupts themselves or trails off.

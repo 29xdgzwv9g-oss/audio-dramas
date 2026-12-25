@@ -2,10 +2,11 @@
 
 from __future__ import annotations
 
+import re
 from collections.abc import Iterable
 from typing import TYPE_CHECKING
 
-from dramakit.loader import EPISODE_DIR_RE
+from dramakit.loader import EPISODE_DIR_RE, TRUTH_FILE
 from dramakit.dedupe import is_core_duo
 from dramakit.schemas import ContinuityDelta, InvariantKind, Severity, Stage, ThreadScope, ThreadStatus
 
@@ -263,3 +264,56 @@ def episode_in_ledger(ctx: "RuleContext") -> Iterable[Finding]:
                 "canon/ledger.usage.yaml"
             ),
         )
+
+
+def truth_page_present(ctx: "RuleContext") -> Iterable[Finding]:
+    """What really happened is written before anything is drafted. See framework/long-run.md."""
+    if ctx.episode is None or ctx.episode.stage.order() < Stage.DRAFTED.order():
+        return
+    path = ctx.repo.episode_file(ctx.episode.episode_id, TRUTH_FILE)
+    if not path.is_file() or not path.read_text(encoding="utf-8").strip():
+        yield Finding(
+            rule=truth_page_present.__name__,
+            severity=Severity.WARNING,
+            message=f"no {TRUTH_FILE}: write down what really happened before drafting",
+        )
+
+
+#: Shorter runs than this repeat by chance ("in the middle of the").
+_ECHO_WORDS = 7
+
+
+def _spoken_runs(script) -> set[str]:
+    runs: set[str] = set()
+    for line in script.lines():
+        if not line.kind.is_spoken():
+            continue
+        words = re.findall(r"[a-z']+", line.text.lower().replace("\u2019", "'"))
+        runs.update(
+            " ".join(words[i : i + _ECHO_WORDS]) for i in range(len(words) - _ECHO_WORDS + 1)
+        )
+    return runs
+
+
+def echoed_phrases(ctx: "RuleContext") -> Iterable[Finding]:
+    """Series-wide: a writer with no memory of its own output reuses lines, not only plots."""
+    if ctx.episode is not None:
+        return
+    from dramakit.errors import ParseError
+    from dramakit.script import load_script
+
+    first_used: dict[str, str] = {}
+    for episode_id in ctx.repo.episode_ids():
+        try:
+            runs = _spoken_runs(load_script(ctx.repo, episode_id))
+        except (FileNotFoundError, ParseError):
+            continue
+        for run in sorted(runs):
+            earlier = first_used.setdefault(run, episode_id)
+            if earlier != episode_id:
+                yield Finding(
+                    rule=echoed_phrases.__name__,
+                    severity=Severity.WARNING,
+                    message=f"{run!r} was already used in {earlier}; reword it unless it is meant",
+                    episode_id=episode_id,
+                )

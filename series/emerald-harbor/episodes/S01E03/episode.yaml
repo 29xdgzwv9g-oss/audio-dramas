@@ -1,0 +1,98 @@
+schema_version: 1
+episode_id: S01E03
+season: 1
+episode: 3
+title: The Widow's Telephone
+stage: slotted
+logline: A widow who has always known that the nightly calls in her dead husband's voice are fake hires
+  Jack because the stranger behind them has stopped calling, and the last tide he read her was wrong.
+standalone: false
+arc_beats:
+- catalyst
+threads:
+- thr-recovery-apparatus
+- thr-stolen-voice
+cell:
+  story_engine: the_hunt
+  pairing:
+  - char-001-jack-rainer
+  - guest-ada-amberley
+  primary_location: loc-pickett-house
+  escalation_shape: spiral
+  theme_facet: help that arrives with terms attached
+  ending_type: deferred
+  cold_open_shape: client_arrives
+cast:
+- character_id: char-001-jack-rainer
+  speaking: true
+  performer: human
+- character_id: char-002-mariko
+  speaking: true
+  performer: ai
+- character_id: guest-ada-amberley
+  speaking: true
+  performer: ai
+- character_id: guest-wendell-ito
+  speaking: true
+  performer: ai
+- character_id: guest-george-voice
+  speaking: true
+  performer: ai
+- character_id: guest-caseworker
+  speaking: true
+  performer: ai
+locations:
+- loc-jack-office
+- loc-ada-kitchen
+- loc-harbor-street
+- loc-ito-room
+- loc-pickett-house
+storylines:
+- letter: A
+  dna:
+    hero: Jack Rainer
+    goal: Find the caller, and ask him if he's all right.
+    obstacle: The caller says he's happy where he is, in somebody else's voice.
+    stakes: Ada's house, and a man who'd rather be a job than be ashamed.
+  cast:
+  - char-001-jack-rainer
+  - guest-ada-amberley
+  - guest-wendell-ito
+  - guest-caseworker
+  beats:
+    opening_image: The dead man says good night to the boats, and tells them to lock their doors.
+    theme_stated: It isn't a lie, is it, if you both know?
+    set_up: 'Ada knew by the second week: he asked how she was.'
+    catalyst: Tuesday's tide is wrong in every word.
+    debate: Mariko says not this one. Jack thinks the caller's a crook. Neither of them leaves.
+    break_into_2: 'Ito''s room, the box, the bill: he was telling her where he was.'
+    b_story: On the stairs she tells him how a voice is taken. He doesn't ask.
+    fun_and_games: The clinic is kind, and it works, and they'd fix his leg.
+    midpoint: Ito, in George's voice, asks him to go.
+    bad_guys_close_in: Jack gave them Ada's name himself, and spelled it.
+    all_is_lost: She'll sign the house away for a man who says good evening.
+    dark_night_of_the_soul: 'He takes trouble, so take trouble: nine feet and rising is tonight.'
+    break_into_3: She takes the front door, he takes the drain.
+    finale: Ada says his name. The only lock on the door was that she'd find out.
+    final_image: Jack leaves the door unlocked.
+- letter: B
+  dna:
+    hero: Mariko
+    goal: Keep away from this case.
+    obstacle: It's about her, and Jack doesn't know it.
+    stakes: Somebody might hear what she once said and meant.
+  cast:
+  - char-002-mariko
+  - char-001-jack-rainer
+  beats:
+    opening_image: She rolls the window up and doesn't drive off.
+    catalyst: She won't touch the box.
+    break_into_2: She goes and sits on the stairs.
+    midpoint: She offers to walk in the front door.
+    all_is_lost: Hers is one of their most requested.
+    break_into_3: She keeps the Caseworker talking anyway.
+    final_image: Jack had the spool for an hour, and didn't play it.
+runtime_target_minutes: 24
+approvals: []
+notes: Written 2026-12-24 at the creator's request. Script, premise, beats and scene cards are proposals;
+  nothing here has been approved.

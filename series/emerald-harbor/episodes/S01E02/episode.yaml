@@ -1,0 +1,97 @@
+schema_version: 1
+episode_id: S01E02
+season: 1
+episode: 2
+title: The Fighter Who Won
+stage: slotted
+logline: A heavyweight who falls down for a living is left standing when his opponent drops first, and
+  Jack has until the betting window opens at six to learn who paid the other man to lose.
+standalone: true
+arc_beats: []
+threads: []
+cell:
+  story_engine: ticking_clock
+  pairing:
+  - char-001-jack-rainer
+  - guest-lou-tanaka
+  primary_location: loc-ice-house
+  escalation_shape: boomerang
+  theme_facet: loyalty tested by fear or money
+  ending_type: ironic_win
+  cold_open_shape: crime_in_progress
+cast:
+- character_id: char-001-jack-rainer
+  speaking: true
+  performer: human
+- character_id: char-002-mariko
+  speaking: true
+  performer: ai
+- character_id: guest-lou-tanaka
+  speaking: true
+  performer: ai
+- character_id: guest-billy-marsh
+  speaking: true
+  performer: ai
+- character_id: guest-crisp
+  speaking: true
+  performer: ai
+- character_id: guest-nickel
+  speaking: true
+  performer: ai
+locations:
+- loc-ice-house
+- loc-ice-room
+- loc-jack-office
+- loc-harbor-street
+- loc-newsstand
+storylines:
+- letter: A
+  dna:
+    hero: Jack Rainer
+    goal: Find who bought the two-hundred-dollar ticket on Lou before six.
+    obstacle: Every clue points back at Lou, and the man who wants him dead owns the building.
+    stakes: Lou's life, and whether he ever gets to know what he's worth.
+  cast:
+  - char-001-jack-rainer
+  - guest-lou-tanaka
+  - guest-billy-marsh
+  - guest-crisp
+  - guest-nickel
+  beats:
+    opening_image: Lou waits to fall, and the other man falls first. Nobody cheers.
+    theme_stated: Crisp says a man's entitled to know what he paid for.
+    set_up: Lou explains his trade, politely, and won't have a drink because he's in training.
+    catalyst: He beat me to it. If nobody claims the ticket by six, Crisp will say it was Lou's.
+    debate: Jack offers him a boat out. Lou has left by the back for six years.
+    break_into_2: Two men on the stairs; Jack puts out the light, frightens them more than he hits them, and takes Lou out by the front.
+    b_story: Mariko, rich and insufferable, dresses his cut in the back of a car.
+    fun_and_games: 'Nickel sells the buyer: young, wintergreen, a pencil in his fist, an X.'
+    midpoint: Lou can't write, and the ticket is in his own robe.
+    bad_guys_close_in: Crisp has the paper he needs, and an ice room.
+    all_is_lost: Lou lies down, because he's good at it. Jack counts past ten.
+    dark_night_of_the_soul: 'The tape marks: it wasn''t a man who couldn''t write, it was a man who couldn''t
+      close his hand.'
+    break_into_3: Mariko has been for a drive and brought the boy.
+    finale: An honest fight. Lou has only to be standing at the bell.
+    final_image: One new shoe, with the heel built up. Jack walks to the window and back.
+- letter: B
+  dna:
+    hero: Mariko
+    goal: Collect eight hundred dollars at six.
+    obstacle: The payout is standing in an icebox.
+    stakes: She'd have to be seen caring.
+  cast:
+  - char-002-mariko
+  - char-001-jack-rainer
+  beats:
+    opening_image: A red dress, one glove, a cherry.
+    catalyst: She saw the odds twitch at five.
+    break_into_2: She waits at his curb with the heater on.
+    midpoint: She thinks about a boy in a dressing room with nobody to talk to.
+    all_is_lost: They tell her that her horse is in the icebox.
+    break_into_3: She goes and gets the boy.
+    final_image: She leaves a box and says he can't get up anyway.
+runtime_target_minutes: 24
+approvals: []
+notes: Written 2026-12-24 at the creator's request. Script, premise, beats and scene cards are proposals;
+  nothing here has been approved.

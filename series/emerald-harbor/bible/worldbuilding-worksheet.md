@@ -126,9 +126,8 @@ Before drafting a scene, confirm:
 - [ ] New districts/factions get index rows when first used — not silent invention later treated as ancient canon
 
 ## 15. War memory (Jack’s generation)
-- Veterans reference a grinding, muddy, industrial war that *sounds* like World War I — trenches, attrition, gas fear, honor culture.
-- **No real-world names, dates, or sides.**
-- Feeds Jack’s wound (promise / men who died believing him) without becoming a history podcast.
+- There was a war, long ago and somewhere else, with something of World War I about it. **It stays vague and unexplained (creator, 2026-12-24).** What the audience gets is Jack's bit of a limp.
+- **No real-world names, dates, or sides.** No arc, no clue, no reveal.
 
 ## 16. Soft weird budget
 Prefer Fallout-mannequin unease over mythos dumps. One uncanny beat well placed beats five explanations. Companions, mist-reader factions, Resonance-style manifestations = later color only if Showrunner opens them; default to perception warp + wrong silence.

@@ -36,7 +36,7 @@ Identity is currency. Personas can be stolen, forged, or dissolved. The Harbor p
 - District stubs live on the worksheet — cards only when used.
 
 ## War memory (Jack’s generation)
-- Veterans reference a grinding, muddy, industrial war that *sounds* like World War I (trenches, attrition, gas fear, honor culture) — **no real-world names, dates, or sides**.
+- There was a war, long ago and somewhere else, with something of World War I about it. It stays vague and unexplained, and it's rarely mentioned. **No real-world names, dates, or sides**.
 - The Harbor’s Anglo-Japanese blend is treated as normal; origin left mysterious.
 
 ## Cultural focus (v1)

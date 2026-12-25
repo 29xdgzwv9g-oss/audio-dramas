@@ -30,6 +30,20 @@ This file outranks any model’s “helpful” modernization. If a draft conflic
   - Treating beauty or flirtation as inherently immoral
 - Masks, aliases, and performance are fine; the **woman under the mask remains a woman**, and the performance may use femininity as power.
 
+- She should be somebody a young man would put on his bedroom wall (creator, 2026-12-24). The look and the sounds are on her card under **The poster**.
+
+## Jack's cool, and the limp (creator, 2026-12-24)
+- Jack reads as a cool detective who drinks and smokes and covers what hurts with grizzled action. Something like Spike from Cowboy Bebop in feeling, with Columbo still in him. Never their looks, lines or stories.
+- **The war stays vague and unexplained.** What the audience gets is a bit of a limp. The world needs some wonder. It's never an arc, a clue or the point of a scene, and no later writer answers it.
+
+## Fights (creator, 2026-12-24)
+- Jack doesn't need to be fighting constantly. It can take away from the noir, and it may not work as well in audio. Noir still needs some fights and shoot-outs, so don't cut everything. **Do what's best for the story in sound.**
+- Learn from *The Shadow*, which was made for radio. The lessons only. The test for keeping a fight is in `framework/long-run.md`.
+
+## Big, and meant (creator, 2026-12-24)
+- The show can be campy. It can't be cheesy. **Campy here means big and stylish and played completely straight:** a gold dress above the clouds, a villain who quotes his mother, a detective who talks to frightened men in the dark. **Cheesy is a feeling nobody earned**, or a joke that apologizes for one.
+- Nobody in the show is embarrassed to be in it. No line winks.
+
 ## Politics & culture (keep it story, not sermon)
 - Central political *feeling*: **individual liberty / owning your own mind and face** vs systems that commodify identity.
 - Do **not** inject anti-West, anti-America, anti-male, or “the audience must unlearn…” framing.

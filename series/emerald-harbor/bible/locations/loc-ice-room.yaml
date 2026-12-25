@@ -1,0 +1,12 @@
+schema_version: 1
+location_id: loc-ice-room
+name: The Ice Room
+type: interior
+status: active
+description: Behind the ring. A thick door that opens inward, one caged bulb, no window.
+story_use: The quietest place in the Lower Docks.
+sound_bed: dead close cold, ice ticking, breath
+sound_cues:
+- bolt
+- thick door
+first_appearance: S01E02

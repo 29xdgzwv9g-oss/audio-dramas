@@ -1,0 +1,11 @@
+schema_version: 1
+location_id: loc-cloud-heights
+name: A Terrace in Cloud Heights
+type: exterior
+status: active
+description: Above the clouds. It doesn't rain up here.
+story_use: The person who paid for it lives up here.
+sound_bed: dance band, glasses, warm wind, no rain
+sound_cues:
+- heels on marble
+first_appearance: S01E04

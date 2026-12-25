@@ -26,6 +26,43 @@ Rename note: Claude keepers used Miyuki / Nao; canon public mononym is **Mariko*
   - **真理子** — truth + child → irony for a woman of masks; the show’s hunger for what’s real under the persona.
   - Both meanings are true for us; the audience gets them through behavior, not kanji class.
 
+## The poster (creator direction, 2026-12-24)
+**From the creator:** a sexy femme fatale who appeals to young men. "I want guys to want to put a poster of
+Mariko in their bedroom." She's a grown woman of about thirty, and she's enjoying herself.
+
+**One look, always recognizable (proposed).** Whatever she's wearing, these four never change, so that a
+stranger could draw her from memory:
+1. **The hair:** black, to the jaw, cut like it was done with a razor.
+2. **The coat:** long, and so dark a blue that it looks black, with a red lining that you only see when she wants you to.
+3. **The one glove:** black, long, on the left hand. The right hand's bare. When the glove comes off, something is about to happen.
+4. **The stolen lighter:** Jack's, old and dented.
+
+**The poster itself:** Jack's desk at night, one lamp. She's sitting on the edge of it with her legs crossed and
+the coat off one shoulder, the red lining showing. She's lighting a cigarette with his lighter and looking
+over the flame, straight at you. There's one more thing in the picture, and most people won't notice it: a
+single yellow sunflower seed on the desk.
+
+**Under the coat, a different dress every time, one color to an episode.** Midnight blue in the pilot, red at the
+fights, black with diamonds and a veil at the clinic, gold above the clouds. Jack always notices, in a line or two,
+and he's annoyed with himself.
+
+**What you hear, since it's radio (these are her poster in sound):**
+- Heels, slow. Four steps, and a stop.
+- The glove drawn off, one finger at a time.
+- The lighter that misses once, in the wrong hands.
+- Her voice close to the microphone, lower than it needs to be. She says his surname as if it were a private joke.
+- And under it, the small dry rattle that nobody has explained.
+
+**How she plays it:**
+- **She goes after him.** She doesn't wait to be looked at. She sits on his desk and not in the chair, drinks out of
+  his glass, takes the cigarette from his mouth, straightens his collar and takes her time over it.
+- **She's funny.** Her lines are fun to say and fun to hear.
+- **She's dangerous.** In every episode there's one moment when it's clear what she could do to somebody.
+- **She never chases twice in one scene.** She makes a move, she enjoys the result, and she goes.
+- **She keeps something back.** One crack an episode, never explained, covered at once with a joke.
+
+It's all voice, wit, glamour and nerve. Nothing explicit, nothing crude, and nobody ever does it to her: she decides.
+
 ## Mask
 - **Midnight:** glamorous **feminine** noir performance — coat, hat, smoky allure, coded language, withheld truth. Mystique = beauty + power + performance. **Not androgynous.** Not “gender-ambiguous until she decides.” Not “not really a femme fatale.”
 - Underworld and many clients meet **Midnight**; Jack and the street may know **Mariko** as the one-name woman. Gap between mask and woman drips across episodes.
@@ -87,13 +124,13 @@ is the only crack in episode one. She passes it off as nothing, and Jack doesn't
 ## Physical
 - **Age band:** Late twenties to early thirties.
 - **Height / build / movement:** About 5'6"–5'7". Lithe, graceful; moves with quiet confidence and precision. Always calculating space and what it communicates. Can run in everything she wears.
-- **Hair / eyes / face:** Glossy black hair — sharp bob or immaculate modern style (appears effortless; isn’t). Dark, intelligent eyes; amusement, calculation, or unreadable depth. Elegant features; master of the subtle smile that makes people confess.
+- **Hair / eyes / face:** Glossy black hair in a sharp bob, to the jaw (appears effortless; isn’t). Dark, intelligent eyes; amusement, calculation, or unreadable depth. Elegant features; master of the subtle smile that makes people confess.
 - **Distinguishing marks (soft color):** Optional small scar where a neural port once was (behind ear / hairline) — she does not discuss it. Cultivates polished perfection; discreet high-end personal tech possible as jewelry or hidden lace.
 - **How the body reads on audio:** Soft fabric move; heels or quiet flats on wet stone; perfume that arrives before she does; smile you can hear; jewelry tap when she’s thinking; Midnight’s coat/hat presence as a different acoustic silhouette.
 
 ## Attire & Gear
-- **Everyday look (Mariko):** Sophisticated modern femininity as a conscious tool. Dark / muted tailored pieces — black, deep gray, midnight blue. High-fashion synth-fabrics / smart clothing that never screams a logo. Always put-together; appearance used to influence perception and project control.
-- **Midnight look:** Glam feminine noir — dark coat, wide-brimmed hat, smoky silhouette. Performance that leans into allure. May use projected / Spectrum presence for underworld meetings; still **visually and vocally feminine**, never androgynous-default mystery.
+- **Everyday look (Mariko):** See **The poster**. The dark blue coat with the red lining, one black glove, and one strong color underneath. High-fashion synth-fabrics / smart clothing that never screams a logo. Always put-together; appearance used to influence perception and project control.
+- **Midnight look:** Glam feminine noir: the same coat, and a wide-brimmed hat low over one eye. The hat is the mask. When she comes to Jack without it, in the rain, that's a decision. Performance that leans into allure. May use projected / Spectrum presence for underworld meetings; still **visually and vocally feminine**, never androgynous-default mystery.
 - **Recurring gear / toys:** Hidden interfaces; jewelry-disguised data ports; custom encrypted comm; social masks; local AR manipulation; compartmentalized contact web. Looks analog on the surface when she chooses; tech is hidden, not absent.
 - **Tech posture:** Deep fluency. She *chooses* when to look simple. Contrast with Jack: he chose analog reality; she can simulate analog as costume.
 
@@ -190,7 +227,7 @@ is the only crack in episode one. She passes it off as nothing, and Jack doesn't
 - The fair clues by which Jack uncovers her Midnight persona in episode one, and the actions she conceals afterward.
 - When anyone learns Katsura.
 - Who owns the debt book. Her sister's given name, how she died, and which tower it is. General rules are in `../debt-book.md`.
-- Whether the stolen love-voice was a literal recording, a forged persona, or both.
+- Who recorded the stolen love-voice, and who she was talking to. (S01E03 proposes that it was real, that three words of it are "I love you", and that copies are for sale. Jack had one in his hand and didn't play it.)
 - Origin story beats (family / flight / Stacks years) — texture available from keepers, not locked chronology.
 - Full contact web and safehouse address — add when used.
 
