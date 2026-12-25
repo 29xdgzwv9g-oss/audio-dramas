@@ -58,4 +58,4 @@ Use two or three, plus one place we've never heard.
 ## Danger you can hear
 Build the fear on what can't be seen: a sound that stops, a polite threat, a step and a drag on a dark stair. A fight stays only if it changes something talk couldn't, can be followed with your eyes shut, and hurts somebody in the next scene. One blow, one body, quiet. One shot is worse than twenty. Most episodes need one fight at the most, and plenty need none.
 
-<!-- lore: 1377713ae2 -->
+<!-- lore: d8d1cdc003 -->

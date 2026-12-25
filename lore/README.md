@@ -4,7 +4,7 @@ Everything we know about the show's people and their city. Each fact lives on on
 
 **What we're aiming for**
 - [The show](the-show.md): what it is, how it sounds, and what it never does
-- [Inspirations](inspirations.md): the works behind it, and the feeling we take from each
+- [Inspirations](inspirations.md): a running list of the works behind it, the feeling we take from each, and where to start watching
 
 **The people** *(everything from here on has spoilers, and Mariko's page has the biggest)*
 - [Jack Rainer](jack-rainer.md)

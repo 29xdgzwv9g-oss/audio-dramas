@@ -10,6 +10,15 @@ The parts of the city, the rooms in them, and where to set a scene. In a show ma
 
 *The names and moods of the show's own districts are the creator's. The creator also wants each part of the city to be one you'd know at a glance, from its buildings alone. The rooms, the sounds and the details here are proposed.*
 
+## The city's the future. Jack isn't
+*The creator, December 24, 2026: this is a cyberpunk city, and Jack is the analog holdout in it, by choice.*
+
+- **Around Jack, everybody's wired.** Faces worn by light, voices that aren't anyone's, doors and signs and trams that know who you are, feeds that never shut up. People here are as bored by it as we are by traffic lights.
+- **Jack picks paper, a landline and his own two eyes.** Nothing of his can be switched off, looked up or changed from far away. In a city drowning in signals, he's the one looking at the floor.
+- **So put one ordinary machine in every scene,** used by somebody who doesn't think about it. Never explain it. We hear it, and somebody swears at it.
+- **And when a place is old-fashioned, it has a reason.** The chalkboard, the pipes, the paper files: they're there because nobody can get at them down a wire. If there isn't a reason, it's only a costume.
+- **A quick test:** could this scene be happening in 1948? Then it isn't finished.
+
 ## Where to set a scene
 
 | You need | Go to | Because |
@@ -30,11 +39,12 @@ The parts of the city, the rooms in them, and where to set a scene. In a show ma
 | A clock that everyone can hear | The whistle at the [Foundry](#the-foundry), the tide, or the last tram | It's in the air already. Nobody has to say it |
 | Something slightly wrong | [The shuttered shop](#where-jack-keeps-going-back), or the Gardens after dark | [The Mist](the-mist.md) comes close there, and that's all it does |
 
-**Making a new room work in sound.** Give it four things:
+**Making a new room work in sound.** Give it five things:
 1. **One steady noise** that's nowhere else on the show. If you can't name it, it's the wrong room.
 2. **One thing that moves:** a door that sticks, an elevator, a tide.
 3. **A floor.** Jack's step and drag tells us where we are before he does. Each part below says what's underfoot.
 4. **A reason he can't just leave.**
+5. **One machine from this city,** that nobody in the room has noticed for years.
 
 Most episodes need two or three places we know, and one we've never heard. When an episode uses a room from this page, write its number beside it.
 
@@ -46,7 +56,7 @@ Not a map. There isn't one yet, and an episode can put a street wherever it need
 - **The money's at the top.** Midtown is over the bridge. Cloud Heights is above everything, and you go up by elevator.
 - **Farther out,** by train: the Lantern Ward one way, the Foundry the other. Over it all run the high roads, and under it all are the old streets.
 
-**Getting about.** The tram costs a nickel and stops at one in the morning. After that there's one night tram an hour, and it's always the same six people. Taxis won't go below the Exchange after dark. Jack walks. Mariko has a car, and never the same one twice.
+**Getting about.** The tram reads your face and takes its fare. There's one old slot by the door that still swallows nickels, and Jack may be the only man who uses it. After one in the morning there's a tram an hour, with nobody driving and the same six people aboard. Taxis drive themselves, and won't go below the Exchange after dark. Nobody's ever got one to say why. Jack walks. Mariko has a car, and never the same one twice.
 
 **How far?** Anywhere in Jack's part of town, half an hour on foot, the way he walks. Midtown, twenty minutes by tram. The Lantern Ward or the Foundry, most of an hour. Double it in the fog.
 
@@ -59,15 +69,15 @@ The oldest part of the city, down by the water. People call all of it Old Harbor
 ### The Stacks
 Homes piled on homes, small shops, and business done quietly. Jack lives on the edge of it, and most of his clients come from here.
 
-- **What you'd see:** brick tenements built for four floors and grown to fourteen. Iron stairs up the outside, bridges between them, washing on every rail. A child can cross the whole district without touching the ground.
-- **What you hear:** ninety kitchens. Somebody's radio, somebody's baby, somebody learning the trumpet and not getting better. Knocking on the pipes, which [means something](major-players.md#the-stair-captains).
+- **What you'd see:** brick tenements built for four floors and grown to fourteen. Iron stairs up the outside, bridges between them, washing on every rail. Cables looped from roof to roof, secondhand screens in the stairwells, delivery drones roosting on the rails with the pigeons. A child can cross the whole district without touching the ground.
+- **What you hear:** ninety kitchens. Somebody's feed left talking to an empty room, somebody's baby, somebody learning the trumpet and not getting better. Knocking on the pipes, which [means something](major-players.md#the-stair-captains). Everything with a wire in it can be listened to. Nobody's ever tapped a drainpipe.
 - **Underfoot:** iron. Every stair rings, and you can hear which floor he's on.
 - **Who's here:** dockers, cleaners, cooks, newcomers with one suitcase. [Winnie Hara](major-players.md#the-stair-captains), and a captain like her on every stair.
-- **What goes wrong:** rent. A stranger with a clipboard. Somebody hasn't been seen on the stairs since Tuesday, and everyone's noticed, and nobody's said.
+- **What goes wrong:** rent. A stranger with a scanner, reading doors. A landlord who can lock two hundred of them from an office up the hill. Somebody hasn't been seen on the stairs since Tuesday, and everyone's noticed, and nobody's said.
 - **Rooms:**
   - **A landing,** any landing. Six doors, all of them open an inch.
   - **The roof of Number Nine Stair:** pigeons, water tanks, and the only place up there to be alone. Half the building was proposed to here. Winnie Hara has the key, and she knows who's asked for it.
-  - **The all-night laundry,** in a cellar. Warm, loud and full of steam. You can say anything under the machines.
+  - **The all-night laundry,** in a cellar. Warm, loud and full of steam. No microphone can hear a thing over the machines, so people tell the truth in there.
   - **An apartment with nine people in it,** and one of them's lying.
   - **The dry-stacks,** at the far edge, where goods wait and people don't look. See [the warehouse](#season-one-so-far).
 - **The feeling:** everybody's in your business, and thank God.
@@ -75,15 +85,15 @@ Homes piled on homes, small shops, and business done quietly. Jack lives on the 
 ### Neon Harbor
 The strip along the front: working docks and nightlife, bright light, lies for tourists.
 
-- **What you'd see:** one long wet street of signs, every one reflected. Bars named for ships that didn't come back. Sailors, out-of-towners from the other side of the bridge, girls holding menus.
-- **What you hear:** six bands at once, changing as he walks past the doors. Neon buzzing. A barker who never takes a breath.
+- **What you'd see:** one long wet street of signs, every one reflected, and dancers made of light who flicker when the rain comes through them. Bars named for ships that didn't come back. Sailors, out-of-towners from the other side of the bridge, girls holding menus.
+- **What you hear:** six bands at once, changing as he walks past the doors. Neon buzzing. A barker who never takes a breath, because he isn't a person.
 - **Underfoot:** wet cobbles and peanut shells.
 - **Who's here:** people having a very good time, and people paid to make sure of it.
 - **What goes wrong:** he was last seen here, laughing, with somebody nobody can describe. The somebody was wearing a face.
 - **Rooms:**
   - **The Merry Widow,** a sailors' bar. If you ask who the ship was, the barman stops smiling and tells you.
   - **A dance hall at a dime a dance.** Three minutes at a time to question somebody, then the bell goes and she changes partners.
-  - **A photographer's booth** that sells you a picture of yourself with someone famous. Behind the curtain, he'll do more than pictures.
+  - **A booth that rents faces by the evening.** You leave your own name as a deposit. Behind the curtain, he'll do more than an evening.
   - **The alley behind the bands:** all the same music, from the back, with the bins.
   - **The street at six in the morning.** The signs go off with a tick, one after another, and there's one man with a hose.
 - **The feeling:** the best night of your life, sold by the hour.
@@ -92,11 +102,11 @@ The strip along the front: working docks and nightlife, bright light, lies for t
 ### The Lower Docks
 Old docks sunk to the first floor, and still lived in. Wet, unlisted, and full of old ways with the mist. Also called **the Submerged.**
 
-- **What you'd see:** plank walks and rope bridges. Doors that are now windows, and windows that are now doors. Boats tied to bedposts. Lamps, no neon, since most of the power down here is borrowed.
-- **What you hear:** water under everything, all the time, at a different height every hour. Small bells. The people here tie one to every child.
+- **What you'd see:** plank walks and rope bridges. Doors that are now windows, and windows that are now doors. Boats tied to bedposts. Lamps, no neon, since most of the power down here is borrowed. The city's signal gives out at the waterline.
+- **What you hear:** water under everything, all the time, at a different height every hour. Small bells. Up the hill, a child has a tracker. Down here there's no signal, so they tie on a bell.
 - **Underfoot:** planks. Hollow, and they give a little. One of them's always loose.
 - **Who's here:** people who've gone Submerged, which means dropped out of sight. Fishermen. Old women who'll tell you which steps to use tonight, and they're right. The Commodore's men, on the piers above.
-- **What goes wrong:** a witness who won't come up. A boat that came back with one fewer aboard.
+- **What goes wrong:** a witness who won't come up. A wired man who came down to be alone, and found out how quiet his own head is. A boat that came back with one fewer aboard.
 - **They never** whistle after dark. They won't tell you why, and nor will the show.
 - **Rooms:**
   - **Under Pier Six at low tide.** Two hours, and then it's gone. Whatever was hidden there is on a timer.
@@ -109,8 +119,8 @@ Old docks sunk to the first floor, and still lived in. Wet, unlisted, and full o
 ### The Harbor Exchange
 A great iron market hall where cargoes used to be sold. Now it's deals, and people who sell what they know.
 
-- **What you'd see:** a glass roof with half the panes gone, a chalkboard forty feet long, a bidding floor, and an iron gallery round the top hung with curtains.
-- **What you hear:** a thousand people talking under a roof that rains. Chalk. A handbell, and a second of quiet after it, when something's been sold.
+- **What you'd see:** a glass roof with half the panes gone. Prices pouring down walls of light. In the middle of it all, a chalkboard forty feet long, for the deals nobody wants a machine to remember. A bidding floor, and an iron gallery round the top hung with curtains.
+- **What you hear:** a thousand people talking under a roof that rains, half of them to somebody who isn't there. Chalk. A handbell, and a second of quiet after it, when something's been sold.
 - **Underfoot:** sawdust on the floor. Iron grating up on the gallery.
 - **Who's here:** weather sellers, tide sellers, men who know what ship's late. Upstairs, [the face dealers](major-players.md#the-face-dealers).
 - **What goes wrong:** somebody sold something that wasn't theirs. Usually a person.
@@ -139,8 +149,8 @@ The city's shining face: persona shops, clean stone, and signs that know who you
 ### Cathedral Hill
 The top of the tram line, with the old church and the free hospital. The one quiet, honest place that's open all night.
 
-- **What you'd see:** black stone, green copper, a porch light. Steps with somebody always sitting on them. The whole harbor laid out below.
-- **What you hear:** small bells at dawn. The great one is rung on [one night a year](the-debt-book.md#bell-night). Wind. A tram taking the hill, and getting its breath back at the top.
+- **What you'd see:** black stone, green copper, a porch light. No cameras. Sister Agnes had them out with a screwdriver. Steps with somebody always sitting on them. The whole harbor laid out below.
+- **What you hear:** small bells at dawn. In the ward, secondhand machines breathing for people, each a little out of step. The great bell is rung on [one night a year](the-debt-book.md#bell-night). Wind. A tram taking the hill, and getting its breath back at the top.
 - **Underfoot:** worn stone, then clean floorboards.
 - **Who's here:** [Sister Agnes and Father Tom](major-players.md#samaritan-house-and-st-brendans). Whoever got hurt last night and gave no name.
 - **What goes wrong:** somebody's come to finish what they started, and there's no lock on the door. There's a very small nun in front of it.
@@ -155,15 +165,15 @@ The top of the tram line, with the old church and the free hospital. The one qui
 ### The Black Box
 The blocks around police headquarters, all concrete. The law that bends.
 
-- **What you'd see:** nine floors with no windows below the sixth. Lawyers' offices, bail offices, a bar that opens at six in the morning, and rain running down everything the same gray.
+- **What you'd see:** nine floors with no windows below the sixth. Lawyers' offices, bail offices, a bar that opens at six in the morning, and rain running down everything the same gray. Inside, a wall of every camera in the city, and one man asleep in front of it.
 - **What you hear:** concrete, a long way in. Footsteps that come back at you. A buzzer, and a door that lets you through and won't let you back.
 - **Underfoot:** bare concrete. The drag of his foot goes all the way down the corridor and returns.
 - **Who's here:** [the police](major-players.md#the-police-at-the-black-box). Families on benches. Lawyers who cost more than the building.
-- **What goes wrong:** the file's gone upstairs. Or he's the one they've brought in.
+- **What goes wrong:** the machine's record says he wasn't there, and here the record's always right. The file's gone upstairs. Or he's the one they've brought in.
 - **Rooms:**
   - **The front desk at night.** One lamp, one bench, and Sergeant Dunstan's needles.
   - **The file room,** in the second basement. Paper, floor to ceiling, going soft. Paper's the one thing nobody upstairs can change.
-  - **The interview room.** A pipe drips in it. They've been asked to mend it, and they've been asked not to.
+  - **The interview room.** A box on the table hums, and it's supposed to know when you're lying. A pipe drips. They've been asked to mend it, and they've been asked not to.
   - **The steps outside,** where people wait for somebody to be let go.
   - **The Six O'Clock,** the bar across the road. Policemen at one end, the people they arrested at the other, and one bartender who's stopped listening.
 - **The feeling:** everyone in here knows the truth, and it's on a form somewhere.
@@ -172,7 +182,7 @@ The blocks around police headquarters, all concrete. The law that bends.
 Terraces and ponds on the cold side of the hill, where the fog collects. Soft, beautiful and wrong.
 
 - **What you'd see:** clipped hedges, stone lanterns, still water, and about as far as your hand.
-- **What you hear:** nearly nothing. **The city goes out like a lamp when he steps through the gate.** Voices stop at arm's length. Water, somewhere, that you never find.
+- **What you hear:** nearly nothing. **The city goes out like a lamp when he steps through the gate,** and for anybody wired, so does everything in their head. Voices stop at arm's length. Water, somewhere, that you never find.
 - **Underfoot:** gravel. Now and then his steps come back half a beat late, and there's one more than there should be.
 - **Who's here:** couples. People who can't afford to be overheard. An old gardener, who clips the hedges into birds, and says he never did the one by the lower pond.
 - **What goes wrong:** she met someone here every Thursday, and everybody saw them, and nobody saw his face.
@@ -193,8 +203,8 @@ A case can take Jack anywhere. These are bigger than districts, and each would s
 ### Midtown
 Offices, theaters and supper clubs, over the bridge. A closed mouth is for sale here, and so is an open one.
 
-- **What you'd see:** stone towers built like staircases with gold at the top, and deep blue shade at the bottom. Everyone wears gloves.
-- **What you hear:** a band through a wall. Revolving doors. An elevator operator saying the floor as if it was your name.
+- **What you'd see:** stone towers built like staircases with gold at the top, and deep blue shade at the bottom. Everyone wears gloves, because everything you touch here takes a reading of your hand.
+- **What you hear:** a band through a wall. Revolving doors. A human being working the elevator, which costs a fortune, and saying the floor as if it was your name.
 - **Underfoot:** marble, and then carpet, and then nothing. When we can't hear his step at all, he's somewhere expensive.
 - **Who's here:** [Vera Lark](major-players.md#vera-lark), lawyers, actors, the city council, and [Clear Sky](major-players.md#clear-sky) on Tuesday evenings.
 - **What goes wrong:** somebody was done a favor.
@@ -209,7 +219,7 @@ Offices, theaters and supper clubs, over the bridge. A closed mouth is for sale 
 ### Cloud Heights
 Wealth above the weather. It doesn't rain up here. (Episode 4) Also called **the Spire.**
 
-- **What you'd see:** white towers, thin bridges, gardens, and the clouds laid flat underneath. The tops of other towers stick up through them.
+- **What you'd see:** white towers, thin bridges, gardens, and the clouds laid flat underneath. Doors with no handles. Not a machine in sight, and more of them than anywhere in the city. The tops of other towers stick up through them.
 - **What you hear:** **no rain.** That's all it takes. Wind, glasses, a harp or a dance band, and a lot of space.
 - **Underfoot:** marble that nobody else is making any noise on.
 - **Who's here:** [the houses](major-players.md#the-houses-above-the-weather), their guests, and three times as many people carrying trays.
@@ -218,7 +228,7 @@ Wealth above the weather. It doesn't rain up here. (Episode 4) Also called **the
   - **The elevator up.** Four minutes. His ears go. The rain on the cage thins out, and stops.
   - **The servants' passage,** a plain corridor inside the walls. Every party on the hill, heard from behind.
   - **A window washer's cradle,** outside the ninety-fourth floor.
-  - **The coat room.** One wet trench coat among the furs, and an attendant who's kind about it.
+  - **The coat room.** You check your coat, and the staff check their faces: everyone who carries a tray up here wears the same one. One wet trench coat among the furs.
   - **A nursery** where the child's never been outside.
   - **A terrace.** See [season one](#season-one-so-far).
 - **The feeling:** a perfect morning on a balcony with no rail.
@@ -226,7 +236,7 @@ Wealth above the weather. It doesn't rain up here. (Episode 4) Also called **the
 ### The Lantern Ward
 Narrow lanes, curved roofs and paper lanterns, with trains stacked three deep behind them. Everyone belongs to somebody.
 
-- **What you'd see:** dark timber, paper screens with a light behind them, moss, shrines between towers. No neon at all. There's no law against it. It just wouldn't be polite.
+- **What you'd see:** dark timber, paper screens with a light behind them, moss, shrines between towers. No neon at all. There's no law against it. It just wouldn't be polite. The machines have manners as well. The one that sells hot cans has a little tiled roof, and it bows.
 - **What you hear:** turn one corner and the trains stop. Wooden sandals, crickets, a bell on a string, low voices through paper.
 - **Underfoot:** he has to take his shoes off. Bare boards, one sock with a hole in it, and a limp with nothing to hide it.
 - **Who's here:** big families, monks, cooks, [the Akagi family](major-players.md#the-akagi-family) and [Captain Saito](major-players.md#captain-saito).
@@ -255,17 +265,17 @@ Out through the red gate of the Lantern Ward, and it's nothing but neon. Nobody 
 - **The feeling:** being nobody, and how restful that is, and what it's costing.
 
 ### The Foundry
-Furnaces that never go out, and rail yards. It builds the trams, the cranes and nearly everything with a plug on it.
+Furnaces that never go out, and rail yards. It builds the trams, the cranes, the drones, and most of the arms and legs in the city.
 
 - **What you'd see:** chimneys, zigzag roofs, black brick. A furnace opens, and for one second you can read every sign in the street.
 - **What you hear:** hammers. **People talk in the gaps between them,** so a scene here comes in pieces, and the pieces matter. A steam whistle runs the day.
 - **Underfoot:** cinders outside. Steel grating inside, with a long way to look down.
 - **Who's here:** [Sam Carver, Edwin Bright](major-players.md#the-union-at-the-foundry), and forty thousand people who say what they mean, loudly.
-- **What goes wrong:** an accident. The machine works perfectly. The man was careful.
+- **What goes wrong:** an accident. The machine works perfectly. The man was careful. Or he's been fired, and the arm he's wearing belongs to the company.
 - **Rooms:**
   - **The furnace floor** at the change of shift. Two minutes when nobody's in charge.
   - **The Slag Pit,** a bar. If you got hurt today, the first one's free.
-  - **The clean factory on the hill.** White floors, numbers on the overalls, and no noise. After the rest of it, that's frightening.
+  - **The clean factory on the hill.** White floors, a mile of hands on a moving line, all opening and closing, and no noise. After the rest of it, that's frightening.
   - **The rail yards.** Ninety tracks. Something's knocking, politely, inside a sealed car.
   - **The union hall** on the night of a vote. Six hundred pairs of boots.
 - **The feeling:** the end of a double shift, sore all over, looking at a thing that wasn't there this morning.
@@ -273,10 +283,10 @@ Furnaces that never go out, and rail yards. It builds the trams, the cranes and 
 ### The Undertown
 The old streets under the streets. When the city was raised, nobody knocked them down.
 
-- **What you'd see:** brick arches, painted shop signs, front doors with their numbers still on. Gas lamps, where somebody's kept one going. No sky.
+- **What you'd see:** brick arches, painted shop signs, front doors with their numbers still on. Lamps, where somebody's kept one going. No sky, and no signal.
 - **What you hear:** drips, a train that doesn't stop, and the street overhead, through a grating, going about its day. **Sound carries strangely.** You can hear a match a hundred yards off, and lose a man beside you.
 - **Underfoot:** wet brick, then water to the ankle. If it's up to his knee, he should have turned back.
-- **Who's here:** people with nowhere else to be, and people who'd prefer it wasn't mentioned. [The Lamplighters](major-players.md#the-lamplighters).
+- **Who's here:** people with nowhere else to be, and people hiding from machines that can find anybody. It's the one part of the city where everyone has to live the way Jack does. [The Lamplighters](major-players.md#the-lamplighters).
 - **What goes wrong:** he went down to hide for one night. That was a month ago.
 - **Rooms:**
   - **Lower Cable Street.** Forty families, front steps scrubbed every morning, always about seven in the evening.
@@ -287,10 +297,10 @@ The old streets under the streets. When the city was raised, nobody knocked them
 - **The feeling:** holding up a small lamp in a very big room.
 
 ### The Overways
-The high roads, on legs, over everybody's roofs. Trucks by day. By night, whoever's in a hurry.
+The high roads, on legs, over everybody's roofs. Trucks with nobody in them by day. By night, whoever's in a hurry.
 
 - **What you'd see:** orange lamps down both edges, the whole city going by underneath, and no way off for a mile.
-- **What you hear:** rain on a car roof, and the joints in the road, *tock-tock, tock-tock,* like a clock that speeds up. Under it all, an engine that's a little too close.
+- **What you hear:** rain on a car roof, and the joints in the road, *tock-tock, tock-tock,* like a clock that speeds up. A convoy going by with no drivers, all changing gear on the same second. Under it all, one engine that's a little too close, and somebody's at the wheel of that one.
 - **Underfoot:** nothing. He's in a car, and Mariko's driving. It's the best place for the two of them to talk, since neither has to look at the other.
 - **Who's here:** truckers, ambulances, couriers. A few nights a year, [the League](major-players.md#heard-and-hardly-ever-met), and then everyone else gets off.
 - **What goes wrong:** somebody ran him off the road, and eleven cars went by.
@@ -318,7 +328,7 @@ On this show it's always a wet winter, a dry hour is news, and [there isn't a se
 **Mrs. Aoki's noodle shop.** A counter, eleven stools, one big pot. She knows who came by while he was out, and he has to finish the bowl to hear it. Since episode 4 it's boarded on one side.
 *Sounds like:* a pot, a ladle, rain on an awning, a bowl set down hard.
 
-**Nickel's newsstand.** At the foot of the tram hill, open all night. Papers, cigarettes, bets, and who got on and who got off. The other side buys here too.
+**Nickel's newsstand.** At the foot of the tram hill, open all night. Real papers, which people buy because nobody can change one after it's printed, cigarettes, bets, and who got on and who got off. The other side buys here too.
 *Sounds like:* tram cables humming underground, a coin on a counter, a paper bale cut open.
 
 **The quiet lounge.** In Midtown, where discretion is what's for sale. By midnight everyone knows that Jack asked.

@@ -78,7 +78,7 @@ The people who carry the one old book and collect on its pages: Cole Reeves, and
 How the book works is on [its own page](the-debt-book.md).
 
 - **Want:** everything in order. A page is a promise somebody made, and they're only the ones who remember it.
-- **How they work:** they come to the door in pairs, on foot, with an umbrella. They tell you the date you signed, what you were wearing and how it was raining. They take work, silence or a son, and give you a receipt.
+- **How they work:** on paper, in a city that isn't. Midnight can change anything on a wire, so nothing of theirs has ever touched one. They come to the door in pairs, on foot, with an umbrella. They tell you the date you signed, what you were wearing and how it was raining. They take work, silence or a son, and give you a receipt.
 - **[Cole Reeves](other-people.md#cole-reeves)** is a collector. He lost a page in episode 1, and he's had to write the letter explaining it.
 - **Miss Adeline Crewe,** the senior clerk. About sixty, gray gloves, ink on one cuff. She's written every page for twenty-six years. She doesn't know a single face, and she knows everybody.
   - **Talks:** about you, to you, in the past tense, as if she were entering it. Never raises her voice, and never says "sorry".
@@ -95,10 +95,10 @@ They rent, sell and steal faces and voices, from curtained booths at the Harbor 
 - **Want:** a quiet market. They'll sell to both sides and tell neither.
 - **How they work:** a face for the evening is a night out. A face for good is a crime, and they'll do that too. The trade is legal at the front of the booth, and goes on behind the curtain. Some people sell their own. They were hungry, and they thought of it as a photograph.
 - **◆** The world outside the show calls them *persona brokers*. On the show, "a man who sells faces" is quicker.
-- **Silas Glass** is the best of them. Mild, fifty, a tape measure round his neck like a tailor. He asks every customer what the face is for, and he writes down the answer. That ledger is the most dangerous object at the Exchange.
+- **Silas Glass** is the best of them. Mild, fifty, a tape measure round his neck like a tailor. There's a machine that would do it in a second. He says it misses things. He asks every customer what the face is for, and he writes down the answer. That ledger is the most dangerous object at the Exchange.
   - **Talks:** in measurements, looking at you and not listening. "Forty-one round the jaw. You've been hit there. Twice."
   - **You hear:** a tape pulled out, and snapping back.
-- **The boy at the Exchange** (mentioned in episode 3) will copy anything for a sandwich. He's about twelve, he's better than Glass, and he hasn't thought about any of it yet. Somebody ought to get to him before Glass does.
+- **The boy at the Exchange** (mentioned in episode 3) will copy anything for a sandwich: a voice, a face, a lock, the way you walk. He's about twelve, he's better than Glass, and he hasn't thought about any of it yet. Somebody ought to get to him before Glass does.
 - **With Jack:** they're the long case. He wants everyone who trades in stolen selves, and he can't yet prove who's at the top.
 - **With Mariko:** the same trade, and she'd slap you for saying so. She sells a person a way out. They sell other people a way in.
 - **Good for:** a man who wants to buy back the face he sold. A bride who's never seen her husband's own. An heiress in two places at once.
@@ -120,7 +120,7 @@ They rent, sell and steal faces and voices, from curtained booths at the Harbor 
 ◆ Owns the best supper club in Midtown. She does people favors, and never mentions them again.
 
 - **Wants:** a room full of people who can't quite say no to her.
-- **How she works:** your father's hospital bill is paid. Your son has a job. You find out who did it, and you go to thank her, and she touches your sleeve and says not to be silly. The judge once went to thank her, too. So did the man who picks what goes in the papers. She's never threatened anybody.
+- **How she works:** your father's hospital bill is paid. Your son has a job. You find out who did it, and you go to thank her, and she touches your sleeve and says not to be silly. Something ugly about you was all over the feeds at noon, and by one it had never been there. The judge once went to thank her, too. So did the man who picks what goes in the papers. She's never threatened anybody.
 - **Talks:** low, lovely and personal. She calls you sweetheart, and asks after somebody only you would know about. "Oh, we don't owe each other, sweetheart. We're friends."
 - **You hear:** her club's band dropping to nothing when she crosses the floor.
 - **With Jack:** he's the only man in town who paid for his own drink. She's framed the coin.
@@ -132,10 +132,10 @@ They rent, sell and steal faces and voices, from curtained booths at the Harbor 
 A few dozen families in Cloud Heights who own most of what's underneath, and have never been down to look at it. The oldest is Augustus Whitlock.
 
 - **Want:** for nothing to change, and nobody to say their name.
-- **How they work:** through a lawyer, a manager and a telephone. They own your building through a company that's owned by a company. Rich people pay to have their names taken off things, so Jack can spend a whole episode finding out whose door to knock on.
-- **◆ Augustus Whitlock** owns more people's debts than anyone alive. Eighty-three, courteous, hasn't left his chair in years. He hears the city by telephone.
+- **How they work:** through a lawyer, a manager and a building that does as it's told. Your door, your heat, your light and your elevator all answer to somebody up there. They own your building through a company that's owned by a company. Rich people pay to have their names taken off things, so Jack can spend a whole episode finding out whose door to knock on.
+- **◆ Augustus Whitlock** owns more people's debts than anyone alive. Eighty-three, courteous, hasn't left his chair in years. He listens to his buildings: every door, every tap, every argument on every stair, forty thousand of them, turned down low.
   - **Talks:** few words, dry as paper, and long waits. "I have never taken anything that wasn't signed for."
-  - **You hear:** a clock, a very large room, and no rain.
+  - **You hear:** a clock, a very large room, no rain, and under it a murmur that turns out to be other people's kitchens.
 - **The owners of one old dock tower** *(season one).* A small group, up here and in Midtown. Midnight ruins them one at a time, and the ones who are left are frightened. Nobody can say why that tower. See [Mariko](mariko.md#the-garden) for the truth, which the show doesn't tell yet.
 - **The people who see everything:** maids, elevator operators, and **◆ Tommy Brody,** who washes the windows from a rope. He's been outside every room up there, and nobody's ever looked at him.
 - **With Jack:** they're the people who paid for it. He has to get up there first, and he's always the wettest man in the room.
@@ -161,10 +161,10 @@ They decide who's Verified, and so who counts. Nobody's ever met one, only its l
 ◆ A self-help company that finds out what you're ashamed of and sells you the cure. Its best seller is Bernadette Van Horn. Good for a light one.
 
 - **Wants:** your last $99, and then the next.
-- **How it works:** the first evening is free, in a hotel ballroom in Midtown, with coffee and folding chairs. A man at the front cries at the same moment every week. The course is $99. Half the pages of the workbook are blank. If it doesn't work, you weren't ready, and there's a course for that.
+- **How it works:** the first evening is free, in a hotel ballroom in Midtown, with coffee and folding chairs. The $99 gets you a voice in your ear that talks you into being better. It's your own voice, only kinder. A man at the front cries at the same moment every week. If it doesn't work, you weren't ready, and there's a course for that.
 - **◆ Bernadette Van Horn** sells it. Quick, gorgeous, impossible to embarrass, and the best company in the room.
   - **Talks:** a wink with a price on it. "I'm not lying to you, darling. I'm *rounding up.*"
-- **With Jack:** she's sure she could do something with him. She's got a workbook open before he's sat down.
+- **With Jack:** she's sure she could do something with him. She's fitting the earpiece before he's sat down. He hands it back.
 - **With Mariko:** Mariko laughs out loud, and buys one.
 - **Good for:** the light one. A salesman who's started believing it. A room where Jack has to say something he's ashamed of, out loud, and says something else.
 - **Leave alone:** the joke is on the people selling. It's never on the people buying, who only wanted to be better, and that's brave. It isn't a church, and it never sounds like one. And the name needs changing or checking before anyone records it, because real counseling businesses are called Clear Sky.
@@ -179,18 +179,19 @@ Some are honest (Officer Price, Sergeant Dunstan, young Kit Sorrel), one's bough
 *The creator approved the Black Box as one of Jack's regular places, with Officer Price. The rest is proposed.*
 
 - **Want:** the case closed. An honest one wants it closed because it's solved.
-- **How they work:** a case with somebody Verified in it goes upstairs, and doesn't always come down. Three kinds of policeman work there. **The Old Badges** go by the book and are waiting for their pensions. **The Contract Desk** draws two salaries, and the second is from company lawyers. **The Young Lions** want to fix it all by Friday.
-- **With Jack:** he's useful, he's a nuisance, and he drinks. In episode 4 they were very nice about it, and they didn't believe a word.
+- **How they work:** by the record. Every door, tram and camera keeps a log, and at the Black Box the log says what happened, and a man only says so. That's fine until somebody's got at the log. A case with somebody Verified in it goes upstairs, and doesn't always come down. Three kinds of policeman work there. **The Old Badges** go by the book and are waiting for their pensions. **The Contract Desk** draws two salaries, and the second is from company lawyers. **The Young Lions** want to fix it all by Friday.
+- **With Jack:** he's useful, and he's a nuisance. He's the man who comes in with a wet shoe and a pencil to say that the machine's wrong. It's happened often enough that they've stopped laughing.
 - **With Mariko:** they've got a file on Midnight. It has a drawing of a hat in it.
 - **Leave alone:** the police aren't a joke, and they aren't all rotten. When Jack wins, it should sometimes be because one of them did his job.
 
 **Officer Daniel Price ◆,** an Old Badge. Gray, careful, eleven years without a promotion. He won't sign a false report, and he won't break a rule for Jack either.
 - **Wants:** to retire with his own name still worth something.
+- **On paper:** he prints out everything he signs, and keeps it in a biscuit tin. Nobody's asked him why.
 - **Talks:** like a man reading you a form. When he comes to the part that's wrong, he stops, and turns the page. **The pause is the answer,** and Jack has to hear it.
 - > PRICE: Found in the water, six a.m. Hat, one. Shoes, two. Overcoat, one. (*a page turns*) Dry goods, returned to the family.
 - **The catch:** he only answers the question you asked.
 
-**Sergeant Olive Dunstan,** the front desk, all night, every night. She's seen everything, and she's knitting it.
+**Sergeant Olive Dunstan,** the front desk, all night, every night. She's seen everything, and she's knitting it. The wool isn't connected to anything, she says.
 - **Talks:** flat, kind, never looks up. "Sit there. He's not in. He'll be not in till ten."
 - **You hear:** needles. When they stop, somebody's in trouble.
 
@@ -206,7 +207,7 @@ Some are honest (Officer Price, Sergeant Dunstan, young Kit Sorrel), one's bough
 ◆ Runs the police in the Lantern Ward. Handsome, tireless, loved by the papers, and he owns half the people he's ever let go.
 
 - **Wants:** order. He really has cut crime.
-- **How he works:** in his desk is a drawer of confessions, already typed, with a blank where the name goes. He gives you tea. You sign, and you're home by ten. After that, there's a piece of paper.
+- **How he works:** in his desk is a drawer of confessions, already typed, with a blank where the name goes. He gives you tea. You sign, and you're home by ten. The records already show you were there. He's seen to that. After that, there's a piece of paper.
 - **Talks:** cool, exact, courteous. "Please. Sit. This is only so that we can all go home."
 - **You hear:** tea poured, very slowly. A drawer. A pen, uncapped and put down in front of somebody.
 - **With Jack:** he respects him, and he's typed one up.
@@ -223,10 +224,10 @@ A free hospital with no lock on its door, and the old church beside it: Sister A
 *The creator approved Samaritan House as one of Jack's regular places.*
 
 - **Want:** everybody mended, fed and home.
-- **How they work:** nobody's asked for a name. So the police, the clerks and the Commodore would all like a word with whoever's in bed nine, and they can't have one.
+- **How they work:** nobody's asked for a name. The scanner at the door's been broken for eleven years, and she'd like to see somebody mend it. So the police, the clerks and the Commodore would all like a word with whoever's in bed nine, and they can't have one.
 - **Leave alone:** the faith here is sincere, and it's nobody's joke or cover story. The priest did not do it.
 
-**Sister Agnes ◆,** the surgeon. Tiny, blunt, unafraid of anyone with a gun, since she's usually just taken a bullet out of him. (*Agnes Mori, in full. Her family has a noodle shop in the Lantern Ward.*)
+**Sister Agnes ◆,** the surgeon. Tiny, blunt, unafraid of anyone with a gun, since she's usually just taken a bullet out of him. She does arms, eyes and implants too, from parts, and she'll take out a tracker for nothing. (*Agnes Mori, in full. Her family has a noodle shop in the Lantern Ward.*)
 - **Wants:** thirty more beds, and one quiet night.
 - **Talks:** in orders, with her hands full. "Hold this. No, *hold* it."
 - **The catch:** she never tells Jack what she promised not to. She'll say, "I can't tell you that," and then she'll tell him which chair to wait in.
@@ -243,7 +244,7 @@ A free hospital with no lock on its door, and the old church beside it: Sister A
 Every stairwell in the Stacks elects one, by shouting. They hold the spare keys and settle the fights. The most feared is Winnie Hara.
 
 - **Want:** the rent held, the lights on, and the landlord nervous.
-- **How they work:** by knocking on the pipes. Once means a stranger's coming up. Twice, it's the police. Three times means everybody out on the stairs, now, in whatever you've got on.
+- **How they work:** by knocking on the pipes, because everything with a wire in it can be listened to. Once means a stranger's coming up. Twice, it's the police. Three times means everybody out on the stairs, now, in whatever you've got on.
 - **Winnie Hara** of Number Nine Stair is the most feared. Seventy-four, four feet ten. She's buried three landlords, and went to the funerals for the sandwiches.
   - **Talks:** short questions, and she knows the answers. "Who's your mother? No. Who's your *mother?*"
 - **With Jack:** he's not on her stair, and she's told him so. She'd still like to know when he last had a vegetable.
@@ -251,7 +252,7 @@ Every stairwell in the Stacks elects one, by shouting. They hold the spare keys 
 - **Good for:** a whole building that knows who did it, and won't say. A witness hidden by ninety families at once. The best chase on the show: listen to the pipes.
 
 ### Mack Doyle and the Second Wind
-◆ Skipper of the ugliest tugboat in the port. He's never left anyone in the water, and he's never sent a bill. (Mentioned in episode 2)
+◆ Skipper of the ugliest tugboat in the port. He's never left anyone in the water, and he's never sent a bill. There's nothing on her smarter than a kettle. (Mentioned in episode 2)
 
 - **Wants:** to keep the boat. He's always a month from losing it.
 - **Talks:** good news, at the top of his voice, over an engine. "There's room! There's never any room! Get in!"
@@ -265,7 +266,7 @@ Every stairwell in the Stacks elects one, by shouting. They hold the spare keys 
 ◆ Volunteers who go down into the old streets under the city to fetch back people who are lost. Captain Lamb runs them.
 
 - **Want:** everybody home.
-- **How they work:** in pairs, on a rope, with a lamp every fifty yards. They keep a list of everyone who went down and hasn't come up.
+- **How they work:** in pairs, on a rope, with a lamp every fifty yards. There's no signal down there, so nobody's phone will save them. They keep a list of everyone who went down and hasn't come up.
 - **Captain Josephine Lamb:** fifty-five, square, unsentimental, a coat with forty pockets.
   - **Talks:** like a good sergeant. "Lamp. Rope. Sandwich. Now you may be brave."
 - **With Jack:** they'd have him tomorrow. He goes down alone, and she tells him what she thinks of that.
@@ -293,17 +294,17 @@ Every stairwell in the Stacks elects one, by shouting. They hold the spare keys 
 - **Want:** fair pay, safe furnaces, and their own names on what they've made.
 - **Sam Carver** leads them, when he can't get out of it. Fifty, broad, slow to anger, a lay preacher. He leads the men in prayer before he leads them through the gate, and he holds them back afterward, which is harder.
   - **Talks:** slow and low, like a bell a long way off. "Let's all of us just put that down."
-- **Edwin Bright** owns the factory on the hill. Thin, courteous, always a little cold. The work's paid well and the clinic's free. He's never made a thing himself that worked, so he buys the names off things that do.
+- **Edwin Bright** owns the factory on the hill. Thin, courteous, always a little cold. The work's paid well and the clinic's free. If the work takes your arm, he'll give you a better one. It's leased. He's never made a thing himself that worked, so he buys the names off things that do.
   - **Talks:** like a very good hotel. "I think you'll find it generous. I tried hard to make it generous."
 - **With Jack:** he's no union man and no company man. Carver hired him once, and paid him in coins.
-- **Good for:** sabotage. A strike with a murder in it. An accident that was somebody's arithmetic.
+- **Good for:** sabotage. A strike with a murder in it. An accident that was somebody's arithmetic. A man on strike whose own arm won't let him past the gate.
 - **Leave alone:** neither side's a cartoon. No speeches.
 
 ### The Mist divers
 ◆ They go into the deep fog for money and salvage, and because they can't stop. People call them Ghost Chasers, and Jory Vane is the best.
 
 - **Want:** one more dive.
-- **How they work:** a rope, a mask, a bell, and somebody up top who counts. They bring back things that were lost in there, and not always themselves.
+- **How they work:** a mask, a rope, a bell, and somebody up top who counts. They tried machines first. The machines came back fine, and wouldn't say where they'd been. They bring back things that were lost in there, and not always themselves.
 - **Jory Vane** has been down sixty times. The rule is that any diver who says "just once more" has to quit. She's said it fifty-nine times.
   - **Talks:** half a sentence, a stop, and the rest, as if somebody else was speaking and she let them finish.
   - **You hear:** a small bell on her belt, a moment after you'd expect it.
@@ -316,7 +317,7 @@ Every stairwell in the Stacks elects one, by shouting. They hold the spare keys 
 ## Heard, and hardly ever met
 - **The League.** ◆ Illegal car races on the high roads, a few nights a year. On this show it's thunder overhead, and people stopping in the middle of a sentence to listen. The racers have a story of their own elsewhere.
 - **The Assembly.** The city council, in Midtown. Argues all day, and nothing it passes has reached the Stacks yet. When the show needs a politician, that's where to find one.
-- **The papers.** They like Captain Saito and don't like Jack. They're nearly always a day late and half right.
+- **The feeds, and the papers.** The feeds are instant, endless, and mostly written by nobody. The papers are a day late and half right, and people still buy one, because it says the same thing tomorrow. All of them like Captain Saito.
 
 ## Who can't stand whom
 
