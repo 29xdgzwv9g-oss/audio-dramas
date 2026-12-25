@@ -106,7 +106,7 @@ JACK: A drip.
 
 AOKI: All through it. I got up twice to look at my tap.
 
-JACK: Lionel Gage shot her at ten past nine. I heard him walk in.
+JACK: He shot her at ten past nine. I heard him walk in.
 
 AOKI: At ten past nine he was on that shelf. I'll prove it. I keep them all.
 
@@ -242,7 +242,7 @@ JACK: That's smart. I'd never have thought of that. I only came to say I'm sorry
 
 GAGE: "She's not gone, Professor. She's only out of earshot."
 
-NARRATION: Those are real tears. I step round the pail on my way to the door. There's a hatch in the ceiling over it, painted shut, green, a long time ago. There are three flakes of green paint floating in the water. I don't bring it up. It would only spoil his afternoon.
+NARRATION: Those are real tears. I step round the pail on my way to the door. There's a hatch in the ceiling over it, painted shut, green, a long time ago. There are three flakes of green paint in the water. I don't bring it up. It would only spoil his afternoon.
 
 ## SCENE 6 — THAT'S NOT MY RAIN
 @location: Mrs. Aoki's Noodle Shop
@@ -295,7 +295,7 @@ AOKI: Take it to the police!
 
 JACK: They've got the seal of Harbor Radio. We've got a bucket.
 
-AOKI: Then make another one!
+AOKI: Make another one!
 
 JACK: Who'd believe a copy? They'll hardly believe the bucket. No. If he was really in that booth, he won't care about a wire. If he sends somebody for it, he wasn't. Have you got one you don't like?
 
@@ -527,7 +527,7 @@ NARRATION: Thursday. I've been through all of Peg's pages. The last sheet isn't 
 
 SFX: heels. Four steps.
 
-JACK: The fat man by the piano. He's in the paper. He woke up on Monday, and his own front door asked him who he was. He's sold everything, and left town. All his cleaners got an envelope the week before.
+JACK: The fat man by the piano. He's in the paper. He woke up on Monday, and his own front door asked him who he was. He's sold everything, and left town. All his cleaners got an envelope.
 
 MARIKO: How generous of somebody.
 
