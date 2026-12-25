@@ -2,7 +2,7 @@
 
 A running list of the works behind this show, and what to watch, read or play next. We take the **feeling**. We never take their characters, looks, lines or plots.
 
-**How to read it.** The creator named every work here, except the few marked as suggestions near the end. A star (★) means the feeling is the creator's too, in our words. No star means the feeling is an AI's guess, there to be changed. **Start with** is always our pick, and the links go to the page where we checked it.
+**How to read it.** The creator named every work here, except the few marked as suggestions near the end. A star (★) means the feeling is the creator's too, in our words. No star means the feeling is an AI's guess, there to be changed. **Start with** is always our pick. A link goes to a page about it that we looked up, and a pick with no link hasn't been looked up yet.
 
 **To add one:** when the creator names a work, put it in the table it fits, with what kind of thing it is, the feeling, where it touches the show, and one place to start that you've looked up and not remembered. Star the feeling only if the creator said it. If a work stops being true of the show, take it out. Never add your own finds, except under suggestions.
 
