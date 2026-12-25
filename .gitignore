@@ -1,17 +1,9 @@
-# Audio assets live outside git; the manifests that describe them are tracked.
+# Pages the engine makes. It can always make them again.
+story-engine/out/
+__pycache__/
+
+# Recordings are too big for GitHub.
 *.wav
 *.mp3
 *.aiff
 *.flac
-/Drafts/
-/Exports/
-
-# Generated build products inside episode directories.
-series/*/episodes/*/build/
-series/*/canon/compiled/
-
-__pycache__/
-*.py[cod]
-.venv/
-.pytest_cache/
-*.egg-info/

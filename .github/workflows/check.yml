@@ -13,6 +13,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -e ".[dev]"
-      - run: python -m pytest -q
-      - run: python -m dramakit.cli validate
+      - run: python story-engine/engine.py check
+      - run: python story-engine/engine.py packet S01E05

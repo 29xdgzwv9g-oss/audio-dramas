@@ -1,0 +1,34 @@
+# Decisions
+
+What was chosen, what was turned down, and when. It's here so that nobody reopens a settled question by accident. Newest first.
+
+## December 2026
+- **24:** The show is named **Rainer & Midnight,** with the tagline *One good light*. The city stays Emerald Harbor.
+- **24:** Jack should read like Spike from *Cowboy Bebop*, with Columbo still in him. The war stays unexplained, and a limp is all we get.
+- **24:** Jack doesn't fight constantly. Keep some fights, and do what's best for the story in sound. Learn from *The Shadow*'s radio years.
+- **24:** Mariko is a sexy femme fatale whose poster young men would want. The show can be campy, and never cheesy.
+- **24:** *Proposed:* episodes 2 to 4, the thirteen cases of season one, the ten-season plan, Mariko's four fixed features, and Pickett House as the season's clinic.
+- **23:** Mariko's old goal, a bearer certificate, was dropped because it was confusing and dull. Now she acts for a dead sister who wanted something small. *Proposed:* that it's **one page of the debt book,** and the sunflowers.
+- **23:** The nine places Jack keeps going back to were approved. They don't count as new regulars. *Proposed:* most of the names there, like Mrs. Aoki and Nickel.
+- **23:** She destroys people in her way, protects innocents, and is never pure evil.
+- **23:** Jack is jaded and guarded, the one good light, never morally gray and never a goody two-shoes.
+- **23:** Once a year one person's debt is wiped. Nothing ever sets everyone free.
+- **23:** The show is modeled on *Save the Cat! Writes for TV*: whole cases every week, with big changes drawn out over years.
+
+## September 2026
+- **12:** The creator performs Jack. Every other voice is made by a machine.
+- **12:** Jack alone narrates, in the first person and the present tense.
+- **8:** Jack is a cool loner, with a little of the creator in him. That's meant, and nobody makes fun of it.
+- **12:** Jack's build is broad and solid, like Dick Gumshoe from *Ace Attorney*: big, not ripped. *Turned down:* lean and wiry.
+- **12:** *Find Midnight* became the pilot. [*The Singer's Consent*](../episodes/ideas-for-later/the-singers-consent.md) was parked.
+- **12:** This repository became the show's one home. An older private one, `noir-procedural`, is only an archive.
+- **8:** Jack's wound, need and lie. *Turned down:* a lie about being useful, which fought with the way he pushes people away.
+- **8:** Mariko's need, lie and stolen voice. *Turned down:* a more ordinary wound.
+- **8:** The name **Mariko,** the mask **Midnight,** and the sealed family name **Katsura,** for its cat-like sound. *Turned down:* Nao (hard to say), Mei and Rei (too short), Yuki (too common), Aya, Naomi.
+- **8:** The Mist is soft and strange, like *Fallout*'s mannequins, with a small layer and a deep one. Keep the rules few and positive.
+- **8:** The season one plan. Mariko's fallen family and the last-second rescue were [parked](../episodes/ideas-for-later/parked-twists.md).
+- **8:** The city is Los Angeles, Seattle and Tokyo in one. The nation is unnamed and the year unclear. English and Japanese influences come first, and others can come later. No showy accents for the machine voices.
+- **8:** Online streamer culture isn't the heart of the show. It moved to *Paprika*'s ground: what's real, and who you are. *Turned down:* an androgynous Midnight, and the idea that she "isn't really" a femme fatale.
+
+## How the writing works
+- **December 2026:** the old tools (about 6,300 lines of Python, a grid of plot types and nine separate prompts) were replaced by the [story engine](../story-engine/README.md). They're still in this repository's history on GitHub.

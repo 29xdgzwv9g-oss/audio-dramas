@@ -1,0 +1,61 @@
+# The show, for the writer
+
+The short version of [the lore](../../lore/README.md), and all of it that a writer needs. If the two disagree, the lore is right: fix this page, then run `python3 story-engine/engine.py stamp`.
+
+**Rainer & Midnight.** One good light. An audio drama of about 24 minutes, one whole case an episode, set in Emerald Harbor. Jack Rainer is a detective who works with a pencil in a city where faces and voices can be bought. Mariko sells people new names, under the name Midnight, and helps him for reasons she won't give.
+
+**The promise:** somebody nobody else will help, a mystery you could solve, and a small win that costs something. Anyone can start with any episode.
+
+## How it sounds
+- Old pulp radio, meant sincerely. Short sentences, plain words, real objects. Weather and things do work.
+- **Big and played completely straight.** A gold dress above the clouds, a villain who quotes his mother. Nobody is embarrassed to be in the show, and no line winks. The test: would the character be hurt if you laughed?
+- Dry humor that never undercuts a true moment. No quip contests, no therapy talk, no speeches about society, no politics.
+- The show believes Jack is a good man. Virtue isn't naive here, and no one is told that everybody's corrupt.
+- People don't announce what they feel. They ask if you've eaten.
+
+## Jack Rainer (narrates in the first person, present tense)
+Cool, unhurried, jaded, thick-skinned. Like Spike from *Cowboy Bebop* in feeling, with Columbo still in him. Never those shows' lines or plots. He wants to be the one good light and would never say so. Never morally gray, never a goody two-shoes.
+- **Talk:** clipped, plain, dry. Answers a personal question with the case, the rain or the drink. Plays slower than he is and asks the small dull question. Notices a thing before he admits a feeling. His pictures come from weather, docks, debts, tools, animals, paper, smoke.
+- **He smokes and drinks.** He uses matches, because Mariko has kept his lighter since episode 1. It's old, and it misses the first time. The bottle lives in the desk drawer. Drinking never helps.
+- **He seldom fights.** He says "sit down" quietly and a big man sits.
+- **He says no to dinner.** He keeps people at a distance because he thinks anyone close to him will pay for it.
+- **He distrusts machines,** and he's sometimes wrong to. Some of them really heal people.
+- **In every script:** one cool thing he does without remarking on it, something the case costs him, and one kindness he disguises as something else.
+- He knows only what he sees, hears or is told. He never knows how it ends.
+
+## Mariko (Midnight)
+About thirty, glamorous, funny, dangerous, and enjoying herself. A femme fatale a young man would put on his wall. Never explained away, never sorry for it. Nothing explicit, and nobody ever does it to her: she decides.
+- **Talk:** smooth and precise, close to the microphone. Longer lines than Jack's. She answers a question with a better one. Her pictures come from clothes, knives, mirrors, contracts, perfume. She calls him Rainer. Real anger goes very quiet.
+- **Always the same:** black hair cut to the jaw as if with a razor, a long coat so dark a blue it looks black, with a red lining, one black glove on the left hand, and Jack's stolen lighter. **A new dress every episode,** one color, which Jack notices in a line and minds noticing.
+- **Her sounds:** heels, four steps and a stop. The glove, one finger at a time. A small dry rattle in her pocket.
+- **In every script she's in:** one move on Jack (she enjoys the result and goes), one moment when it's clear what she could do to somebody, and one crack, covered at once with a joke.
+- She ruins people who stand in her way, and that harm is real and seen. She goes out of her way for innocents who are only nearby, then denies it. She never sells another person's private life for convenience.
+
+## The city
+Rain, fog, steep hills, trams, neon, old brick, foghorns. American in its streets and its law, Japanese in its manners, names and noodles, and nobody finds that odd. The nation is never named, and neither is the year. Rich people live in **Cloud Heights,** above the weather. The poor live by the water and in **the Stacks.** Faces, voices and names can be copied and sold. Paper can't be changed from far away, so some people trust it.
+- **The Mist:** some nights the fog takes the sound away and things seem a little wrong. It never solves a case, and nobody explains it.
+- **The debt book:** one old paper book, carried in a square box, with a page for everyone in the Harbor held by debt. Whoever holds your page holds you. No page, no claim. Mariko wants one page. Everyone thinks it's her own.
+- **Bell night:** once a year one person's debt is wiped. It keeps everyone else hoping, and quiet.
+
+## Where Jack goes
+Use two or three, plus one place we've never heard.
+- **The office,** forty-four stairs up. A knocking radiator, one lamp, late rent.
+- **Mrs. Aoki's noodle shop,** downstairs. She hears every foot on the stairs. Worry comes out as orders to eat.
+- **Nickel's newsstand,** at the foot of the tram hill. An informant who talks in headlines and sells to the other side too.
+- **The Black Box,** police headquarters. Officer Daniel Price won't sign a false report, and won't break a rule either.
+- **Samaritan House.** Sister Agnes, a surgeon. She won't say what she promised not to.
+- **The quiet lounge.** The Broker sells names, softly. By midnight everyone knows you asked.
+- **The nightclub,** with a piano that's never quite in tune. **The hired studio,** dead silent, rented by the hour. **The shuttered shop,** with a mannequin that has moved.
+
+## Never
+- **Never explain Jack's limp or the war,** or call it a war wound. If somebody asks, he gives a daft answer. No comrade, letter, clue or flashback.
+- Never climb a slow story past the step marked **now,** and never hint at the next one.
+- Never say in season one whose page Mariko wants or what the seeds are for. She never says "my page". Her family name stays out of it.
+- Never explain the Mist. Never let a machine or luck solve the case.
+- Never cure Jack or Mariko in one episode. Never kill a regular.
+- Never leave Jack's side. If he isn't there, we don't hear it.
+
+## Danger you can hear
+Build the fear on what can't be seen: a sound that stops, a polite threat, a step and a drag on a dark stair. A fight stays only if it changes something talk couldn't, can be followed with your eyes shut, and hurts somebody in the next scene. One blow, one body, quiet. One shot is worse than twenty. Most episodes need one fight at the most, and plenty need none.
+
+<!-- lore: 08f3fd3175 -->
