@@ -32,7 +32,7 @@ About thirty, glamorous, funny, dangerous, and enjoying herself. A femme fatale 
 - She ruins people who stand in her way, and that harm is real and seen. She goes out of her way for innocents who are only nearby, then denies it. She never sells another person's private life for convenience.
 
 ## The city
-Rain, fog, steep hills, trams, neon, old brick, foghorns. American in its streets and its law, Japanese in its manners, names and noodles, and nobody finds that odd. The nation is never named, and neither is the year. Rich people live in **Cloud Heights,** above the weather. The poor live by the water and in **the Stacks.** Faces, voices and names can be copied and sold. Paper can't be changed from far away, so some people trust it.
+Rain, fog, steep hills, trams, neon, old brick, foghorns. American in its streets and its law, Japanese in its manners, names and noodles, and nobody finds that odd. The nation is never named, and neither is the year. Rich people live in **Cloud Heights,** above the weather. The poor live by the water and in **the Stacks.** Faces, voices and names can be copied and sold. Paper can't be changed from far away, so some people trust it. **Nearly everybody with power works the same way:** they give you something you really needed, and then they keep you.
 - **The Mist:** some nights the fog takes the sound away and things seem a little wrong. It never solves a case, and nobody explains it.
 - **The debt book:** one old paper book, carried in a square box, with a page for everyone in the Harbor held by debt. Whoever holds your page holds you. No page, no claim. Mariko wants one page. Everyone thinks it's her own.
 - **Bell night:** once a year one person's debt is wiped. It keeps everyone else hoping, and quiet.
@@ -58,4 +58,4 @@ Use two or three, plus one place we've never heard.
 ## Danger you can hear
 Build the fear on what can't be seen: a sound that stops, a polite threat, a step and a drag on a dark stair. A fight stays only if it changes something talk couldn't, can be followed with your eyes shut, and hurts somebody in the next scene. One blow, one body, quiet. One shot is worse than twenty. Most episodes need one fight at the most, and plenty need none.
 
-<!-- lore: 08f3fd3175 -->
+<!-- lore: 1377713ae2 -->

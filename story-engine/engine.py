@@ -10,6 +10,7 @@ Run it from the top folder:
   python3 story-engine/engine.py season 2            everything needed to plan a season's cases
   python3 story-engine/engine.py fold 1              the job of squeezing a finished season into one short note
   python3 story-engine/engine.py find "Lou Tanaka"   every note that ever mentioned somebody
+  python3 story-engine/engine.py open "The Stacks"   one entry from the lore, whole: a player, a person or a part of the city
   python3 story-engine/engine.py stamp               say that the writer's page matches the lore again
 
 Code counts and collects. It never judges whether a story is good.
@@ -26,7 +27,7 @@ HOW, NOTES, OUT = HERE / "instructions", HERE / "season-notes", HERE / "out"
 EPISODES, LORE = TOP / "episodes", TOP / "lore"
 
 # The writer's page is made from these. When one changes, `check` says so.
-SOURCES = ["the-show", "jack-rainer", "mariko", "the-city", "places", "the-mist", "the-debt-book"]
+SOURCES = ["the-show", "jack-rainer", "mariko", "the-city", "places", "major-players", "the-mist", "the-debt-book"]
 
 # Scenes a new writer reads to learn the sound. Swap in scenes the creator marks "keep".
 SAMPLES = ["S01E04/5", "S01E02/6", "S01E04/10"]
@@ -95,10 +96,14 @@ def lore_mark():
     return hashlib.sha256("".join(read(LORE / f"{s}.md") for s in SOURCES).encode()).hexdigest()[:10]
 
 
-def people():
-    """{'Lou Tanaka': 'the first line about them'}, in the order they're listed."""
-    text = read(LORE / "other-people.md")
-    return {m[1].strip(): m[2].strip() for m in re.finditer(r"^### (.+)\n+(.+)", text, re.M)}
+def entries(page):
+    """{'Lou Tanaka': 'the first line about them'}, in the order the lore page lists them."""
+    return {m[1].strip(): re.sub(r"\[(.+?)\]\(.+?\)", r"\1", m[2]).replace("\u25c6", "").strip()
+            for m in re.finditer(r"^### (.+)\n+(.+)", read(LORE / f"{page}.md"), re.M)}
+
+
+def as_list(page):
+    return "\n".join(f"- **{who}:** {line}" for who, line in entries(page).items())
 
 
 def writers_page():
@@ -205,7 +210,7 @@ def nearest_cases(ep, count=4):
 
 
 def people_for(case):
-    everyone = people()
+    everyone = entries("other-people")
     text = (case["line"] + case["moves"]).lower()
     is_named = lambda who: any(w.lower() in text for w in who.split() if len(w) > 2 and w not in ("The", "Mister", "Mrs."))
     named = [who for who in everyone if is_named(who)]
@@ -261,6 +266,8 @@ def packet(ep):
     sections = [("Your job", how),
                 ("Your episode", job),
                 ("The show", re.sub(r"^# .*\n+.*\n", "", writers_page())),
+                ("Parts of the city", "Pick two or three places, and one room we've never heard. `open` gives you a part's sounds and rooms.\n\n" + as_list("places")),
+                ("The major players", "One at most, or two who can't stand each other. Most weeks, none: the trouble's just a person.\n\n" + as_list("major-players")),
                 ("The slow stories", re.sub(r"^# .*\n", "", read(NOTES / "slow-stories.md")))]
     sections += memory_sections(ep)
     sections += [("People who could come back", "Use one or two at most, or none.\n" + people_for(case))]
@@ -380,7 +387,7 @@ def check(ep, quiet=False):
         look.append(f"'it isn't this, it's that' turns up {turns:.0f} times in a thousand words. It's a machine's habit")
     if not truth_path(ep).exists():
         fix.append("there's no truth page; what really happened gets written first")
-    known = read(LORE / "other-people.md").lower() + read(HOW / "writers-page.md").lower()
+    known = read(LORE / "other-people.md").lower() + read(LORE / "major-players.md").lower() + read(HOW / "writers-page.md").lower()
     new = sorted({c for sc in scenes for c in sc["cast"] if words(c.replace("-", " "))[-1] not in known})
     if new:
         look.append("new people, to add to lore/other-people.md when the episode's finished: " + ", ".join(new))
@@ -425,7 +432,8 @@ def voices(ep):
 def plan(season):
     """The only job that sees every old case, because it's the one that could repeat them."""
     old = "\n".join(f"- {e} {c['title']} ({c['shape']}): {c['case']}" for e, c in cases().items() if season_of(e) < season)
-    page = "\n\n---\n\n".join([read(HOW / "plan-a-season.md"), writers_page(), read(NOTES / "slow-stories.md"),
+    page = "\n\n---\n\n".join([read(HOW / "plan-a-season.md"), writers_page(), "# Parts of the city\n\n" + as_list("places"),
+                              "# The major players\n\n" + as_list("major-players"), read(NOTES / "slow-stories.md"),
                               read(NOTES / "long-plan.md")] + [f"# {n}\n\n{b}" for n, b in memory_sections(f"S{season:02d}E01")]
                              + ["# Every case so far\n\n" + old])
     print(f"{tokens(page)} tokens, roughly. Saved to {save(f'season-{season:02d}', 'packet.md', page)}")
@@ -447,6 +455,15 @@ def find(name):
         for block in re.split(r"\n(?=##+ |- |\*\*)", read(path)):
             if name.lower() in block.lower():
                 print(f"[{path.name}] {block.strip()}\n")
+
+
+def open_entry(name):
+    """The whole of any lore entry whose heading has this name in it."""
+    found = [b.strip() for page in ("major-players", "other-people", "places")
+             for b in re.split(r"\n(?=##+ |---)", read(LORE / f"{page}.md")) if b.startswith("### ")]
+    named = [b for b in found if name.lower() in b.splitlines()[0].lower()]
+    found = named or [b for b in found if any(name.lower() in bold.lower() for bold in re.findall(r"\*\*(.+?)\*\*", b))]
+    print("\n\n".join(found) or f"There's no entry called {name}. Try: engine.py find \"{name}\"")
 
 
 def stamp():
@@ -474,7 +491,7 @@ def status():
 
 def main():
     args = sys.argv[1:]
-    commands = {"packet": packet, "check": check, "listen": listen, "voices": voices, "find": find,
+    commands = {"packet": packet, "check": check, "listen": listen, "voices": voices, "find": find, "open": open_entry,
                 "fold": lambda s: fold(int(s)), "season": lambda s: plan(int(s)), "status": status, "stamp": stamp}
     if not args or args[0] not in commands or (args[0] not in ("status", "check", "stamp") and len(args) < 2):
         sys.exit(__doc__)
@@ -485,7 +502,7 @@ def main():
         if lore_mark() not in read(HOW / "writers-page.md"):
             print("NOTE  the lore has changed since the writer's page was matched to it. Update that page if it needs it, then run stamp.")
         sys.exit(0 if all(ok) else 1)
-    target = args[1] if args[0] == "find" else args[1].upper()
+    target = args[1] if args[0] in ("find", "open") else args[1].upper()
     commands[args[0]](target)
 
 

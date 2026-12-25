@@ -9,16 +9,14 @@ Everything we know about the show's people and their city. Each fact lives on on
 **The people** *(everything from here on has spoilers, and Mariko's page has the biggest)*
 - [Jack Rainer](jack-rainer.md)
 - [Mariko, who works as Midnight](mariko.md)
-- [Everybody else](other-people.md): Mrs. Aoki, Nickel, the Caseworker and the guests
+- [The major players](major-players.md): who has power, who stands in their way, and how to use each of them in a case
+- [Everybody else](other-people.md): Mrs. Aoki, Nickel, the Caseworker, and the guests so far
 
 **The city**
 - [Emerald Harbor](the-city.md): its streets, its classes, its law and its machines
-- [Places](places.md): the districts, the rooms, and what each one sounds like
+- [Places](places.md): the parts of the city, the rooms in them, and where to set a scene
 - [The Mist](the-mist.md)
 - [The debt book](the-debt-book.md), and bell night
-
-**Going deeper**
-- [The world book](world-book/README.md): the whole city in detail. Not written yet
 
 **For reference**
 - [How to say the names](how-to-say-names.md)

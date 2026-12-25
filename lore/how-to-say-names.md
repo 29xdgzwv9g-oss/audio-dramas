@@ -40,5 +40,23 @@ The part in capitals is the loud one.
 | Warden | WOR-dun |
 | Baroness | BAIR-uh-ness |
 | Pickett | PIK-it |
+| Price | PRYSS |
+| Dunstan | DUN-stun |
+| Sorrel | SOR-ul |
+| Hobart Crane | HOH-bart KRAYN |
+| Agnes Mori | AG-nis MOR-ee |
+| Kelleher | KEL-uh-her |
+| Winnie Hara | WIN-ee HAH-rah |
+| Doyle | DOYL |
+| Pike | PYK |
+| Vera Lark | VEER-uh LARK |
+| Silas Glass | SY-lus GLASS |
+| Adeline Crewe | AD-uh-lyn KROO |
+| Whitlock | WIT-lok |
+| Vail | VAYL |
+| Van Horn | van HORN |
+| Saito | SY-toh |
+| Sumire Akagi | soo-MEE-reh ah-KAH-ghee (a hard g) |
+| Jory Vane | JOR-ee VAYN |
 
 **Three that could go wrong:** *Tar Lane* is TAR, as on a road. The tug called *Second Wind* is wind as in weather. *Live*, on the radio, rhymes with *five*.
