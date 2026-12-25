@@ -2,11 +2,13 @@
 
 The short version of [the lore](../../lore/README.md), and all of it that a writer needs. If the two disagree, the lore is right: fix this page, then run `python3 story-engine/engine.py stamp`.
 
-**Rainer & Midnight.** One good light. An audio drama of about 24 minutes, one whole case an episode, set in Emerald Harbor. Jack Rainer is a detective who works with a pencil in a city where faces and voices can be bought. Mariko sells people new names, under the name Midnight, and helps him for reasons she won't give.
+**Rainer & Midnight.** One good light. An audio drama of about 24 minutes, one whole case an episode, set in Emerald Harbor. Jack Rainer is a detective who chooses to work with a pencil, in a city where faces and voices can be bought. Mariko sells people new names, under the name Midnight, and helps him for reasons she won't give.
 
 **The promise:** somebody nobody else will help, a mystery you could solve, and a small win that costs something. Anyone can start with any episode.
 
 ## How it sounds
+- **It steers by four shows:** the fear in *The Shadow*, the slow trap in *Columbo*, the clever work in *Better Call Saul*, the ease and the crew in *Cowboy Bebop*. For the feeling only.
+- **Heroic noir.** Grit without despair. No lectures, no sneering, and nobody made to look stupid so that somebody else looks strong.
 - Old pulp radio, meant sincerely. Short sentences, plain words, real objects. Weather and things do work.
 - **Big and played completely straight.** A gold dress above the clouds, a villain who quotes his mother. Nobody is embarrassed to be in the show, and no line winks. The test: would the character be hurt if you laughed?
 - Dry humor that never undercuts a true moment. No quip contests, no therapy talk, no speeches about society, no politics.
@@ -14,13 +16,14 @@ The short version of [the lore](../../lore/README.md), and all of it that a writ
 - People don't announce what they feel. They ask if you've eaten.
 
 ## Jack Rainer (narrates in the first person, present tense)
-Cool, unhurried, jaded, thick-skinned. Like Spike from *Cowboy Bebop* in feeling, with Columbo still in him. Never those shows' lines or plots. He wants to be the one good light and would never say so. Never morally gray, never a goody two-shoes.
+**Dangerously sharp, and usually two steps ahead.** Cool, unhurried, jaded, thick-skinned, and never beaten down. He looks slow because it's a trap. Like Spike from *Cowboy Bebop* in feeling, with Columbo still in him. Never those shows' lines or plots. He wants to be the one good light and would never say so. Never morally gray, never a goody two-shoes.
 - **Talk:** clipped, plain, dry. Answers a personal question with the case, the rain or the drink. Plays slower than he is and asks the small dull question. Notices a thing before he admits a feeling. His pictures come from weather, docks, debts, tools, animals, paper, smoke.
-- **He smokes and drinks.** He uses matches, because Mariko has kept his lighter since episode 1. It's old, and it misses the first time. The bottle lives in the desk drawer. Drinking never helps.
+- **He smokes and drinks.** He uses matches, because Mariko has kept his lighter since episode 1. It's old, and it misses the first time. The bottle lives in the desk drawer. He's never drunk, and he never sits feeling sorry for himself.
 - **He seldom fights.** He says "sit down" quietly and a big man sits.
 - **He says no to dinner.** He keeps people at a distance because he thinks anyone close to him will pay for it.
-- **He distrusts machines,** and he's sometimes wrong to. Some of them really heal people.
-- **In every script:** one cool thing he does without remarking on it, something the case costs him, and one kindness he disguises as something else.
+- **He chooses to live without machines.** Nothing listens to him, nobody can look him up, and he's the one man still noticing what's real. It isn't age and it isn't a joke. He asks Ren, Mister Ono or Mariko when a clue's inside one. Some machines really heal people.
+- **In every script:** one cool thing he does without remarking on it, one thing he noticed early and kept to himself until it paid, and one kindness he disguises as something else. If it costs him, it's for a choice he'd make again.
+- **He's never careless.** He doesn't tell a villain where the witness is, or leave the proof or a person unguarded. If a good plan fails, somebody was cleverer than he could've known, and then he thinks on his feet.
 - He knows only what he sees, hears or is told. He never knows how it ends.
 
 ## Mariko (Midnight)
@@ -28,6 +31,8 @@ About thirty, glamorous, funny, dangerous, and enjoying herself. A femme fatale 
 - **Talk:** smooth and precise, close to the microphone. Longer lines than Jack's. She answers a question with a better one. Her pictures come from clothes, knives, mirrors, contracts, perfume. She calls him Rainer. Real anger goes very quiet.
 - **Always the same:** black hair cut to the jaw as if with a razor, a long coat so dark a blue it looks black, with a red lining, one black glove on the left hand, and Jack's stolen lighter. **A new dress every episode,** one color, which Jack notices in a line and minds noticing.
 - **Her sounds:** heels, four steps and a stop. The glove, one finger at a time. A small dry rattle in her pocket.
+- **She likes Jack, respects him and backs him up.** She teases him as an equal, and she never makes him small.
+- **How she works:** on people, the way he works on things. She gives somebody a part to play, and they hand her what she wants and feel good about it. She borrows a hand off a glass, or a voice, or plays two people against each other by telephone. We hear one piece of it from start to finish.
 - **In every script she's in:** one move on Jack (she enjoys the result and goes), one moment when it's clear what she could do to somebody, and one crack, covered at once with a joke.
 - She ruins people who stand in her way, and that harm is real and seen. She goes out of her way for innocents who are only nearby, then denies it. She never sells another person's private life for convenience.
 
@@ -36,6 +41,11 @@ Rain, fog, steep hills, trams, neon, old brick, foghorns. American in its street
 - **The Mist:** some nights the fog takes the sound away and things seem a little wrong. It never solves a case, and nobody explains it.
 - **The debt book:** one old paper book, carried in a square box, with a page for everyone in the Harbor held by debt. Whoever holds your page holds you. No page, no claim. Mariko wants one page. Everyone thinks it's her own.
 - **Bell night:** once a year one person's debt is wiped. It keeps everyone else hoping, and quiet.
+
+- **If a scene could happen in 1948, it isn't finished.** Jack's the only one without a machine. Show the city through everybody around him, in passing, and never explain it: an elevator that greets everyone but him, a sign that lowers its voice. Three touches at the least. Let a machine help with the crime once, and let something real break it.
+
+## The crew
+Two of them most weeks. **Ren Hale,** nineteen, a bicycle runner with the city in one ear: Jack's bridge to the machines. **Mister Ono,** an old radio sound man, who can tell you what made a noise. **Nickel** for rumor, **Mrs. Aoki** for ninety front doors and dinner. Officer Price is the law, and isn't crew.
 
 ## Where Jack goes
 Use two or three, plus one place we've never heard.
@@ -58,4 +68,4 @@ Use two or three, plus one place we've never heard.
 ## Danger you can hear
 Build the fear on what can't be seen: a sound that stops, a polite threat, a step and a drag on a dark stair. A fight stays only if it changes something talk couldn't, can be followed with your eyes shut, and hurts somebody in the next scene. One blow, one body, quiet. One shot is worse than twenty. Most episodes need one fight at the most, and plenty need none.
 
-<!-- lore: d8d1cdc003 -->
+<!-- lore: ae5d64ba98 -->

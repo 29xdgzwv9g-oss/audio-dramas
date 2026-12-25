@@ -368,7 +368,7 @@ On this show it's always a wet winter, a dry hour is news, and [there isn't a se
 **Ada Amberley's house** (episode 3). A narrow lodging house on Tar Lane. Her kitchen is on the ground floor, and the back door sticks. **Wendell's room** is the second floor back, and a pipe carries every word up to it.
 *Sounds like:* a kettle, a clock, a door knocking in the wind. Upstairs, one clock and the pipe.
 
-**Harbor Radio, Studio One** (episode 4). Padded walls, a red light, and a flat roof that leaks into a tin pail.
+**Harbor Radio, Studio One** (episode 4). Padded walls, a red light, a plate that reads the hero's hand and heart, and a flat roof that leaks into a tin pail.
 *Sounds like:* a padded hush, the hum of the light, a drip.
 
 **A terrace in Cloud Heights** (episode 4). Parties above the clouds.

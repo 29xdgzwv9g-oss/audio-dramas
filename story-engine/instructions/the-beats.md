@@ -16,7 +16,7 @@ The fifteen steps of a story, from *Save the Cat! Writes for TV* by Jamie Nash. 
 | **Fun and games** | the first half | Is this the part you'd put on the poster? |
 | **Midpoint** | the middle | Does the case turn out to be about something else, and not only get harder? |
 | **Bad guys close in** | after it | Are the scenes getting shorter? |
-| **All is lost** | two thirds | Did Jack cause it? |
+| **All is lost** | two thirds | Did a good plan meet somebody better? Would Jack make the same choice again? If he was only careless, change it |
 | **Dark night of the soul** | then | What does he do when there's nothing to do? |
 | **Break into 3** | three quarters | Does the answer come from the other story, and had we already heard it? |
 | **Finale** | nearly the end | Is it played, and not told? |

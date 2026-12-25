@@ -14,7 +14,7 @@ Save it as `{TRUTH}`. Under 700 words. Listeners never see it.
 - **New rules I made up:** anything new about the debt book, the Mist or how the city works. One at most, that fits in one spoken sentence. The creator has to say yes to it.
 - **The scenes:** 13 to 16 lines. Each line says where, who, who wants what, and what has turned by the end of it.
 
-Then check the plan. Does the middle change what the case is about, or only make it harder? Does Jack's own mistake or choice make things worse? Does he win by listening, or by not leaving? Is the villain as clever in the last scene as in the first? Does the time add up, on the clock and in the listener's ear? Could you follow it if you missed a line? If not, fix the plan now.
+Then check the plan. Does the middle change what the case is about, or only make it harder? Is Jack ahead of the listener at least once? When it goes wrong, is it a choice he'd make again, and never carelessness? Does he keep the proof and the witness safe, or have a good reason why not? Do we hear one piece of clever work from start to finish? Could this story happen in 1948? If it could, it isn't finished. Does he win by listening, or by not leaving? Is the villain as clever in the last scene as in the first? Does the time add up, on the clock and in the listener's ear? Could you follow it if you missed a line? If not, fix the plan now.
 
 ## 2. The script
 Write it whole, in one go, and save it as `{SCRIPT}`.
@@ -25,6 +25,8 @@ Write it whole, in one go, and save it as `{SCRIPT}`.
 - One new idea at a time. Never explain two rules in one scene. When something ticks or burns, nobody makes a speech.
 - What moves in the slow stories gets one plain sentence, so that a first-time listener can follow it.
 - Let sounds carry the story. If we hear it, nobody describes it.
+- **No silence longer than 1200,** and only a few of those. Any longer and people think their headphones have failed. For a long wait, keep something running underneath, and write it as sounds: a drip, a breath, a clock, a hum that changes.
+- Show the city's machines through everyone but Jack, in passing. Three touches at the least.
 - In the ending, people act and speak. Jack doesn't tell us about it.
 - Cut any line where somebody says out loud what we've already understood.
 
@@ -32,7 +34,8 @@ Write it whole, in one go, and save it as `{SCRIPT}`.
 - 20 to 28 minutes, which is about 2,500 to 3,300 spoken words with 60 to 100 sound lines, not counting silences.
 - Jack's narration is 22 to 34 percent of the spoken words, and under 55 percent in every third of the show.
 - No block of narration over 120 words. Aim for under 70.
-- Four voices at most in a scene, and six speaking parts at most in the episode, Jack and Mariko included.
+- Four voices at most in a scene, and six or seven speaking parts in the episode, Jack and Mariko included.
+- No silence over 1200.
 
 **The form.** Copy it exactly.
 
@@ -59,7 +62,7 @@ SILENCE: 900
 ```
 
 - `@cast` lists everyone in the scene, even if they say nothing. Only four may speak. `@time` is dawn, morning, day, dusk, night or late.
-- Every scene has one AMBIENCE line, and it comes first. SILENCE is in thousandths of a second.
+- Every scene has one AMBIENCE line, and it comes first. SILENCE is in thousandths of a second, and 1200 is the most.
 - Before the colon goes the short name, in capitals: JACK, LOU, MRS. AOKI becomes AOKI.
 - One blank line between lines. No bold, no notes to the reader.
 

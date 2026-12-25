@@ -30,7 +30,7 @@ EPISODES, LORE = TOP / "episodes", TOP / "lore"
 SOURCES = ["the-show", "jack-rainer", "mariko", "the-city", "places", "major-players", "the-mist", "the-debt-book"]
 
 # Scenes a new writer reads to learn the sound. Swap in scenes the creator marks "keep".
-SAMPLES = ["S01E04/5", "S01E02/6", "S01E04/10"]
+SAMPLES = ["S01E04/5", "S01E02/6", "S01E04/12"]
 
 MINUTES = (20, 28)
 NARRATION = (0.22, 0.34)
@@ -40,6 +40,8 @@ VOICES_PER_SCENE, VOICES_PER_EPISODE = 4, 6
 ECHO_WORDS = 7                 # shorter runs repeat by chance
 WORDS_PER_MINUTE = {"NARRATION": 150, "INTERIOR": 140}   # everyone else: 135
 SECONDS_PER_SOUND = 2
+LONGEST_SILENCE = 1200          # the creator, December 24. Longer sounds like a broken headphone
+BEFORE_THE_LIMIT = {"S01E02", "S01E03", "S01E04"}   # written first. Take each one out when it's rewritten
 PACKET_LIMIT = 14000           # rough tokens
 RECENT_PEOPLE = 25
 SEASONS_KEPT_SHORT = 3         # older ones live in long-ago.md
@@ -306,7 +308,11 @@ def check(ep, quiet=False):
     for sc in scenes:
         for l in sc["lines"]:
             if l["who"] == "SILENCE":
-                seconds += int(re.sub(r"\D", "", l["text"]) or 0) / 1000
+                length = int(re.sub(r"\D", "", l["text"]) or 0)
+                seconds += length / 1000
+                if length > LONGEST_SILENCE:
+                    (look if ep in BEFORE_THE_LIMIT else fix).append(
+                        f"scene {sc['n']} has a silence of {length}; {LONGEST_SILENCE} is the most, so keep a sound running instead")
             elif l["who"] in SOUNDS:
                 seconds += SECONDS_PER_SOUND
     minutes = seconds / 60

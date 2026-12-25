@@ -13,6 +13,27 @@ If any other page disagrees with this one, this one wins. *Settled, except where
 - **Two capable people, good at their work,** and the pleasure of listening to them.
 - **Wonder, style and adventure,** for listeners in Japan and America. Never a civics lesson.
 
+## The four it steers by
+*(The creator, December 24. More, and the feeling to take from each, on [the inspirations page](inspirations.md).)*
+
+| | What we take | How you'd know an episode has it |
+| --- | --- | --- |
+| ***The Shadow*** | Fear and presence, made out of voices and sound | The best moment would be worse with pictures |
+| ***Columbo*** | A slow man who's a trap. A perfect alibi, undone by something tiny and real | You could point to the thing. It'd fit in your hand |
+| ***Better Call Saul*** | Clever people doing clever work, and time to watch them do it | One plan we hear from start to finish |
+| ***Cowboy Bebop*** | Cool without effort. A lived-in future that nobody explains. A crew | He's funny once, and doesn't notice |
+
+**Heroic noir.** The grit, style and edge of noir, without its despair. Goodness is worth it here, courage works, and nobody sneers at either. It's made for straight young men who like competence, wit, swagger, loyalty and old-fashioned cool, and anyone else who does too. No lectures, no sneering, and no woman whose strength is that she makes the hero look stupid.
+
+## How it stays this city
+**If a scene could happen in 1948, it isn't finished.** *(The creator, December 24.)*
+
+- **Jack's analog, and nobody else is.** [He chooses it](jack-rainer.md#why-he-lives-without-machines). The city shows through everybody around him: what's in their ear, what opens for them, what knows their name.
+- **Say it in passing.** A sign that lowers its voice. An elevator that greets everyone but him. Nobody explains how a thing works unless the case turns on it, and then it's one sentence.
+- **Let the city be part of the crime** at least once: how it was done, how it was hidden, or why nobody will believe him.
+- **Then let something real break it.** Machines remember exactly what they were told. Rain, rust, broth and shoe leather can't be told anything.
+- **Three touches at the least in every episode,** and at least one that nobody's ever thought of before.
+
 ## What it's about
 **Who owns a self?** That's under everything. These are the ways in, and each episode takes one:
 - loyalty, tested by fear or money
