@@ -9,7 +9,7 @@
 - S01E01 | Find Midnight | The client's lying | A woman in a dark blue coat pays Jack to find somebody called Midnight, and wants him to be loud about it. | moves: the debt book, the seeds | ok: no
 - S01E02 | The Fighter Who Won | One night | A fighter who falls down for a living wins, and somebody has to pay for it by six. | moves: nothing | ok: no
 - S01E03 | The Widow's Telephone | Somebody's gone | A widow's dead husband has stopped telephoning. She always knew it wasn't him. | moves: the Caseworker, Mariko's stolen voice | ok: no
-- S01E04 | Dead Air | We know who did it | A radio hero shoots his writer while a million people are listening to him on the air. | moves: another tower owner falls | ok: no
+- S01E04 | Dead Air | We know who did it | A radio hero shoots his writer while a million people are listening to him on the air. | moves: another tower owner falls. Somebody sold the killer an hour: the Charming Fellow | ok: yes
 - S01E05 | The Thief Who Put It Back | The job | A safecracker has stolen the wrong thing, and hires Jack and Mariko to help him break back in and return it. | moves: it's the key to the box that holds the debt book. Jack needs the book whole, as proof against Pickett House. Mariko needs one page torn out. Neither gets it. | ok: no
 - S01E06 | Paid in Crabs | The light one | A fishing boat's crew can only pay Jack in live crabs, and somebody keeps letting the crabs out. | moves: nothing. Mariko won't share a taxi with them. | ok: no
 - S01E07 | The Last Tram Up the Hill | Nobody can leave | The Mist stops a tram halfway up. Eight people are on it when the lights go out, and seven are alive when they come on. | moves: Mariko sits up all night with a frightened child, and denies it | ok: no

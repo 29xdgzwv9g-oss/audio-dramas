@@ -2,7 +2,22 @@
 
 Jack and Mariko have pages of their own, and so do [the major players](major-players.md): the police, the docks, the hospital and the rest. This is everyone else who's been in an episode. The first line of each entry is what a writer sees every week, so keep it short and true.
 
-Voices are cast when the show is recorded. *Everyone here is proposed, names and habits included.*
+Voices are cast when the show is recorded. *Everyone here is proposed, names and habits included, except [the crew](#the-crew) and the people in episode 4, who are approved.*
+
+## The crew
+*(Approved by the creator, December 25.)*
+
+Jack would never call them that. Most weeks two of them are plenty, and nobody's here only to hand over a fact: each wants something, and each can say no.
+
+| Who | What only they can do | What they give Jack |
+| --- | --- | --- |
+| **[Mariko](mariko.md)** | Rooms, faces, voices, the very rich and the very crooked | The door he can't get through |
+| **[Ren Hale](#ren-hale)** | The street, and the city's noise in one ear | What every machine's saying, and who's lying about it |
+| **[Mister Ono](#mister-ono)** | Sound. What made it, how far off, and what's missing | The proof, when all there is is a noise |
+| **[Nickel](#nickel)** | Rumor, a day before it's true | A name, for a coin |
+| **[Mrs. Aoki](#mrs-aoki)** | Ninety front doors, and dinner | Somewhere to come back to |
+
+**[Officer Price](major-players.md)** is the law, and he isn't crew. That's why his word's worth having.
 
 ## People we come back to
 
@@ -11,7 +26,21 @@ Owns the noodle shop under Jack's office. "Sit. Eat." Worries in the form of ord
 
 - **Wants:** people to finish the bowl. She won't say she's fond of anybody.
 - **Talks:** blunt, very short, no run-up. She counts Jack's steps on the stairs. Never "please", and never anything tender.
-- **Remember:** she kept nineteen years of a radio show on wire until her shop burned. Half the street brought her theirs. She has a son who thinks it's a silly program.
+- **Remember:** she kept nineteen years of a radio show on wire until her shop burned. She'd come back at four in the morning to start the broth. Half the street brought her their spools. She has a son who thinks it's a silly program, and puts sugar in things.
+
+### Ren Hale
+A bicycle runner, nineteen, honest and quick, with the whole city in one ear. "Yes, sir." Free of the debt book now. (Episodes 1 and 4)
+
+- **Wants:** to be good at this. He'd carry Jack's messages for nothing, and Jack won't let him.
+- **Talks:** short and careful. Tells you about the job before he tells you how he feels. He says the odd thing he noticed last, as if it doesn't matter, and it's the one that does.
+- **Remember:** he signed for his mother's hospital bed, and she doesn't know. She sings on Sundays and gets the words wrong. He thinks Midnight just gave him a page. He's Jack's bridge to the machines: he listens to them, and he doesn't believe them.
+
+### Mister Ono
+Harbor Radio's old sound man, out of a job now. Hears what made a noise, and what's missing from it. (Episode 4)
+
+- **Wants:** to be asked. For nineteen years nobody wondered who made the rain.
+- **Talks:** softly and exactly, about sounds and nothing else. Apologizes while he's doing something brave.
+- **Remember:** he makes rain out of dried peas. He's got a granddaughter who sings. He forgot the towel on purpose.
 
 ### Nickel
 Runs the newsstand at the foot of the tram hill. Talks in headlines, and every answer costs a coin. (Episode 2)
@@ -34,12 +63,6 @@ The kind face of Pickett House. Never raises her voice, and remembers everyone's
 - **Remember:** she knows Jack's birthday, and nobody knows how. She's offered to mend his leg. *She's season one's one new regular.*
 
 ## Guests, by episode
-
-### Ren Hale
-A bicycle runner, nineteen, honest and scared. "Yes, sir." Free of the debt book now. (Episode 1)
-
-- **Talks:** short and careful. Tells you about the job before he tells you how he feels.
-- **Remember:** he signed for his mother's hospital bed, and she doesn't know. She sings on Sundays and gets the words wrong. He thinks Midnight just gave him a page.
 
 ### Cole Reeves
 Collects for the debt book. Tidy and courteous, like a clerk with a form. (Episode 1)
@@ -99,12 +122,8 @@ Wrote *The Night Warden* on the radio for nineteen years. Dead. Asked Jack to di
 ### Lionel Gage
 The radio's brave Night Warden, who only ever had Peg's words. Arrested for killing her. (Episode 4)
 
+- **As a villain:** quick, warm and observant. He's played a detective for nineteen years, and some of it took.
 - **Talks:** grand and generous, "old man", "my dear fellow", until he's asked something nobody wrote. Then nothing.
-
-### Mister Ono
-The sound man at Harbor Radio, old and polite. Makes rain out of dried peas. (Episode 4)
-
-- **Talks:** softly and exactly, about sounds and nothing else. Apologizes while he's doing something brave.
 
 ## Mentioned, and never met
 Somebody in a script has already said these people exist. They're the cheapest guests there are.
@@ -116,4 +135,5 @@ Somebody in a script has already said these people exist. They're the cheapest g
 - **The new man who reads the tides,** after George. Forty captains don't like him yet. (Episode 3)
 - **The girl at Pickett House** who got her voice back, and her father. (Episode 3)
 - **Mrs. Aoki's son,** who thinks it's a silly program. (Episode 4)
-- **The big man in the nice suit,** who came to the Anchor Hotel for Gage, and got away with the wrong spool. He never says a word. (Episode 4)
+- **The big man in the nice suit,** who came to the Anchor Hotel for Gage, and got away with a polka. He never says a word. (Episode 4)
+- **[The Charming Fellow](../story-engine/season-notes/slow-stories.md)** on the telephone, who sold Lionel Gage an hour. Never met, and never named. (Episode 4)

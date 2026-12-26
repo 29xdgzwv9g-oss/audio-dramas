@@ -20,7 +20,7 @@ PEG: Oh, that's good. I'm stealing that. They sent me a machine for my birthday 
 
 JACK: I don't do dinner, Peg.
 
-PEG: That's five times. I'm keeping a list. Listen, I'll tell you a secret. I'm finishing him. The Warden. Nineteen years, and I've got the last page in the typewriter. He hangs up his coat, and he goes home.
+PEG: That's five times. I'm keeping a list. Listen. I'm finishing him. The Warden. Nineteen years, and I've got the last page in the typewriter. He hangs up his coat, and he goes home.
 
 GAGE (on the radio, through the floor, rich and brave): Listen to that rain, Professor. There's a man out there in the dark, and he's afraid. I mean to go to him.
 
@@ -88,7 +88,7 @@ AMBIENCE: the noodle shop after closing. A big pot, a ladle, rain on the awning.
 
 SFX: a china bowl, shaken. Small hard things rattle in it.
 
-AOKI: Two of them went home without their ears. Every Thursday. They take them out, they put them in the bowl, and they forget. Sit. Eat.
+AOKI: Two of them went home without their ears. They take them out, they put them in the bowl, and they forget. Sit. Eat.
 
 JACK: They've all got a program at home that knows their name. Why do they come in here for him?
 
@@ -147,31 +147,27 @@ SFX: heels on wood. Four steps, and a stop. A lamp switched on.
 
 MARIKO: You're sitting in the dark with your shoes on. Is it a woman or a wake?
 
-JACK: Both.
-
-SFX: a bottle, held up to the lamp, and tilted.
-
-MARIKO: Not a drop gone. You must be enjoying yourself.
-
-JACK: What did you bring me?
+JACK: Both. What did you bring me?
 
 SFX: a thin sheet of glass, laid on a desk. It hums.
 
-MARIKO: Harbor Radio's seal, from nine o'clock. There's a sweet man in their engineers' office who's worked nights for eleven years, and nobody's ever asked him what he does. I asked. I followed so beautifully that he gave me one to keep.
-
-MARIKO: Palm, his. Breath, his. It even skips where he drops his voice for the brave part.
+MARIKO: Harbor Radio's seal, from nine o'clock. There's a sweet man in their engineers' office who's worked nights for eleven years, and nobody's ever asked him what he does. I asked. I followed so beautifully that he gave me one to keep. Palm, his. Breath, his. It even skips where he drops his voice for the brave part.
 
 JACK: So it's a good forgery.
 
-MARIKO: That's what's the matter with it. I know everybody who could do this, and I know what each of them would be vain about. There isn't a stitch. You could look in there for a year.
+MARIKO: That's what's the matter with it. I know everybody who could do this, and I know what each of them would be vain about. There isn't a stitch.
 
-JACK: Then I'll look out here.
+JACK: Then it isn't in there.
 
 MARIKO: You could have all this in your ear, you know. You'd only have to ask the air.
 
 JACK: And the air'd know I asked.
 
-MARIKO: Somebody helped him. Actors can't add. It's beautiful work, and I don't know whose it is. I don't care for that at all.
+MARIKO: He had help, though. An actor couldn't do this.
+
+JACK: Any idea who?
+
+MARIKO: No. And I ought to have. I've been trying to think of a name all the way here.
 
 JACK: I want to see him when he's pleased with himself.
 
@@ -192,9 +188,9 @@ MARIKO: You've got it in your hand.
 
 AMBIENCE: a small padded booth by day. A dead hush, and an electric hum. Rain on a flat roof overhead, faint. A drip, into a tin pail. One. Another.
 
-NARRATION: There's a crowd of kids at the stage door, with autograph books. Paper ones. He did every one before he'd see me. It's the best handshake I ever met.
+NARRATION: Friday morning. There's a crowd of kids at the stage door, with autograph books. Paper ones. He did every one before he'd see me. It's the best handshake I ever met.
 
-GAGE: My dear fellow! You were a friend of Peg's. Mind the bucket, they've been promising to mend that roof since the spring. Ask me anything.
+GAGE: My dear fellow! You were a friend of Peg's. Mind the bucket, they've been promising to mend that roof since the spring.
 
 JACK: It's only you in here?
 
@@ -206,7 +202,7 @@ GAGE: One doesn't.
 
 JACK: What if somebody drops a page?
 
-GAGE: Then one looks the dark in the eye, and one goes on. "There's always a next step, Professor, if you've the nerve to put your foot down."
+GAGE: Then one goes on. "There's always a next step, Professor, if you've the nerve to put your foot down."
 
 JACK: That's nice. Is that yours?
 
@@ -242,7 +238,7 @@ JACK: That's smart. I'd never have thought of that. I only came to say I'm sorry
 
 GAGE: "She's not gone, Professor. She's only out of earshot."
 
-NARRATION: Those are real tears. I step round the pail on my way to the door. There's a hatch in the ceiling over it, painted shut, green, a long time ago. There are three flakes of green paint in the water. I don't bring it up. It would only spoil his afternoon.
+NARRATION: Those are real tears. I step round the pail on my way to the door. There's a hatch in the ceiling over it, painted shut, green, a long time ago. There are three flakes of green paint in the water. I drop my matches, and I'm slow picking them up. When I've done, the paint's in my matchbox, and he's holding the door for me.
 
 ## SCENE 6 — THAT'S NOT MY RAIN
 @location: Mrs. Aoki's Noodle Shop
@@ -251,7 +247,7 @@ NARRATION: Those are real tears. I step round the pail on my way to the door. Th
 
 AMBIENCE: the noodle shop, shut. Rain on the awning. The wire machine warming up.
 
-NARRATION: I've had Ono fetched out of bed. He's got a coat on over his pajamas, and a drum under his arm the size of a cheese.
+NARRATION: I've had Ono fetched out of bed. He's got a coat over his pajamas, and a drum under his arm the size of a cheese.
 
 ONO: This is my rain, Mr. Rainer. Dried peas, and a little rice. You turn it slowly.
 
@@ -262,8 +258,6 @@ JACK: What do you think of this one?
 SFX: the wire, hissing. A slow heart. Rain on a roof. A drip, into a tin pail.
 
 GAGE (on the wire): Listen to that rain, Professor.
-
-SFX: the machine, stopped.
 
 ONO: That's not my rain.
 
@@ -277,9 +271,7 @@ JACK: So it was raining when he said it.
 
 AOKI: It's always raining.
 
-SFX: rain on the awning. One heavy drop, off the edge of it.
-
-JACK: Not Thursday. You had your door open. Every sign on the hill had gone out. It was dry as a bone, and it's raining on the radio.
+JACK (after a moment): Not Thursday. You had your door open. Every sign on the hill had gone out. It was dry as a bone, and it's raining on the radio.
 
 ONO: Then he wasn't there.
 
@@ -287,7 +279,7 @@ JACK: He was there. That same afternoon, all on his own, with his hand on the pl
 
 ONO: But they saw him go in, at five to nine. That door only stays shut for his hand.
 
-JACK: That door goes by the seal, like everybody else. And there's another way out. I'd like him to tell you about that himself.
+JACK: That door goes by the seal, like everybody else. And there's another way out.
 
 ONO: He asked after my granddaughter. When he sent me home. He never had before. I was so pleased.
 
@@ -297,7 +289,7 @@ JACK: They've got the seal of Harbor Radio. We've got a bucket.
 
 AOKI: Make another one!
 
-JACK: Who'd believe a copy? They'll hardly believe the bucket. No. If he was really in that booth, he won't care about a wire. If he sends somebody for it, he wasn't. Have you got one you don't like?
+JACK: Who'd believe a copy? They'll hardly believe the bucket. No. If he was really in that booth, he won't care about a wire. If he sends somebody for it, he wasn't. Have you got a spool you don't like?
 
 SFX: a small spool, set down on a counter.
 
@@ -310,8 +302,6 @@ AOKI: I'm not frightened of an actor.
 JACK: I know you're not. He's got no way to find you. I'd sooner he couldn't find you from across town.
 
 AOKI: My son makes bad broth.
-
-JACK: Till Sunday.
 
 SILENCE: 800
 
@@ -334,7 +324,7 @@ MARIKO: Close your mouth, Rainer. You're a detective.
 
 JACK: I'm detecting.
 
-MARIKO: Put your hand there. No. There. That's my back, it's quite friendly. Now walk toward me as if I owed you money.
+MARIKO: Put your hand there. No. There. That's my back. Now walk toward me as if I owed you money.
 
 SFX: their steps, slow. His drags, on the third beat. Hers begins to wait for it.
 
@@ -346,13 +336,13 @@ SILENCE: 800
 
 JACK: Who's the fat man by the piano? You've looked at him twice.
 
-MARIKO: Have I? He owns a piece of something. I thought you were watching my eyes.
+MARIKO: Have I? He owns a piece of something.
 
-JACK: I was. That's how I know.
+JACK: Of what?
 
 SFX: a small dry rattle, against his chest. She steps back.
 
-MARIKO: Go and annoy your murderer. I need somebody to hold my glass.
+MARIKO: Later. Gage is on his own, look. Go on. I need somebody to hold my glass.
 
 ## SCENE 8 — A FEW WORDS ABOUT PEG
 @location: Cloud Heights
@@ -387,7 +377,7 @@ JACK: I keep it all in a drawer.
 
 GAGE: Then it's a hole's word, against my heart.
 
-JACK: That's what they tell me. Only I've got you on a wire. The whole program. There's something funny on it. I'll put my finger on it.
+JACK: Only I've got you on a wire. There's something funny on it. I'll put my finger on it.
 
 GAGE: How marvelous. I should love to hear it.
 
@@ -418,11 +408,9 @@ SILENCE: 1000
 
 SFX: the shoes. A drawer. Something small, dropped into a pocket.
 
-NARRATION: He's big, and he's in a nice suit, and there's nothing in his face at all. Only he doesn't leave. He looks at his watch.
+NARRATION: He's big, and he's in a nice suit, and there's nothing in his face at all. He's got what he came for, and he doesn't leave. He looks at his watch.
 
-SFX: quick feet on the stairs.
-
-REN: Mister Rainer! There's a supper on the courier board. It came up in my ear. It's going to Aoki's.
+REN (running up the stairs): Mister Rainer! There's a supper on the courier board. It came up in my ear. It's going to Aoki's.
 
 JACK: She's shut.
 
@@ -440,7 +428,7 @@ JACK: I'd move.
 
 SILENCE: 700
 
-SFX: one blow. A big man sits down on the floor.
+SFX: a heavy door, kicked hard from behind, and the edge of it finding a face. A brass lamp, swung once, low, into a knee. A big man comes down all at once, like a wardrobe.
 
 JACK: Call the engines, Ren. Does that bicycle carry two?
 
@@ -541,17 +529,17 @@ SILENCE: 900
 
 MARIKO: Ask me about tonight. "The Night Warden Bids Farewell." Live, at nine. He's writing it himself, and it's terrible.
 
-JACK: I want to be in that booth when the door shuts. It's dark in there, and he's never once looked at who turns the drum for Ono.
+JACK: I want to be in that booth when the door shuts. Ono's allowed a boy, to turn the drum.
 
 MARIKO: And there's a Baroness in it. Move your feet.
 
 SFX: three small telephones, laid on a desk in a row. The first one rings, and is answered.
 
-MARIKO (older, tired, kind): Miss Delacourt, dear? It's Joan, in casting, at the pictures. He's seen you. He has. He went quiet. No, dear, tonight, there's a boat at four. Pack for the sun.
+MARIKO (older, tired, kind): Miss Delacourt, dear? It's Joan, in casting, at the pictures. He's seen you. He has. He went quiet. There's a boat at four, dear. Pack for the sun.
 
 SFX: that one down. The second one up.
 
-MARIKO (brisk, with a cold): Harbor Radio? Miss Delacourt's agent. I'm mortified. She's sailed. No, I haven't got a soul. Well, there is one, but I couldn't possibly ask her. She doesn't do anything, she's rich. You could try her secretary.
+MARIKO (brisk, with a cold): Harbor Radio? Miss Delacourt's agent. I'm mortified. She's sailed. Well, there is one, but I couldn't possibly ask her. She doesn't do anything, she's rich. You could try her secretary.
 
 SFX: that one down. The third telephone rings, and rings again.
 
@@ -563,9 +551,7 @@ SFX: a third ring. She picks it up.
 
 MARIKO (ice): No. No, she doesn't. Who did you say was writing it? Oh, the poor man. I'll see if she's in.
 
-SFX: a hand, over a receiver.
-
-MARIKO (her own voice): How do I look?
+MARIKO (her own voice, a hand over the receiver): How do I look?
 
 JACK: Like four people.
 
@@ -577,7 +563,15 @@ MARIKO: She'll be ages finding that out. It's a very nice hotel, and it's paid t
 
 JACK: Get him off the page.
 
-MARIKO: Rainer, I've been doing that to men since I was nineteen. Come along, darling. We'll be late for the murder.
+MARIKO: All right. What do I ask him?
+
+JACK: Whatever you'd want to know.
+
+MARIKO: Hm. Get your coat.
+
+JACK: I haven't got one.
+
+MARIKO: No. Well, I've got an umbrella.
 
 ## SCENE 13 — THE WARDEN AND THE BARONESS
 @location: The Harbor Radio Studio
@@ -588,7 +582,9 @@ AMBIENCE: the booth, at night, in the dark. A red light's hum. Rain on the flat 
 
 SFX: a palm, laid on glass. A heavy soft door, closing by itself. In the walls, a slow even beat.
 
-NARRATION: That's it. Nobody in, and nobody out, until he takes his hand away. There's one small lamp, on his script. He hasn't looked at her, or at Ono's new boy. He never does look at people. He reads.
+NARRATION: Nobody in, and nobody out, until he takes his hand away. There's one small lamp, on his script. I'm in the dark behind it with the drum in my lap, and Ono's on the next stool, minding his new boy. Gage hasn't looked at us, or at her. He never does look at people. He reads.
+
+ONO (a whisper, at Jack's shoulder): Slowly, Mr. Rainer. It isn't a coffee mill.
 
 SFX: a fanfare. It cuts off clean.
 
@@ -598,7 +594,7 @@ SFX: the pea drum, slow and sad.
 
 MARIKO (on the air, all smoke): I never listen to the rain, Warden. I listen to men. Come closer. I don't bite.
 
-NARRATION: She's reading that off a page, in a cold cupboard, in her stocking feet so her heels won't click.
+NARRATION: She's in her stocking feet, so her heels won't click.
 
 GAGE (on the air): "There's always a next step, if you've the nerve to put your foot down."
 
@@ -629,17 +625,17 @@ JACK (on the air): It hasn't, though. Listen.
 
 SFX: tink. A wait. Tink.
 
-ONO (low): I forgot the towel, sir.
+ONO (in the booth, at Jack's shoulder): I forgot the towel, sir.
 
 JACK (on the air): Evening, folks. I'm nobody. I was a friend of Peg's. That isn't the program you can hear. That's the roof in here, and a tin pail.
 
 GAGE (low): Get that man off. Cut it.
 
-ONO (low): I'm so sorry, Mr. Gage. Nobody can. You insisted on it. You'd have to take your hand away.
+ONO (in the booth, still beside Jack): I'm so sorry, Mr. Gage. Nobody can. You insisted on it. You'd have to take your hand away.
 
 NARRATION: He looks at his hand. If he lifts it, a million people hear his heart stop.
 
-JACK (on the air): You remember last Thursday. It quit raining, about nine. The signs went out, and you were all on your steps. So here's all I want to know. How many of you thought you'd left a tap on?
+JACK (on the air): You remember last Thursday. It quit raining, about nine. The signs went out, and you were all on your steps. How many of you thought you'd left a tap on?
 
 SFX: tink. The beat, faster. Far below, a telephone rings. Another. Then a whole switchboard.
 
@@ -647,7 +643,11 @@ JACK (on the air): It wasn't your tap. It was this. It only drips when it's rain
 
 GAGE (to the city): The seal, my friends! My hand. My heart. Nine o'clock!
 
-JACK: It's a good seal. Every beat of it's real. It never looked up. There's a hatch over that pail, and it was painted shut for nineteen years. It opens now. There's been green paint in the water since last Thursday.
+JACK: It's a good seal. Every beat of it's real. It never looked up. You walked in here at five to nine, so the hall could see you. Then you climbed out through that green hatch in the ceiling, while the seal you'd made in the afternoon held the door shut. And you dropped back in before nine thirty-one.
+
+SFX: a matchbox, slid open. Three tiny dry ticks, onto a script.
+
+JACK: That's nineteen years of paint, Mr. Gage. I had it out of your pail on Friday.
 
 GAGE: "There's a man out there in the dark, and he's."
 
@@ -684,13 +684,15 @@ AMBIENCE: a back corridor. Telephones still ringing, a long way off. Rain. Two p
 
 GAGE: I could hear the ladle, old man. And "the cuff never lies, Professor."
 
-JACK: That's a good one. Who sold you the hour?
+JACK: Who sold you the hour?
 
 GAGE: A charming fellow, on the telephone. He asked me what I'd like to have been doing.
 
 SFX: a sheet of paper, passing from one hand to another.
 
 GAGE: This is hers. It's the last page. I couldn't do it. It's very good.
+
+JACK: It would be.
 
 GAGE: There were some children at the stage door. Will you tell them something for me?
 
@@ -707,7 +709,7 @@ JACK: Then I'll tell them about her.
 @cast: Jack, Mariko, Mrs. Aoki, Ren Hale, Mister Ono
 @time: late
 
-AMBIENCE: the noodle shop, boarded on one side. The pot's going. Rain on the awning.
+AMBIENCE: the noodle shop, boarded on one side. The new boards knock in the wind, and let the rain in. The pot's going.
 
 AOKI: Sit. All of you. You with the drum, sit. You too, Miss Four Steps. You think I don't know who goes up there?
 
@@ -717,7 +719,7 @@ REN: Who's that for, Mister Rainer?
 
 JACK: Somebody who asked me five times.
 
-NARRATION: I put her page by the empty bowl, where the steam won't get at it. Something lands in my lap. It's my coat.
+NARRATION: You can still smell the smoke, under the broth. I put her page by the empty bowl, where the steam won't get at it. Something lands in my lap. It's my coat.
 
 MARIKO: I had a man look at it. He cried.
 
@@ -741,6 +743,6 @@ SILENCE: 900
 
 AOKI: The broth's getting cold. Eat.
 
-SFX: chopsticks, broken apart. Peas, rolling once around a drum, for no reason. Mariko laughs, low.
+SFX: chopsticks, broken apart. Peas, rolling once around a drum, for no reason. Mariko laughs, low. The boards knock.
 
-NARRATION: I eat the whole bowl. It takes me about ten minutes. I'd always wondered what people did, at dinner. Mostly they pass things.
+NARRATION: Nobody takes Peg's stool, and nobody moves the bowl. I eat the whole of mine. It takes me about ten minutes. I'd always wondered what people did, at dinner. Mostly they pass things.

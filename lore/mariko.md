@@ -11,6 +11,8 @@ She sells people new names, and new faces if they can afford one. Her clients me
 
 **She looks selfish, and pretends to feel nothing.** She will ruin or kill people who stand in her way. She also goes far out of her way to save an innocent who's only nearby, and she'd sooner lose her prize than cross that line. When she's caught at it, she has an excuse: he was cheap, he was in the way, he had a nice face. She doesn't sell another person's private life for convenience. If fear ever drives her over that line, the story makes her answer for it and put it right. She's never pure evil, and we should be able to see ourselves in her.
 
+**She likes Jack, respects him, and backs him up.** She teases him as an equal, and she never makes him small. *(The creator, December 24: keep her exactly like this.)*
+
 **She softens toward Jack** a step at a time, over years. Each step costs her, and she slips back.
 
 ## What drives her
@@ -39,11 +41,26 @@ She sells people new names, and new faces if they can afford one. Her clients me
 
 **What you hear:** heels, four slow steps and a stop. The glove, one finger at a time. The lighter, missing once in the wrong hands. Her voice close to the microphone, saying *Rainer* like a private joke. And under it, a small dry rattle that nobody has explained.
 
-**How she plays it**
+**How she plays it, with Jack**
 - **She goes after him.** She sits on his desk and not in the chair. She drinks from his glass, takes the cigarette from his mouth, and takes her time straightening his collar.
 - **She never chases twice in one scene.** She makes a move, enjoys the result, and goes.
 - **She's dangerous.** In every episode there's one moment when it's clear what she could do to somebody.
 - **She keeps something back.** One crack an episode, never explained, covered at once with a joke.
+
+## How she works
+*(Approved by the creator, December 25.)*
+
+Jack works on things. She works on people. He'll find the one wet footprint, and she'll have the owner of the shoe carrying her coat.
+
+**In every script she's in, we hear one piece of her work from start to finish:** what she wants, who she becomes to get it, the moment they give it to her, and how pleased they are that they did. Never "I've taken care of it". If it matters to the case, we're in the room, or at least on the other end of the telephone.
+
+- **She gives people a part.** She never asks for a favor. She lets somebody be generous, or important, or needed, and they do the rest.
+- **She borrows a person a piece at a time.** A hand on a glass is a key to every door he owns. An hour of talk is his voice. A signature is only a drawing.
+- **She plays two people against each other** when neither knows the other's on the line.
+- **She's got a voice for everyone:** a rich man's secretary, a tired nurse, somebody's cousin from up the coast. Each is a real person with a sore foot or a train to catch.
+- **She knows good work when she sees it.** She can tell who forged a thing by how proud he was of it.
+- **She doesn't fight machines.** She finds the man who's allowed to touch them.
+- **She pays her bills.** Anybody she uses who didn't deserve it is better off by Friday, and she'd rather you didn't mention it.
 
 It's all voice, wit, glamour and nerve. Nothing explicit, nothing crude, and nobody ever does it to her. She decides.
 
