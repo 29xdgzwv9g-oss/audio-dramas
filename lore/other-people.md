@@ -115,6 +115,5 @@ Somebody in a script has already said these people exist. They're the cheapest g
 - **Mister Crisp's mother,** who loves the fights. (Episode 2)
 - **The new man who reads the tides,** after George. Forty captains don't like him yet. (Episode 3)
 - **The girl at Pickett House** who got her voice back, and her father. (Episode 3)
-- **The judge** who'll open the door at five in the morning, and say come back at eight. (Episode 4)
 - **Mrs. Aoki's son,** who thinks it's a silly program. (Episode 4)
-- **The man with the empty can,** who burned the shop for Gage. Jack let him go by. Nobody's found him. (Episode 4)
+- **The big man in the nice suit,** who came to the Anchor Hotel for Gage, and got away with the wrong spool. He never says a word. (Episode 4)
