@@ -2,7 +2,7 @@
 
 *The engine puts the right file names in where you see `{TRUTH}` and `{SCRIPT}`.*
 
-You're writing one episode. Everything you need is on these pages. Don't go looking through other files.
+You're writing one episode. Everything you need is on these pages, with one exception. When you know which part of the city you're using and who's behind the trouble, read those entries whole: `python3 story-engine/engine.py open "Neon Harbor"`, and the same with a player's name. Two or three entries at most. Don't go looking through other files.
 
 ## 1. What really happened: the truth page, first
 Save it as `{TRUTH}`. Under 700 words. Listeners never see it.

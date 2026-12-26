@@ -3,6 +3,9 @@
 What was chosen, what was turned down, and when. It's here so that nobody reopens a settled question by accident. Newest first.
 
 ## December 2026
+- **24:** Four north stars for the show: *The Shadow*, *Columbo*, *Better Call Saul* and *Cowboy Bebop*. The creator wants a running list of [everything that inspired it](inspirations.md).
+- **24:** The city has to feel cyberpunk, and Jack is analog by choice. An episode that could pass for 1948 isn't finished.
+- **24:** The creator asked for the lore to explain the show's major players and the parts of the city, so that writers know where to set scenes. *Proposed:* everyone in [the major players](major-players.md) except Officer Price and Sister Agnes, and the rooms in [places](places.md).
 - **24:** The show is named **Rainer & Midnight,** with the tagline *One good light*. The city stays Emerald Harbor.
 - **24:** Jack should read like Spike from *Cowboy Bebop*, with Columbo still in him. The war stays unexplained, and a limp is all we get.
 - **24:** Jack doesn't fight constantly. Keep some fights, and do what's best for the story in sound. Learn from *The Shadow*'s radio years.

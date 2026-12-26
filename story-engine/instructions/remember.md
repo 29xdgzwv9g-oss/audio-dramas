@@ -13,4 +13,4 @@ one light: a lamp over a boxing ring
 **Used up:** the trick, the twist and the two or three pictures nobody should use again.
 ```
 
-Then add any new person to `lore/other-people.md`, in the form that page uses, and any new place to `lore/places.md`. If a slow story moved, tell the creator. Don't change `slow-stories.md` yourself.
+Then add any new person to `lore/other-people.md`, in the form that page uses. If they already have an entry in `lore/major-players.md`, mend that one instead. Put any new room in `lore/places.md`, under its part of the city, and write the episode's number beside a room you used. If a slow story moved, tell the creator. Don't change `slow-stories.md` yourself.

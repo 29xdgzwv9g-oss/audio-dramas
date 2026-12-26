@@ -32,16 +32,11 @@ Height is class. The rich have air, and the poor have water.
 The danger is real: you can wear a face too long. Use that for a shiver, and not every week.
 
 ## Who has power
-| Who | What they want | How they get it |
-| --- | --- | --- |
-| **The great companies.** No names yet | To own identity, and to find out what the Mist is | Lawyers, silence, and deciding who's Verified |
-| **The Harbor police** | To close cases and survive the politics | Procedure, and deals with detectives |
-| **Persona dealers** | To sell faces, and ways in | Forgery and theft |
-| **The dock gangs** | Ground, and smuggling | Muscle, and work done under the mist |
-| **Mist readers and divers** | Patterns, thrills, another dive | Folklore, sensors, risk. They aren't wizards |
-| **Independents** | To stay unowned | Secrets kept apart, codes and cash |
+Companies own identity, old families own the buildings, a clever few own favors, and the police sort out what's left. Nearly all of them work the same way: they give people something they really needed, and then they keep them.
 
-**[Pickett House](places.md#season-one-so-far)** is season one's trouble: a clinic that truly mends people, and then keeps the use of them.
+**[The major players](major-players.md)** has each of them: who they are, what they want, how they talk, and what they're good for in a case.
+
+**[Places](places.md)** has the parts of the city, and where to set a scene.
 
 ## The war
 There was one, long ago and somewhere else, with something of the First World War about it. It's hardly ever mentioned, and [never explained](jack-rainer.md#what-is-never-answered). No real names, dates or sides.
@@ -55,4 +50,4 @@ A pinch, never a dictionary.
 Rain on different surfaces. Foghorns. The hum of trams and rails. Neon buzzing. Cranes, a long way off. A little jazz or synth underneath, and now and then a Japanese instrument.
 
 ## Still open, so don't invent it
-The great companies' names. A full map. Why the two histories crashed. Named disasters in the past. If an episode needs one of these, ask the creator first.
+The great companies' names (two are [suggested](major-players.md#the-companies), and wait for a yes). A full map. Why the two histories crashed. Named disasters in the past. If an episode needs one of these, ask the creator first.

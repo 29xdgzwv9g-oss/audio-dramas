@@ -1,6 +1,6 @@
 # Everybody else
 
-Jack and Mariko have pages of their own. This is everyone who's been in an episode. The first line of each entry is what a writer sees every week, so keep it short and true.
+Jack and Mariko have pages of their own, and so do [the major players](major-players.md): the police, the docks, the hospital and the rest. This is everyone else who's been in an episode. The first line of each entry is what a writer sees every week, so keep it short and true.
 
 Voices are cast when the show is recorded. *Everyone here is proposed, names and habits included.*
 
@@ -105,3 +105,15 @@ The radio's brave Night Warden, who only ever had Peg's words. Arrested for kill
 The sound man at Harbor Radio, old and polite. Makes rain out of dried peas. (Episode 4)
 
 - **Talks:** softly and exactly, about sounds and nothing else. Apologizes while he's doing something brave.
+
+## Mentioned, and never met
+Somebody in a script has already said these people exist. They're the cheapest guests there are.
+
+- **The dispatcher** who tells Jack about Ren, on a bad line. He used to know her. That's all he says. (Episode 1)
+- **Ren's mother,** who sings when she does the washing. He's been asked for Sundays. (Episode 1)
+- **The skipper of the *Second Wind*,** who owes Jack for something. That's [Mack Doyle](major-players.md#mack-doyle-and-the-second-wind). (Episode 2)
+- **Mister Crisp's mother,** who loves the fights. (Episode 2)
+- **The new man who reads the tides,** after George. Forty captains don't like him yet. (Episode 3)
+- **The girl at Pickett House** who got her voice back, and her father. (Episode 3)
+- **Mrs. Aoki's son,** who thinks it's a silly program. (Episode 4)
+- **The big man in the nice suit,** who came to the Anchor Hotel for Gage, and got away with the wrong spool. He never says a word. (Episode 4)

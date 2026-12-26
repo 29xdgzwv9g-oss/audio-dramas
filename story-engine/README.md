@@ -38,6 +38,7 @@ Each step has one page to work from. Do one step in one session.
 - **In step 4,** compare the cold read with the truth page. If the reader missed who did it, or knew before the middle, mend the clues. Mend holes in the logic before anything else, cut the lines the reader quoted, and leave alone what worked.
 - **An episode is finished** when the creator has read it. Then its note says `status: approved, keep` (or fine, or drop). Until then it says `status: waiting for the creator`.
 - **At the end of a season,** run `python3 story-engine/engine.py fold 1` and do what it says. Then swap the scenes in `SAMPLES`, at the top of `engine.py`, for some from episodes marked keep.
+- **To look somebody up,** or a part of the city, run `python3 story-engine/engine.py open "Officer Daniel Price"`. It prints that one entry whole.
 - **To plan a season,** run `python3 story-engine/engine.py season 2`. It's the only job that sees every old case.
 
 ## What's in here
