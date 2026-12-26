@@ -34,6 +34,14 @@ If any other page disagrees with this one, this one wins. *Settled, except where
 - **Then let something real break it.** Machines remember exactly what they were told. Rain, rust, broth and shoe leather can't be told anything.
 - **Three touches at the least in every episode,** and at least one that nobody's ever thought of before.
 
+## Smart villains earn it
+**Nobody beats Jack because he was careless, and nobody beats him by luck.** *(The creator, December 25.)* A smart hero needs a smart enemy.
+
+- When a plan goes wrong, it's because somebody on the other side noticed something, was more ruthless, or had more to spend. We could have caught it too.
+- **The model is *Dead Air*.** Jack listens to Gage breathe down a telephone, and Gage is listening to a ladle. Then he brushes broth off Jack's cuff, and he knows whose shop to burn.
+- Give the villain one piece of work as good as Jack's, and let us hear it before we understand it.
+- He's still clever in the last scene. Jack wins by seeing one thing more, and never because the villain turned stupid.
+
 ## What it's about
 **Who owns a self?** That's under everything. These are the ways in, and each episode takes one:
 - loyalty, tested by fear or money

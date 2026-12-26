@@ -368,8 +368,11 @@ On this show it's always a wet winter, a dry hour is news, and [there isn't a se
 **Ada Amberley's house** (episode 3). A narrow lodging house on Tar Lane. Her kitchen is on the ground floor, and the back door sticks. **Wendell's room** is the second floor back, and a pipe carries every word up to it.
 *Sounds like:* a kettle, a clock, a door knocking in the wind. Upstairs, one clock and the pipe.
 
-**Harbor Radio, Studio One** (episode 4). Padded walls, a red light, a plate that reads the hero's hand and heart, and a flat roof that leaks into a tin pail.
+**Harbor Radio, Studio One** (episode 4). Padded walls, a red light, a plate for [the seal](the-city.md#light-and-proof), a green hatch in the ceiling, and a flat roof that leaks into a tin pail.
 *Sounds like:* a padded hush, the hum of the light, a drip.
+
+**The Anchor Hotel, room nine** (episode 4). Cheap, four streets from Jack's office, with a heavy door and loud pipes. The address Jack gives to people he'd like to catch.
+*Sounds like:* rain on a tin sill, a sign buzzing, old pipes.
 
 **A terrace in Cloud Heights** (episode 4). Parties above the clouds.
 *Sounds like:* a dance band, glasses, warm wind, and no rain.

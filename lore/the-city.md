@@ -31,6 +31,12 @@ Height is class. The rich have air, and the poor have water.
 
 The danger is real: you can wear a face too long. Use that for a shiver, and not every week.
 
+## Light and proof
+*(Approved by the creator, December 25.)*
+
+- **The big signs are only light, thrown on the rain.** When the rain stops, they go out. It's the one hour of the winter when nobody's selling you anything, and everyone comes out on their steps to look at the dark.
+- **The seal.** Where it matters that somebody's alive and really there, a plate reads their palm, breath and heartbeat, and a door stays shut until they take their hand away. Harbor Radio does it for the Night Warden. A seal can be perfectly true and still be wrong about the hour, and nobody powerful likes to hear it.
+
 ## Who has power
 Companies own identity, old families own the buildings, a clever few own favors, and the police sort out what's left. Nearly all of them work the same way: they give people something they really needed, and then they keep them.
 

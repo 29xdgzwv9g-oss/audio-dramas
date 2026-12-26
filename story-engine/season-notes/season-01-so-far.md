@@ -28,10 +28,10 @@ one light: a kitchen light at night
 **Used up:** the message in a wrong tide; "she always knew"; a voice box in Jack's own mouth; the way in through the water.
 
 ## S01E04 Dead Air
-status: waiting for the creator
+status: approved
 shape: we know who did it | opens on: the rain has stopped | ends on: he eats the whole bowl | danger: a fire | sound: rain made of peas | dress: gold
 one light: a red light in a studio
 
 **What happened:** Radio hero Lionel Gage shot his writer, Peg, while a million people listened to his heartbeat on the air. He'd done the show that afternoon, and somebody sold him the hour. The recording had rain on it, and that night was the only dry one in months. Jack baited him with the wire at a false address. Gage worked out Mrs. Aoki's shop for himself, and had it burned, and Jack put his coat down on the fire with the only copy in the pocket. On the last show, with the booth sealed, Mariko got Gage off his script, and Jack asked the whole city whether they'd thought they'd left a tap on.
-**Still true:** The shop is boarded on one side, and open. Jack's coat has a red silk patch inside. He sat down to one dinner, with Mariko, Ren, Mister Ono and Mrs. Aoki. Mister Ono has no show now. Another tower owner sold up and left; Jack said so to Mariko's face. She's danced with him. Nobody knows who sold Gage the hour.
+**Still true:** The shop is boarded on one side, and open. Jack's coat has a red silk patch inside. He sat down to one dinner, with Mariko, Ren, Mister Ono and Mrs. Aoki. Mister Ono has no show now. Another tower owner sold up and left; Jack said so to Mariko's face. She's danced with him. The Charming Fellow, who sold Gage the hour, is still out there, and nobody's met him.
 **Used up:** the wrong weather; a real record under the wrong time; a confession on live radio; quoting somebody else's lines; the empty stool set for the dead; a con over three telephones; a hand taken off a glass; a smell on a cuff.

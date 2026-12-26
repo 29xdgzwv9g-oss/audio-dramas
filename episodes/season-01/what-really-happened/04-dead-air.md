@@ -4,7 +4,7 @@
 
 **In one sentence:** The hero of the city's favorite radio show murders his writer while a million people listen to him, and his own heartbeat swears he never left the booth. Jack heard it down the telephone.
 
-**State:** a draft, rewritten on December 24 to the creator's notes. The creator hasn't approved it yet.
+**State:** approved by the creator on December 25, 2026, with six small fixes, which are in.
 
 ## What really happened
 *The Night Warden* goes out live, once, from a sealed booth. The hero puts his palm on a plate. The door shuts, and it can't be opened until he takes his hand away. All through the show the plate sends out his palm, his breath and his pulse, and you can hear his heart under the program. In a city of made-up voices, that's why people love him. It's called **the seal.**
@@ -32,7 +32,7 @@
 - **The drip:** scene 1, under the program. Mrs. Aoki's tap, scene 3. The pail, scene 5. The wire, scene 6. Ren's neighbors, scene 11. The air, scene 14.
 - **The heart:** scene 1. Gage turns it on himself in scene 5, and it skips. Scenes 13 and 14.
 - **The breath:** scene 1, on the telephone. "You didn't say a word," scene 8. The air, scene 14.
-- **Green paint:** scene 5. Scene 14.
+- **Green paint:** Jack takes it out of the pail in scene 5, the morning after. He tips it onto Gage's script in scene 14.
 - **The ladle:** down the telephone, scene 1. **The cuff:** Gage brushes it, scene 8. Jack puts the two together in scene 9.
 - **No words of his own:** scenes 1, 5, 8, 13 and 14. And he took a page, scene 2.
 - **Her red hair:** scenes 2, 8 and 14.
@@ -62,17 +62,15 @@
 - **For Mariko:** the fat man's hand, on a glass. And a patch in Jack's coat.
 - **Stays true:** Mrs. Aoki's shop is boarded on one side. Another tower owner has gone, and Jack has said so to Mariko. The hour was sold to Gage by a charming voice on the telephone, and nobody knows whose.
 
-## New rules I made up
-*They need the creator's yes.*
-- **The seal,** which the creator's notes asked for: palm, breath and pulse, from inside a shut door.
-- **The big signs are light thrown on the rain.** When it stops, they go out.
-- **The Anchor Hotel,** four streets from Jack's office. Cheap, with loud pipes.
+## New rules
+*Approved by the creator, December 25. They live on [the city's page](../../../lore/the-city.md#light-and-proof) now.*
+- **The seal,** and **the big signs** that are only light on the rain.
 
-*Also proposed:* whoever sold the hour could be the season three man who sells alibis. Nothing here says so.
+**Left open on purpose:** who sold Gage the hour. He's the Charming Fellow, and he's one of [the slow stories](../../../story-engine/season-notes/slow-stories.md).
 
 ## Cold read
 Two readers, December 24. **Neither was a clean cold read:** both had seen the project's notes about the show before they opened the script, so take the scores lightly. Each was 8 out of 10.
 
 - **The first** found that Jack's false trail led to his own office, right over the shop. That's why there's an Anchor Hotel now, and why Gage has to work the shop out for himself. Also: nothing kept the booth door shut, and nobody had asked for a copy of the wire.
 - **The second** asked why nobody had ever heard the drip before, which is where Ono's towel comes from, and how Gage could have planned it all since lunch. He's known since Monday now, and the confession's better for it. Both lost interest when the fat man's news held up the booth, so it comes before the telephones.
-- **Left alone:** Jack and Mariko cap each other's lines, and a lot of exchanges end on a button. The ending gives almost everything back, except Peg.
+- **Eased since, at the creator's word:** Jack and Mariko capped each other's lines too often, and the ending gave almost everything back. Three exchanges now trail off like talk, and the smoke, the loose boards and Peg's bowl stay to the end.

@@ -29,7 +29,7 @@ Each of them gives people something they really needed, and then keeps them. Eac
 | --- | --- | --- | --- |
 | **1** | The recovery service | Your voice, your legs, your sleep | The use of it |
 | **2** | The clerks who keep the debt book | Time to pay | You |
-| **3** | A man who sells alibis | An hour you were somewhere else | What you did in it |
+| **3** | A man who sells alibis (perhaps the Charming Fellow, from episode 4) | An hour you were somewhere else | What you did in it |
 | **4** | A lovely woman who matches lonely people | Somebody who'll never leave you | The key |
 | **5** | A builder | A dry room for everyone in the Stacks | The street they lived on |
 | **6** | An honest politician | Justice, this time | Everyone who helped |

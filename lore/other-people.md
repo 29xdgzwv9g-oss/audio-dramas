@@ -2,10 +2,10 @@
 
 Jack and Mariko have pages of their own, and so do [the major players](major-players.md): the police, the docks, the hospital and the rest. This is everyone else who's been in an episode. The first line of each entry is what a writer sees every week, so keep it short and true.
 
-Voices are cast when the show is recorded. *Everyone here is proposed, names and habits included.*
+Voices are cast when the show is recorded. *Everyone here is proposed, names and habits included, except [the crew](#the-crew) and the people in episode 4, who are approved.*
 
 ## The crew
-*(The creator asked for a clear team around Jack and Mariko, December 24. Proposed: these five, and what each is for. Nobody here is new.)*
+*(Approved by the creator, December 25.)*
 
 Jack would never call them that. Most weeks two of them are plenty, and nobody's here only to hand over a fact: each wants something, and each can say no.
 
@@ -136,4 +136,4 @@ Somebody in a script has already said these people exist. They're the cheapest g
 - **The girl at Pickett House** who got her voice back, and her father. (Episode 3)
 - **Mrs. Aoki's son,** who thinks it's a silly program. (Episode 4)
 - **The big man in the nice suit,** who came to the Anchor Hotel for Gage, and got away with a polka. He never says a word. (Episode 4)
-- **[The Charming Fellow](../story-engine/season-notes/slow-stories.md)** on the telephone, who sold Lionel Gage an hour. (Episode 4)
+- **[The Charming Fellow](../story-engine/season-notes/slow-stories.md)** on the telephone, who sold Lionel Gage an hour. Never met, and never named. (Episode 4)

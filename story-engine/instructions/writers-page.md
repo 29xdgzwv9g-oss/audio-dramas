@@ -24,6 +24,7 @@ The short version of [the lore](../../lore/README.md), and all of it that a writ
 - **He chooses to live without machines.** Nothing listens to him, nobody can look him up, and he's the one man still noticing what's real. It isn't age and it isn't a joke. He asks Ren, Mister Ono or Mariko when a clue's inside one. Some machines really heal people.
 - **In every script:** one cool thing he does without remarking on it, one thing he noticed early and kept to himself until it paid, and one kindness he disguises as something else. If it costs him, it's for a choice he'd make again.
 - **He's never careless.** He doesn't tell a villain where the witness is, or leave the proof or a person unguarded. If a good plan fails, somebody was cleverer than he could've known, and then he thinks on his feet.
+- **Smart villains earn it.** Nobody beats Jack by luck. The other side notices something, or is more ruthless, or has more to spend, and we could've caught it too. In episode 4 Jack listens to a killer breathe down a telephone, and the killer's listening to the ladle in the shop below. Give the villain one piece of work as good as Jack's, and keep him clever to the end.
 - He knows only what he sees, hears or is told. He never knows how it ends.
 
 ## Mariko (Midnight)
@@ -40,6 +41,7 @@ About thirty, glamorous, funny, dangerous, and enjoying herself. A femme fatale 
 Rain, fog, steep hills, trams, neon, old brick, foghorns. American in its streets and its law, Japanese in its manners, names and noodles, and nobody finds that odd. The nation is never named, and neither is the year. Rich people live in **Cloud Heights,** above the weather. The poor live by the water and in **the Stacks.** Faces, voices and names can be copied and sold. Paper can't be changed from far away, so some people trust it. **Nearly everybody with power works the same way:** they give you something you really needed, and then they keep you.
 - **The Mist:** some nights the fog takes the sound away and things seem a little wrong. It never solves a case, and nobody explains it.
 - **The debt book:** one old paper book, carried in a square box, with a page for everyone in the Harbor held by debt. Whoever holds your page holds you. No page, no claim. Mariko wants one page. Everyone thinks it's her own.
+- **The big signs are only light, thrown on the rain.** When it stops, about twice a year, they go out. **A seal** proves somebody's alive and really there, by palm, breath and heartbeat. It can be perfectly true and wrong about the hour.
 - **Bell night:** once a year one person's debt is wiped. It keeps everyone else hoping, and quiet.
 
 - **If a scene could happen in 1948, it isn't finished.** Jack's the only one without a machine. Show the city through everybody around him, in passing, and never explain it: an elevator that greets everyone but him, a sign that lowers its voice. Three touches at the least. Let a machine help with the crime once, and let something real break it.
@@ -68,4 +70,4 @@ Use two or three, plus one place we've never heard.
 ## Danger you can hear
 Build the fear on what can't be seen: a sound that stops, a polite threat, a step and a drag on a dark stair. A fight stays only if it changes something talk couldn't, can be followed with your eyes shut, and hurts somebody in the next scene. One blow, one body, quiet. One shot is worse than twenty. Most episodes need one fight at the most, and plenty need none.
 
-<!-- lore: ae5d64ba98 -->
+<!-- lore: 10b66ee18d -->

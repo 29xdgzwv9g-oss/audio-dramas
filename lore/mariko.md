@@ -48,7 +48,7 @@ She sells people new names, and new faces if they can afford one. Her clients me
 - **She keeps something back.** One crack an episode, never explained, covered at once with a joke.
 
 ## How she works
-*(The creator asked to hear how she operates. The methods are proposed.)*
+*(Approved by the creator, December 25.)*
 
 Jack works on things. She works on people. He'll find the one wet footprint, and she'll have the owner of the shoe carrying her coat.
 
