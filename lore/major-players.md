@@ -316,7 +316,7 @@ Every stairwell in the Stacks elects one, by shouting. They hold the spare keys 
 
 ## Heard, and hardly ever met
 - **The League.** ◆ Illegal car races on the high roads, a few nights a year. On this show it's thunder overhead, and people stopping in the middle of a sentence to listen. The racers have a story of their own elsewhere.
-- **The Assembly.** The city council, in Midtown. Argues all day, and nothing it passes has reached the Stacks yet. When the show needs a politician, that's where to find one.
+- **The Assembly.** The city council, in [the Forum](places.md#the-forum). Argues all day, and nothing it passes has reached the Stacks yet. When the show needs a politician, that's where to find one.
 - **The feeds, and the papers.** The feeds are instant, endless, and mostly written by nobody. The papers are a day late and half right, and people still buy one, because it says the same thing tomorrow. All of them like Captain Saito.
 
 ## Who can't stand whom

@@ -26,9 +26,43 @@ A detective who chooses to work with a pencil, in a city where faces can be boug
 - **Nobody can find him.** Doors don't know his name. The signs look straight past him. Whoever looks him up finds a hole.
 - **It's his edge.** The city's drowning in noise that's been made to please it. He's the one man still paying attention to what's really there: the wet mat, the wrong shoe, the drip. A machine's record can be perfect and still be a lie, and then only the real world will say so.
 
-**What it costs him.** He has to go and look. Some doors won't open for him. Some things come at him that make no sound he knows. When a clue's inside a machine he asks Ren, Mister Ono or Mariko, and he asks without any shame, the way you'd ask a locksmith.
+**What it costs him.** He has to go and look. Some doors won't open for him. Some things come at him that make no sound he knows. When a clue's inside a machine he asks Ren, Mister Ono or Mariko, and he asks without any shame, the way you'd ask a locksmith. [How he works unseen](#how-he-works-unseen) has the rest.
 
 **Never** play it as a joke about an old man and a telephone, or as a sermon against machines.
+
+## How he works unseen
+*The creator, December 28, 2026: Jack distrusts technology, though it can't be avoided, and that's the reason behind how he handles his business. It may be why he stays so hard to find. He loses a lot by it, and he gains the option of being unseen. **The details below are proposed.***
+
+**What he's got against it.** A machine only knows what it's been told, and it tells somebody else everything you say. He's seen too many good records that weren't true. It isn't fear, and he doesn't preach. He'd no more talk to a door than play cards with a man who's told him he's cheating. Other people can do as they like, and he's glad of the machines at Samaritan House.
+
+**What being unseen means.** He isn't invisible. The cameras see a big man in a wet coat, with a drag in his step. Then they look for the name that goes with him, and there isn't one, so they file him under nothing. Nobody keeps nothing for long. A man who's looking with his own eyes can see him perfectly well.
+
+| His business | How he does it |
+| --- | --- |
+| **Being found** | He isn't listed. Somebody tells you: Nickel, Mrs. Aoki, a stair captain, Father Tom. Then you climb forty-four stairs. By the time you've knocked, he's heard how you walk, and Mrs. Aoki's decided if you've eaten |
+| **The telephone** | On the wire, on the desk. The line was put in for a dentist who had the room before him, and it's still in the dentist's name. The number goes round on scraps of paper. Nobody can look up which room it rings in |
+| **Getting paid** | Cash, or whatever you've got: soup, a coat mended, a favor. He writes it in the notebook. The rent goes downstairs in an envelope, late |
+| **Proof** | He wants the thing itself, in his hand: the ticket, the spool, the paint in a matchbox. Pictures and records are what other people have |
+| **Messages** | Ren's bicycle. A note at Nickel's, folded in Thursday's paper. A chalk mark. Three rings, and hang up |
+| **Getting about** | On foot. The nickel slot on the tram. Mariko's car. A taxi won't take a man who won't say who he is |
+| **A door that reads faces** | The one next to it. Every clever door has a stupid one round the back, for the bins. Or he goes in behind somebody, or as somebody's guest, or he carries something heavy for a man who's allowed in. A new way every time |
+| **The machines he can't get out of** | The tram, elevators, other people's ears, every camera in town. He takes it that they're listening, and says only what he'd like repeated |
+| **When a clue's inside one** | He asks Ren, Mister Ono or Mariko. He looks at what's round the machine while they look in it: who's dusted it, whose chair it is |
+
+**What it costs him,** and a script should make him pay some of it:
+- **Time.** He has to walk there and ask. The other side knew an hour ago.
+- **He's out of reach.** Once he's left the desk, no one can warn him, and he can't call for help.
+- **Shut doors.** Money, hospitals uptown, the bank, half of Midtown.
+- **His word's worth nothing.** On paper he's nobody, against somebody with a perfect record. He can't even prove where he was last night, so he's an easy man to blame.
+- **The people who love him worry,** and he can't see why.
+
+**What he gets for it:**
+- Nobody can price him, copy him, call him in his own mother's voice, or send him a door that won't open.
+- A crook's program watches for policemen, and rivals, and customers. It doesn't watch for nobody.
+- People tell him things, since it won't go any further.
+- He notices. He's the only one on the tram looking at the other passengers.
+
+**How a clever enemy finds him.** You can't look for Jack. You can look for where he isn't. A door that opened for no one, a nickel in the tram box, on a line where nobody uses them, a voice on the wire with a pot boiling behind it. A gap has a shape, and it moves about, and it always goes home. Gage found him by [the sound of a ladle](../episodes/season-01/04-dead-air.md). So being unseen is a head start, and never a magic trick. Use this once or twice a season, and let Jack use it back: he can leave a hole where he'd like them to look.
 
 ## What drives him
 | | |
