@@ -3,6 +3,8 @@
 What was chosen, what was turned down, and when. It's here so that nobody reopens a settled question by accident. Newest first.
 
 ## December 2026
+- **28:** The creator asked for episodes 1 to 3 to be rewritten one after another, without stopping in between, and then a pitch and a summary of all four. (This replaces the 25th's "one at a time".) They're done, and they wait for a yes.
+- **28:** *Proposed, in those rewrites:* the page Mariko stops at, and the boy's page torn out in front of us; Reeves's hand in place of a guard we never met; the last ring where bought parts aren't allowed; bought eyes that need ten seconds in the dark; a voice box that listens for whoever owns it; late husbands on the kitchen program.
 - **28:** The creator wants the noir to belong to the wider Emerald Harbor, technology included, and to keep its mood. The city's a mega-city that grew by itself as new areas were added, and it can be larger than life. Each area needs a reason: an old town, a neoclassical one, an art deco one. It's to be written down well enough for an AI to keep every place the same.
 - **28:** The creator says Jack distrusts technology, though it can't be avoided, and it should explain [how he does business](jack-rainer.md#how-he-works-unseen). He loses a lot, and he gains the option of being unseen.
 - **28:** *Proposed, for those two:* [the seven ages and the lamp law](the-city.md#how-she-grew), [the air, the wire and paper](the-city.md#the-air-the-wire-and-paper), [what machines there are](the-city.md#what-there-is-and-what-there-isnt), a new area ([the Forum](places.md#the-forum)), the Built, Machines, Old on purpose, How Jack gets in and Use it for lines in [places](places.md), and the details of how Jack works.

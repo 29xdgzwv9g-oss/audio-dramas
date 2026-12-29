@@ -98,7 +98,7 @@ Late twenties to early thirties, about five feet six or seven, slim and graceful
 - Her sister asked her for help once. Mariko was busy becoming Midnight, and told her to ask later.
 - She carries the seeds in a paper packet in her coat. She lays them in a row when she thinks. **That's the rattle.**
 
-**Who she hurts** *(proposed).* By episode one, three of the tower's owners are ruined and one of them is dead, and a guard is crippled at the pier. The harm is real, and the story takes it seriously. Love explains it and doesn't excuse it. The tower's cleaners and clerks got three months' pay and a warning before each owner fell.
+**Who she hurts** *(proposed).* By episode one, three of the tower's owners are ruined and one of them is dead, and a collector loses the use of his writing hand. The harm is real, and the story takes it seriously. Love explains it and doesn't excuse it. The tower's cleaners and clerks got three months' pay and a warning before each owner fell.
 
 **Finishing it** wouldn't bring her sister back.
 

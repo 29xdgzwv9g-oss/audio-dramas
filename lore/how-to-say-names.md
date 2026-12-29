@@ -18,6 +18,7 @@ The part in capitals is the loud one.
 | Hale | HAYL |
 | Cole | KOHL |
 | Reeves | REEVZ |
+| Pell | PEL |
 | Lou | LOO |
 | Tanaka | tah-NAH-kah |
 | Billy | BIL-ee |
@@ -30,6 +31,7 @@ The part in capitals is the loud one.
 | George | JORJ |
 | Wendell | WEN-del |
 | Ito | EE-toh |
+| Kettering | KET-er-ing |
 | Basin | BAY-sin |
 | Peg | PEG |
 | Lowry | LOW-ree (rhymes with now) |

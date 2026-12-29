@@ -3,84 +3,88 @@ episode_id: S01E02
 title: The Fighter Who Won
 ---
 
-## SCENE 1 — THE ICE HOUSE, ROUND SIX
+## SCENE 1 — THE WRONG BODY
 @location: The Ice House
 @cast: Jack, Mariko, Lou Tanaka
 @time: night
 
-AMBIENCE: a big cold room full of people. Bench seats, stamping feet, gloves on ribs, rain on a high tin roof.
+AMBIENCE: a big cold hall full of people. Stamping feet, rain on a high tin roof. By the door, an iron hoop that people walk through. It sings, a thin high note, for nearly every one of them.
 
-SFX: a bell. The crowd leans in.
+NARRATION: That's the gate. It sings if you've got so much as a wire in you. Uptown, they pay to watch two engines hit each other, and nobody's hurt for long. The Ice House is the last ring in the Harbor where that's not allowed. They come down here to the bottom of the docks to see somebody who can bleed.
 
-NARRATION: Friday night they push the ice against the walls, hang a light over a square of canvas, and call it sport. Lou Tanaka is in the blue trunks. He's forty-one years old and he falls down for a living. Thirty-one fights, thirty-one falls. He does it so well you'd want to help him up.
+SFX: a step and a drag, going through the hoop. It doesn't make a sound.
 
-SFX: gloves, quick and light. One slow grunt.
+NARRATION: It's the only door in town that's ever been glad to see me.
 
-NARRATION: The kid across from him is Billy Marsh, twenty, the Hammer of the Harbor, fourteen wins and not a scratch. Everybody knows how this goes. It's the sixth, and Lou goes in the sixth. I watch his knees. They're starting to go.
+SFX: a bell. The crowd leans in. Gloves on ribs. Every time one lands, a board on the wall clacks over to a new number.
+
+NARRATION: The canvas weighs the punches. It goes up on the board, so you can see it's honest. In the blue trunks is Lou Tanaka. He's forty-one, and he falls down for a living. Twenty-six fights, twenty-six falls. He does it so nicely that you'd want to help him up. The kid is Billy Marsh, the Hammer of the Harbor, fourteen wins and not a scratch. It's the sixth, and Lou goes in the sixth. I watch his knees. They're starting to go.
 
 SFX: one glove, a tap. Then a body hits the canvas, flat.
 
-SILENCE: 1500
+SILENCE: 900
 
 NARRATION: It's the wrong body.
 
-SFX: a referee's hand slapping canvas. One. Two. Three. On up to ten, in a dead quiet house. A bell.
+SFX: a referee's hand, slapping canvas. One. Two. On up to ten, in a dead quiet house. The board clacks: one small number.
 
-NARRATION: Four hundred people, and not one of them cheers. Lou Tanaka's standing up all by himself in the middle of the light. I've seen men look less scared in front of a gun. And in the front row, in a red dress, with one black glove on and one black glove off, Mariko puts a cherry in her mouth and looks at me across the ring.
+NARRATION: Four pounds. Four hundred people, and not one of them cheers. Lou's standing up all by himself in the middle of the light, looking scared to death. And in the front row, in a red dress, with one black glove on and one black glove off, Mariko puts a cherry in her mouth, and looks at me across the ring.
 
 ## SCENE 2 — FORTY TO ONE
 @location: The Ice House
 @cast: Jack, Mariko, Mister Crisp
 @time: night
 
-AMBIENCE: the crowd breaking up, benches scraping, low angry talk.
+AMBIENCE: the crowd breaking up. Benches scraping, low angry talk. The gate, singing people out.
 
-MARIKO: You came. I sent you a ticket and a flask, and I still wasn't sure.
+MARIKO: You came. I sent you a ticket and a bottle, and I still wasn't sure.
 
 JACK: It was good whiskey. I got suspicious.
 
 MARIKO: Hold out your hand.
 
-SFX: a slip of paper laid in a palm.
+SFX: a slip of paper, laid in a palm.
 
-JACK: Twenty on Tanaka. At forty to one.
+JACK: Twenty dollars on Tanaka, at forty to one.
 
-MARIKO: I'm rich, Rainer. I intend to be insufferable about it. Do you own a tie?
+MARIKO: I'm rich, Rainer. I intend to be insufferable about it.
 
 JACK: You knew he'd win.
 
-MARIKO: I knew somebody did. At five o'clock the odds on that poor old man twitched. Someone had put down two hundred. Nobody puts two hundred on Lou Tanaka unless they've read the last page.
+MARIKO: I knew that somebody did. At five o'clock the odds on that poor old man twitched. Somebody had put down two hundred. Nobody puts two hundred on Lou Tanaka unless they've read the last page.
 
-SFX: heavy, cheerful footsteps on boards. A crowd making room.
+SFX: heavy, cheerful footsteps. A crowd, making room.
 
-CRISP: My friends! My friends. Sit, stand, please yourselves. What a night. My mother, God rest her, used to say, never trust a quiet kitchen. And here we all are, very quiet. Now, the window's shut. It opens at six in the morning, the same as the ice. Bring me your winning tickets then. I'd so like to meet you.
+CRISP: My friends! What a night. My mother, God rest her, used to say, never trust a quiet kitchen, and here we all are, so quiet. Four pounds! They'll be saying I run a crooked house. Me! The last real thing in town!
 
-NARRATION: That's Mister Crisp. He sells ice, and he sells fights. He's laughing with every part of his face except the part you'd want.
+NARRATION: That's Mister Crisp. He sells ice, and he sells fights. He laughs a lot.
 
-CRISP: And if anyone runs into Lou, tell him I'm not cross. I only want to shake his hand. A man's entitled to know what he paid for. Isn't that so, miss?
+CRISP: Now, the window's shut. It opens at six in the morning, the same as the ice. Bring me your winning tickets then. I'd so like to meet you. And everybody else, come anyway! By six I'll have somebody here to say he's sorry. If you run into Lou, tell him I'm not cross. A man's entitled to know what he paid for. Isn't that so, miss?
 
-MARIKO: I always think so.
+MARIKO: I always think so. Is that a real flower?
 
-CRISP: What a color on you. Good night, good night. Mind the wet.
+SFX: silk, close, and a small dry rattle in a coat pocket. One glove, straightening a buttonhole, patting a lapel. A tiny slip of paper.
 
-SFX: his footsteps going, whistling.
+CRISP: What a color on you! Good night. Mind the wet.
+
+SFX: his footsteps, going. He whistles.
 
 JACK: They'll kill him.
 
-MARIKO: Not before six, I hope. He owes me eight hundred.
+MARIKO: Not before six, I hope. He owes me eight hundred dollars.
 
 ## SCENE 3 — HE BEAT ME TO IT
 @location: Jack's Office
 @cast: Jack, Lou Tanaka
 @time: night
 
-AMBIENCE: rain on glass, radiator knock, the noodle shop's extractor below.
+AMBIENCE: rain on glass. The radiator. The noodle shop's fan below.
 
-SFX: slow heavy feet on stairs, a long way up. A knock, very polite.
+SFX: slow heavy feet on the stairs, a long way up. A knock, very polite.
 
-NARRATION: Eleven o'clock. He's still in the robe, with an overcoat on top of it. He fills the door, and then he apologizes for it.
+NARRATION: Eleven o'clock. He's still in his robe. He fills the door, and then he apologizes for it.
 
-LOU: Mister Rainer? Lou Tanaka. I'm sorry about the hour, see. I'd have telephoned, but I don't know anybody with one.
+LOU: Mister Rainer? Lou Tanaka. I'm sorry about the hour, see. There's a fellow on the fish says, if you're in trouble, there's a man up forty-four stairs that nobody can look up. He made me swear I'd never say where. I'd have telephoned. But there's two men sitting by the telephone on my landing.
 
 JACK: Sit down. You want a drink?
 
@@ -90,330 +94,339 @@ SFX: a chair complains.
 
 JACK: What for?
 
-LOU: That's a fair question.
+LOU: I've wondered.
 
 SFX: whiskey, one glass.
 
-LOU: I was on my way down. I want you to know that. I had my foot set and my chin out. I do it nice. You drop the left hand, you let the knees go, you turn so your face lands on your arm. And I look over, and the boy's on the floor. He beat me to it.
+LOU: I was on my way down. I want you to know that. You drop the left hand, you let the knees go, you turn, so your face lands on your arm. And I look over, and the boy's on the floor. He beat me to it.
 
-JACK: You hit him?
+JACK: Did you hit him?
 
-LOU: I touched him. I've hit doors harder. He looked right at me, and he sat down.
+LOU: I touched him. He looked right at me, and he sat down.
 
-JACK: And Crisp thinks you crossed him.
+JACK: What does the kid say?
 
-LOU: He pays me forty dollars to fall. He thinks somebody paid me more. There's a ticket, see, two hundred on me, and nobody knows whose. He's going to wait at the window at six and find out. If nobody comes, he'll say it was mine, and I was too scared to collect. There's two fellows been at my room already.
+LOU: Mister Crisp sent him home, with a fellow to sit on the door. He says I caught him cold. I guess he has to say so, or he hasn't got a champion.
+
+JACK: So he thinks you crossed him.
+
+LOU: He pays me forty dollars to fall. He thinks somebody paid me more. There's a ticket, two hundred on me, and nobody knows whose. He's going to wait at the window at six and see who comes. If nobody does, he'll say it was mine, and I was too scared.
 
 JACK: Is it yours?
 
 LOU: I never had two hundred dollars at one time in my life. I'd have noticed.
 
-SILENCE: 500
+JACK: There's a tug called the Second Wind. The skipper owes me something. He'd have you across the bay by one, and nobody'd look for you there.
 
-JACK: What do you want from me, Lou?
+LOU: I'm on the fish. Seven till seven.
 
-LOU: I'd like to know why that boy sat down. I've been falling for six years. That's a trade. I'm good at it. If somebody's going to do it better than me, I'd like to know what for.
+JACK: You won't have the hands to do it with.
 
-## SCENE 4 — THE BACK WAY OUT
-@location: Jack's Office
-@cast: Jack, Lou Tanaka
-@time: night
-
-AMBIENCE: the same rain. The extractor below shuts off.
-
-JACK: Here's what you do. There's a tug called the Second Wind. The man who runs her owes me for something. He'll put you ashore on the far side of the bay, and nobody'll look for you there.
-
-LOU: I start at seven. On the fish.
-
-JACK: You won't have hands to do it with.
-
-LOU: I know you mean it kind.
-
-JACK: I don't mean it kind. I mean it's the only thing that works. I can't watch you, Lou. I'm one man, with a bad leg.
-
-LOU: How'd you get it?
-
-JACK: I sat on it wrong.
-
-SFX: Lou laughs, one breath through a broken nose.
-
-LOU: Every Friday I go out the back. They clear the hall first, so nobody'll see me walking all right. Six years. Tonight I went to go out the back, and I thought, well, I'm the winner. The winner goes out the front.
+LOU: I know you mean it kind. Every time, I go out the back, see. They clear the hall first, so nobody'll see me walking all right. Six years. And tonight I thought, well, I'm the winner. The winner goes out the front.
 
 JACK: Did you?
 
 LOU: No, sir. I came here.
 
-NARRATION: I'd like to put him on that boat. It's what I do with people. I find them a boat, and I don't have to know how it came out. He sits there with his hands on his knees, waiting for me to be better than that.
+NARRATION: I'd like to put him on that boat. Then I wouldn't have to know how it came out. He sits there with his hands on his knees, waiting for me to think of something better.
 
-SFX: far below, a street door. Feet. Two men, not hurrying.
+SFX: far below, a street door. Two men, not hurrying.
 
-LOU: That's them. The big one clicks his teeth.
+LOU: That's them. The big one's got bought eyes. You can hear them.
 
-## SCENE 5 — FORTY-FOUR STAIRS
+JACK: I've been expecting two men about a book. These must be yours.
+
+## SCENE 4 — FORTY-FOUR STAIRS
 @location: Jack's Office
 @cast: Jack, Lou Tanaka
 @time: night
 
-AMBIENCE: a stairwell. Rain, distant. Two men climbing. One clicks his teeth.
+AMBIENCE: a stairwell. Rain, a long way off. Two men, climbing. One of them clicks, softly, like a camera, every time he looks at something.
 
 JACK (low): Stay behind the door.
 
 LOU (low): I could go down and talk to them.
 
-JACK (low): You could. Can you count to ten?
+JACK (low): You could. Those are night eyes. They've got to warm up. Can you count to ten?
 
-LOU: I've heard it done.
+LOU: I've heard it done. What happens at ten?
 
-NARRATION: Forty-four stairs. I've been up them drunk, and I've been up them bleeding. The ninth from the top is loose. I reach up to the bulb on the landing. It's hot. I turn it anyway.
+JACK: He can see.
 
-SFX: a light bulb squeaks in its socket. A tick. Dark.
+SFX: a light bulb, squeaking in its socket. A tick. Dark. In the dark, a small electric hum, very low, beginning to climb.
 
-SILENCE: 900
+LOU (whispers): One.
 
-SFX: the feet stop. Teeth click, twice. The feet come on, slower.
+JACK (easy, in the dark): Evening, boys. Mind the ninth stair. It's loose.
 
-JACK (easy, in the dark): Evening, boys. Mind the ninth one. It's loose.
+LOU (whispers): Two. Three.
 
-SILENCE: 1100
-
-SFX: two men, not moving. One of them breathing through his mouth.
+SFX: two men, not moving. One of them breathing through his mouth. The hum, climbing.
 
 JACK: That's it. You're on it.
 
-SFX: a stair tips under a boot, with a crack. A man goes down one whole flight, and lies there and groans.
+SFX: a stair tips, with a crack. A man goes down a whole flight, and lies there, and groans.
 
-SILENCE: 700
+LOU (whispers): Four.
 
-SFX: a step and a drag, coming down to them in no hurry. One stair. Another.
+SFX: a step and a drag, coming down in no hurry. The hum, higher. A knife, opened.
 
-SFX: a knife, opened. A rush in the dark. Cloth tearing. One blow, and something heavy sits down.
+LOU (whispers): Five.
 
-SFX: the other man's feet, going. Down, and down, and the street door.
+SFX: a rush. Cloth, tearing. One blow, and something heavy sits down. The hum runs down to nothing. The other man's feet, going, and the street door.
 
-SFX: the bulb, turned back. A tick.
+LOU (out loud): Six.
 
-NARRATION: The one with the knife is on the third-floor landing, asleep. I've got a cut on the ribs, and my own blood on my last clean shirt. My leg would like a word.
+SFX: the bulb, turned back.
 
-LOU: You got to six.
+NARRATION: They're very good eyes. I've never needed any, I know where my stairs are. He's asleep on the landing. He got my last clean shirt, and an inch or two of what was in it. The other one's halfway to the tram. There's a woman who writes for the radio, and rings me up on Thursdays. She'll want to know what that stair sounded like.
+
+LOU: I only got to six.
 
 JACK: I was rushing.
 
-SFX: a match. One slow breath of smoke.
+SFX: a match. A breath of smoke.
 
-LOU: So do I get the boat?
+JACK: A champion doesn't sit down for nothing, Lou. Somebody got to that kid, and I'd like to bet it's whoever bought the ticket. We're going out the front.
 
-JACK: Forget the boat. Somebody bought that ticket at five o'clock, and somebody sold it to them. Where's your robe been tonight?
+## SCENE 5 — SOMEBODY WHO CAN'T SLEEP
+@location: the Hotel Regent
+@cast: Jack, Mariko, Lou Tanaka, An Old Lady
+@time: late
 
-LOU: On me. Except when I was in the ring.
+AMBIENCE: a warm room high in Midtown. Deep carpet. A bath running, two rooms away. Somebody's band, through a wall.
 
-JACK: Keep it on. We're going out the front.
+NARRATION: She had a car at my curb before I'd got to it. The Regent's front door said good evening, Mister Tanaka, and asked if he'd be wanting supper. He's been standing on the rug ever since with his hat in his hands.
 
-## SCENE 6 — THE GOOD SEATS
-@location: the Harbor streets
-@cast: Jack, Mariko, Lou Tanaka
-@time: night
+LOU: It knew my name.
 
-AMBIENCE: rain on a car roof, close and soft. An engine turning over like a cat. A cork.
-
-NARRATION: There's a long gray car at my curb, with the door open and the heater on. I've never known her to own one twice.
-
-MARIKO: Get in. You're dripping on my winnings. Who's your enormous friend?
-
-LOU: Lou Tanaka, miss. I believe you bet on me.
-
-MARIKO: I did. You were the loveliest thing I ever saw. Champagne?
+MARIKO: You were in the feeds by ten o'clock. Sit down, you'll frighten the lamp. Champagne?
 
 LOU: I'm in training, miss.
 
-SFX: a car door; the rain goes quiet. The car pulls off.
+MARIKO: And you're bleeding. Unbutton that, Rainer, or I'll do it, and I'll enjoy it more than you will.
 
-MARIKO: And you're bleeding. Show me.
+SFX: a glove, laid down. A cork. A sharp breath in.
 
-JACK: It's a scratch.
-
-MARIKO: I didn't ask what it was. Unbutton that, or I'll do it, and I'll enjoy it more than you will.
-
-SILENCE: 600
-
-NARRATION: She does it. One hand, and champagne on a handkerchief. She smells of smoke, and something that grew a long way from here. Lou looks out of the window with great tact.
-
-SFX: a sharp breath in.
+NARRATION: She does it with one hand, with champagne on a handkerchief. She smells of smoke, and of something that grew a long way from here. Lou takes a great interest in the ceiling.
 
 MARIKO (close): You could say something charming.
 
 JACK: You're wasting good champagne.
 
-MARIKO: That was very nearly it. Keep trying. I have a room at the Regent until noon, with a bath the size of a boat. I had meant to be in it by now, reading my ticket aloud.
+MARIKO: That was very nearly it. Hold this. I have to make a call.
 
-JACK: Drop us at the newsstand.
+SFX: a tiny slip of paper, smoothed flat on a marble table. A dial.
 
-MARIKO: Everyone else I know has vices, Rainer. You have errands.
+JACK: That's out of Crisp's pocket.
 
-## SCENE 7 — NICKEL
-@location: Nickel's Newsstand
-@cast: Jack, Mariko, Nickel
-@time: late
+MARIKO: It's the florist's bill. One carnation, a bag of peppermints. Room six, Saint Anne's Hill, every Friday. Hush.
 
-AMBIENCE: foot of the tram hill. Cables humming underground, rain on an awning, a paper bale cut open.
+MARIKO (a country voice, warm, worn out): Is that Saint Anne's Hill? Oh, bless you, dear, I know what time it is. I'm somebody's niece, from up the coast, and the last tram's gone, and I only wanted to know that room six had her peppermints. Is she awake? At this hour? Well, if she's up anyway.
 
-NICKEL: Local detective out past bedtime. Lady in red has no comment. What'll it be?
+SFX: slippers, down a long hall. A receiver, fumbled.
 
-JACK: You took a bet tonight, Nickel. Two hundred on Tanaka, five o'clock.
+OLD LADY (on the telephone, wide awake): Who's that? I haven't got a niece!
 
-NICKEL: Newsstand denies everything.
+MARIKO (the country voice): No, dear. I think I've got the wrong room. But you're up very late.
 
-SFX: a coin on the counter.
-
-NICKEL: Newsstand remembers something.
-
-JACK: What did he look like?
-
-NICKEL: Hat down, collar up. Young, or walked young. Paid in ones and fives, a big soft wad of it. Smelled like a chest cold.
-
-MARIKO: Wintergreen. Liniment.
-
-NICKEL: The lady's nose is worth a nickel.
-
-JACK: You have him sign the stub?
-
-NICKEL: Company rules. Here's what's funny. He couldn't. He got the pencil in his fist, like a baby with a spoon, and he pushed it around, and he made me an X. Look at that. Nearly went through the paper.
-
-SFX: a stub turned over.
-
-NARRATION: It's a big black X, dug in deep. Somebody who never learned his letters.
-
-JACK: Who else has been asking?
-
-NICKEL: Circulation is our business.
-
-SFX: another coin.
-
-NICKEL: Mister Crisp's fellow, at midnight. I told him the same as I told you. I sell to both sides of the street, Jack. That's how you know it's news.
-
-## SCENE 8 — THE ROBE
-@location: The Ice House
-@cast: Jack, Lou Tanaka
-@time: late
-
-AMBIENCE: the ice house, empty. Drip, creak of settling ice, no crowd. A locker room door.
-
-NARRATION: Two in the morning, and the side door isn't locked. There's a row of hooks and one bench. The place smells of wintergreen. So does everybody who ever worked here.
-
-JACK: What's Crisp got you signed to?
-
-LOU: Two years more. It's there on the wall, see, in the frame. He likes them where you can look at them.
-
-SFX: a frame lifted off a nail.
-
-NARRATION: It's a contract, for one man's falls. There's a line at the bottom for his name. And on the line, very neat, there's an X.
+OLD LADY: It's Friday! I've had the fights on, under the pillow. My boy doesn't like it. He's in cold storage, you know. Very respectable. He says they're rough people, and that Crisp who runs it wants locking up!
 
 SILENCE: 800
 
-JACK: You can't write.
+MARIKO (gently): Is he a good son?
 
-LOU: No, sir. I never got round to it.
+OLD LADY: He never stops talking. He gets that from me. Did you hear about that poor old fellow? Four pounds! I laughed till the nurse came.
 
-JACK: You didn't mention that.
+MARIKO (it isn't the country voice any more, and she hasn't noticed): I was there. I'll tell you all about it, shall I? He had blue trunks.
 
-LOU: Nobody asked. It isn't a thing you lead with.
+NARRATION: She's on that telephone for twenty minutes. She does the crowd, and the bell. When she puts it down, she sits and looks at it.
 
-NARRATION: There's something stiff down in the hem of that robe. I can see it from here, now the light's behind him. The pocket's got a hole in it, and it's fallen through.
+LOU: Who was that, miss?
 
-JACK: Give me the robe, Lou.
+MARIKO (her own voice): Somebody who can't sleep. Where are we going, Rainer? You've got your going face on.
 
-SFX: heavy cloth. A seam torn. A slip of paper.
+## SCENE 6 — COMPANY RULES
+@location: Nickel's Newsstand
+@cast: Jack, Mariko, Nickel, Lou Tanaka
+@time: late
 
-JACK: Two hundred dollars. On Tanaka. Forty to one.
+AMBIENCE: the foot of the tram hill. Cables, humming underground. Rain on an awning. A bale of newspapers, cut open.
 
-SILENCE: 1100
+NICKEL: Hammer falls, city stunned. Lady in red, no comment.
 
-LOU: I never saw that before.
+JACK: You took a bet tonight. Two hundred on Tanaka, five o'clock.
 
-JACK: It was in your pocket.
+NICKEL: Newsstand denies everything.
+
+SFX: a coin, on a counter.
+
+NICKEL: Newsstand remembers. Hat down, collar up, sleeves right down over his hands. Young, or walked young. Paid in ones and fives, a big soft wad of it. Smelled like a chest cold.
+
+MARIKO: Wintergreen. It's liniment.
+
+JACK: He signs for it?
+
+NICKEL: Company rules. Ink and paper, so there's no argument. Here's the funny part. He couldn't. He got the pencil in his fist, like a baby with a spoon, and he pushed it around, and he made me an X. Nearly went through the paper. Cheap hand, I figured. Foundry seconds. They'll lift a truck, and they can't do up a button.
+
+SFX: a stub, turned over.
+
+JACK: How much for the stub?
+
+NICKEL: Two dollars. Mister Crisp's fellow was here an hour ago. I told him it was an X, and he never asked to look. He'd heard what he wanted. I sell to both sides of the street, Jack.
+
+NARRATION: Lou's in the back of the car, with the window up. When he came up my stairs tonight, he never looked at the card on the door. He asked me if I was me.
+
+JACK: Lou. Put your name on that window.
+
+SFX: a car window, wound down an inch, and up. A fingertip on wet glass. Two small careful strokes.
+
+LOU (through the glass): I never got round to the rest of it. It isn't a thing you lead with. Mister Crisp's got one of those on his wall.
+
+NARRATION: It's a lovely little X, as neat as a stitch. The one on the stub looks as though it was done with an ax.
+
+MARIKO: Then it isn't his.
+
+JACK: No. And all Crisp's heard is that it was an X.
+
+MARIKO: He could stay in my bath till Tuesday. It'd take him.
+
+JACK: At six Crisp tells four hundred people it was Lou, and then he can't ever take it back. He's got to see those two marks before they do. Side by side, under his own light.
+
+LOU (through the glass): It's my name on it, Mister Rainer. I'll carry it in.
+
+## SCENE 7 — TWO MARKS
+@location: The Ice House
+@cast: Jack, Mariko, Lou Tanaka
+@time: late
+
+AMBIENCE: outside the Ice House. Water under planks. Rain. An engine, turning over quietly.
+
+MARIKO: And if Mister Crisp doesn't care for handwriting?
+
+JACK: If I'm not at the Regent for breakfast, that's why.
+
+MARIKO: I'm never awake for it.
+
+SFX: the rain, on the car roof.
+
+MARIKO: What do you like?
+
+SFX: a car door. The engine, going away along the planks. A step and a drag, and heavy feet. A side door. It swings open by itself.
+
+LOU: It's not locked.
+
+JACK: No. He'd like us to come in.
+
+SFX: inside. Ice creaking. A drip. A chain of bulbs, clicking on, one by one.
+
+NARRATION: There's a row of hooks and a bench, and the place smells of wintergreen. There's a card tacked up over the bench. "Hurt? We'll put it right. Pay when you're better." It's got a little fireplace on it. I've got its cousin at home, in a drawer.
+
+LOU: That's my paper, there. In the frame. Two years more. He likes them up where you can look at them.
+
+SFX: a frame, lifted off a nail. A stub, laid on glass.
+
+JACK: That's never the same man. And it's nobody who fights here, Lou. You couldn't get a hand like that through the gate.
+
+NARRATION: He's standing with the bulb behind him. There's something stiff, right down in the hem of that robe. The pocket's got a hole in it, and it's gone through.
+
+JACK: Lou. Who's been near that robe?
+
+LOU: Nobody. It lives there, on the hook. I'm on the fish till seven.
+
+SFX: a seam, torn. A slip of paper.
+
+JACK: Two hundred dollars. On you.
+
+SILENCE: 900
 
 LOU: I never saw it before, Mister Rainer.
 
-NARRATION: He says it to the floor. I've got a paper with his X on it, and a stub with an X on it, and the ticket out of his own robe. I've closed cases on less. I hate how well it fits.
+JACK: I know you didn't.
 
-SFX: a slow clap, from the dark. Big, cheerful footsteps.
+SFX: from the dark, a slow clap. Big, cheerful footsteps.
 
-## SCENE 9 — NEVER TRUST A QUIET KITCHEN
+## SCENE 8 — NEVER TRUST A QUIET KITCHEN
 @location: The Ice House
 @cast: Jack, Lou Tanaka, Mister Crisp
 @time: late
 
-AMBIENCE: the same room, and four or five men breathing in it.
+AMBIENCE: the same room, with four or five men breathing in it.
 
-CRISP: No, don't get up! Look at you, Mister Rainer, you've done it all for me. I was going to sit at that window till six like a boy at a bakery. May I?
+CRISP: No, don't get up! I sent two men up your stairs, Mister Rainer, and one of them came home on his face. So I thought, why fetch? Leave the door open. He'll bring me the lot. What have we got?
 
-SFX: paper taken.
+JACK: Two marks. That's Lou's, off your wall. That's the one who bought the ticket. They're not the same hand.
 
-CRISP: Oh, Lou. Oh, my friend. I gave you soup.
+SFX: a frame, tilted under a bulb. A long breath through the nose.
 
-LOU: I didn't do it, Mister Crisp.
+CRISP: No more they are. That's very good. My mother, God rest her, would've had you in the police. I'd have gone to my grave thinking it was Lou.
 
-CRISP: My mother, God rest her, had a dog that said the same thing. All over feathers.
+JACK: So it wasn't him.
 
-JACK: Why would he keep the ticket on him? He'd have to be a fool.
+CRISP: Not a bit of it. Whoever it was, I'll find him in my own time. Lou, my friend, I do apologize. And that ticket was in his pocket?
 
-CRISP: He falls down for forty dollars. What would you call it?
+JACK: Somebody put it there.
 
-JACK: Steady work.
+CRISP: I'm sure they did. But look at it from where I'm standing. I've got four hundred people coming at six, and they all saw four pounds go up on that board. They aren't going to look at handwriting. They'll want to see somebody who's sorry. So put it back, would you? I'd like it found on him.
 
-SFX: a knuckle on a heavy wooden door.
+LOU: But I didn't do it, Mister Crisp. You just said.
 
-CRISP: You're a funny man. I like you. Do you know this room? It's never been warm in its life. I've got four hundred people coming at six, and they all think I run a crooked house. So they'll file in for their money, and I'll open this door, and there he'll be. And they'll say, well, Crisp was robbed, poor fellow, but he put it right.
+CRISP: I know, Lou. It's a terrible shame.
 
-JACK: And me?
+SFX: a knuckle, on a heavy wooden door.
 
-CRISP: You? You go home, my friend. Nobody's paid me for you. I'd only ask you to forget it.
+CRISP: That room's never been warm in its life. At six I'll open it, and there he'll be, and they'll say, poor Crisp, he was robbed, but he put it right. You go home, Mister Rainer. The street's just there. Tell anybody you like. There isn't a policeman in town who could find you to write it down.
+
+NARRATION: It is, too. I can feel the rain on my neck. There's one thing I could say to him, and it's got peppermints in it. But there are five men listening. He'd have to make very sure that nobody ever said it twice. I hang on to it.
+
+LOU: You go on, Mister Rainer. You've been very nice.
 
 SILENCE: 900
 
-NARRATION: There are five of them, and the door to the street's open behind me. I can feel the rain on my neck. Ten minutes ago I'd have said he did it.
+JACK: What time do you open?
 
-JACK: I've got a good memory.
+CRISP: Six.
 
-CRISP: What a pity. Four hours, is it? Whatever's still warm at six, we'll talk to.
+JACK: I'll wait with him.
 
-SFX: a step and a drag, going in. Lou's heavy feet, after. A door dragged. It shuts like a safe. A bolt.
+CRISP: Oh, my friend. What a pity.
 
-## SCENE 10 — THE ICE ROOM
+SFX: a step and a drag, going in. Heavy feet, after. A thick door, dragged. It shuts like a safe. A bolt.
+
+## SCENE 9 — THE ICE ROOM
 @location: The Ice Room
 @cast: Jack, Lou Tanaka
 @time: late
 
 AMBIENCE: a dead, close cold. Ice ticking. Breath. Nothing else.
 
-SFX: a shoulder against a thick door. Again. Again.
+SFX: a shoulder, against a thick door. Again.
 
 LOU: Opens inward, see. They thought about it.
 
-NARRATION: No window. One bulb, in a cage. I've got a coat, and a flask with an inch in it, and a lighter that's enjoying itself in somebody else's handbag. My leg quit about an hour ago.
+NARRATION: Anybody else in this town would have something in his ear by now, shouting for help. Last time I got myself locked up, I'd left her a trail. This time I've told her not to expect me for breakfast. But he'd have lain down in ten minutes, on his own.
 
-JACK: Keep moving. Come on. Hit something.
+JACK: Put half of this coat on. Keep moving. Hit something.
 
 SFX: bare fists on a side of ice, slow. They slow down more. They stop.
 
-LOU: You think I did it.
+LOU: You could've gone home.
 
-JACK: I did for a minute.
+JACK: It's raining.
 
-LOU: That's all right. I would.
-
-SFX: a big man sitting down on ice.
+SFX: a big man, sitting down on ice.
 
 JACK: Get up, Lou.
 
-LOU: I'm good at this part. You turn your face so it lands on your arm.
+LOU: I'm good at this part. You turn your face, so it lands on your arm.
 
 JACK: Get up.
 
-LOU: You know, nobody ever counted for me. Not to the end. They get to ten and they turn the lights on. I used to lie there and think, go on. See how high you'd get.
+LOU: You know, nobody ever counted for me. Not to the end. They get to ten, and they turn the lights on. I used to lie there and think, go on. See how high you'd get.
 
-SILENCE: 1500
+SFX: ice, ticking. One breath. It's a long time till the next one.
 
-NARRATION: His eyes are shut. There's frost in his eyebrows. I don't promise people things. I take hold of the front of his coat, and it's like trying to lift a church.
+NARRATION: His eyes are shut. There's frost in his eyebrows. I don't promise people things. I take hold of the front of his robe, and it's like trying to lift a church.
 
 JACK: Eleven. You hear me? Twelve. Thirteen.
 
@@ -421,12 +434,12 @@ SILENCE: 700
 
 JACK: I'll go to a thousand, you old fraud, and I've got a terrible voice. Fourteen.
 
-## SCENE 11 — WHAT TIME DID THEY TAPE YOU?
+## SCENE 10 — WHAT TIME DID THEY TAPE YOU?
 @location: The Ice Room
 @cast: Jack, Lou Tanaka
 @time: late
 
-AMBIENCE: the cold. Two men breathing, close together now. Jack's voice is nearly gone.
+AMBIENCE: the cold. Two men breathing, close together. Jack's voice is nearly gone.
 
 JACK: Six hundred and ten. Six hundred and eleven.
 
@@ -434,179 +447,187 @@ LOU: You skipped some.
 
 JACK: You were asleep. Give me your hands.
 
-SFX: skin rubbed on skin, hard.
+SFX: skin, rubbed on skin, hard.
 
-NARRATION: He's got hands like shovels. There's a stripe around each wrist where the tape was. The tape. I stop rubbing.
+JACK: Say something.
 
-JACK: Lou. What time did they tape you tonight?
+LOU: It's like when they've got you taped. You can't do anything. They have to hold your water for you.
 
-LOU: Eight. I was on the fish till seven. I'm always the last.
+SFX: the rubbing stops.
 
-JACK: When you had the tape on, could you button your shirt?
+JACK: Say that again.
 
-LOU: No, sir. You can't do anything. They have to hold your water for you.
+LOU: When you're taped. You can't button your shirt.
 
 JACK: Could you hold a pencil?
 
-SILENCE: 900
-
 LOU: Not like you'd hold it. I'd have to get it in my fist.
 
-JACK: Show me your X. On the ice. The way you do it.
+NARRATION: I've been looking for a bad hand.
 
-SFX: a fingernail on ice, two small, careful strokes.
+JACK: What time did they tape you tonight?
 
-NARRATION: It's as neat as a stitch. He's been making that mark for forty years, and he's proud of it. The one on the stub was half an inch deep. That wasn't a man who couldn't write. It was a man who couldn't close his hand.
+LOU: Eight. I was on the fish till seven. I'm always the last.
 
-JACK: Who gets taped early?
+JACK: That bet was at five. Who gets taped early?
 
 LOU: Early? Only the boy. He's taped by four. He likes to sit there and be ready.
 
-NARRATION: Billy Marsh. He bet two hundred dollars against himself, and he put the ticket in the pocket of the man he was going to lose to.
+SILENCE: 900
 
-LOU: Why would he want to hurt me? I never did anything to him. I told him he had a nice jab.
+JACK: You said he looked right at you.
 
-JACK: I don't think he was trying to hurt you, Lou.
+LOU: He did. He was saying something. I thought he was nervous.
 
-SFX: a bolt. The heavy door, dragged. Warm air, and rain.
+NARRATION: So Billy Marsh bet two hundred dollars that he'd lose. Then he hung it on a hook, in the pocket of the fellow he was going to lose to.
 
-## SCENE 12 — STILL WARM
+LOU: Why would he want to hurt me? I told him he had a nice jab.
+
+JACK: I don't think that's what it was for, Lou.
+
+SFX: ice, ticking.
+
+JACK: Six hundred and twelve.
+
+## SCENE 11 — STILL WARM
 @location: The Ice House
 @cast: Jack, Mariko, Lou Tanaka, Mister Crisp
 @time: dawn
 
-AMBIENCE: the ice house before dawn. A few men, a stove, rain on tin.
+AMBIENCE: a bolt. A thick door, dragged. Then warm air, a stove, rain on tin, a few men.
 
-CRISP: Good morning! Both of you. Well, I'm amazed. Somebody get them a coffee, it looks better.
+CRISP: Ten to six, my friends! Both of you! Well, I'm amazed.
 
-MARIKO: I came for my eight hundred dollars, and they tell me my horse is in the icebox.
+JACK (hardly any voice): It was Billy.
 
-SFX: a lighter. It misses the first time and catches on the second.
+MARIKO: Do get them a coffee, Mister Crisp. I've telephoned the papers, and they'd like a picture at six. I've been here four minutes, Rainer. I'd ordered eggs for four, and he tells me that two of you are in the icebox.
 
-NARRATION: She's on a bench in her red dress, with my lighter in her hand and her glove off. She looks bored. Her other hand's in her coat pocket, and I can hear it from here, that dry little rattle, going like a sewing machine.
+SFX: a lighter. It misses, and catches.
 
-JACK: You're up early.
+NARRATION: She's on a bench, in the red dress, with my lighter in her hand and her glove off. She looks bored. Her other hand's in her coat pocket, and I can hear those seeds from here. They haven't stopped since the door opened.
 
-MARIKO: You were late for breakfast. I went for a drive. I brought someone.
+JACK: Four?
 
-SFX: young quick feet, and they stop.
+MARIKO: I went for a drive. I kept thinking about that pencil. I'd looked in on the dressing rooms at four, you see, to choose a horse, and there was a boy in there all by himself. All wrapped up, and nobody to talk to. There's a fellow on his front door tonight. He was very sweet about it. He's asleep.
+
+SFX: quick young feet. They stop.
 
 JACK: Hello, Billy.
 
 CRISP: What's my champion doing out of bed?
 
-JACK: He's come to sign his name. You've got a pencil, Crisp. Give it to him. No. Put his tape on him first.
+JACK: He's come to sign his name for you. Put his tape on him first.
 
-SILENCE: 800
+SFX: tape, torn, and wound. A pencil, on wood. It drops. It's picked up in a fist. It digs.
 
-NARRATION: The kid's looking at Lou. He's looking at the frost on him. He's the color of the ice.
+SILENCE: 700
 
-## SCENE 13 — FOURTEEN AND NOTHING
+CRISP: Well, well. There it is.
+
+NARRATION: The kid's looking at the frost on Lou.
+
+## SCENE 12 — FOURTEEN AND NOTHING
 @location: The Ice House
 @cast: Jack, Billy Marsh, Lou Tanaka, Mister Crisp
 @time: dawn
 
 AMBIENCE: the stove. Rain. Nobody moving.
 
-BILLY: It was me. I bought the ticket. I put it in his robe, I didn't know there was a hole, I thought he'd find it Saturday and he could stop. I thought it'd be a present.
+BILLY: It was me. I put it in his robe, I didn't know there was a hole, I thought he'd find it Saturday and he could stop. I thought it'd be a present. I didn't think.
 
 LOU: Son. What for?
 
-BILLY: Because I found the list. In the office. Who gets paid what, to do it. All of them. All fourteen. I never beat anybody. They all just, they were all like you. And I'd been signing autographs.
+BILLY: Because I found the list. In the office. Who gets paid what, to do it. All fourteen. The board says I can hit. Anybody can hit a fellow who's waiting for it! There's a poster of me on the tram, it says the last real thing in town, and it does my voice. And I'd been signing them.
 
 SILENCE: 700
 
-BILLY: I kept saying it to you. In the clinch. Hit me, I said. Please. I wanted one person to do it and mean it, so I'd know. And you patted me on the back.
+BILLY: I was going down anyway. I only wanted you to be the one who did it. I kept saying it to you, in the clinch. Hit me, I said. Please. And you patted me on the back.
 
 LOU: I thought you were nervous.
 
 BILLY: So I sat down. I thought, well, that's mine, at least. Nobody paid me for that one.
 
-CRISP: Isn't that touching. Two hundred of my own money, that I gave him. Put them both back in.
+CRISP: Isn't that touching. Two hundred of my own dollars.
 
-JACK: Wait. You've been selling fights for twenty years, Crisp. When did you last see one?
+SFX: fists, on the front shutters. A lot of people, outside, in the rain.
 
-SILENCE: 600
+JACK: That's four hundred people, and a camera. They think you're a crook. What are you going to show them, two frozen men and a kid?
 
-CRISP: What do you mean?
+CRISP: I'm thinking, my friend. I'm thinking.
 
-JACK: You don't know if he's any good. He doesn't, and neither do you. There's the ring, there's two men in it who never got to find out. Three minutes. Nobody paid.
+JACK: You've been telling them it's the last real thing in town. When did you last see a real one?
 
-CRISP: And what would I be playing for, my friend?
+SFX: one of Crisp's men, shifting his feet. Another.
 
-JACK: Their paper. Both contracts. Against the two hundred. That's eight thousand dollars you wouldn't owe.
+JACK: Open the doors. Give them three minutes. Nobody paid, and there's your board to prove it. Then call off last night, and give everybody their money back. It's a lot cheaper than eight thousand dollars.
 
-CRISP: And the lady's ticket. It's rude to leave a lady out.
+CRISP: And what does it cost me?
 
-## SCENE 14 — THE LADY'S TICKET
+JACK: Their paper. Both of them.
+
+CRISP: Oh, my friend. If the old man's on his feet at the bell, they can have it. He's been in an icebox for three hours.
+
+JACK: No. Not him. Not tonight.
+
+LOU: I'd like to, Mister Rainer. I never got to find out, either.
+
+CRISP (he begins to laugh): And no bets? The lady's ticket, too?
+
+SFX: a clasp. Paper, torn across.
+
+CRISP: Lads! The shutters!
+
+## SCENE 13 — THE ONLY PRESENT
 @location: The Ice House
-@cast: Jack, Mariko, Billy Marsh, Lou Tanaka, Mister Crisp
+@cast: Jack, Billy Marsh, Lou Tanaka
 @time: dawn
 
-AMBIENCE: a light switched on over canvas; its hum. Rain on the roof.
+AMBIENCE: a light, switched on over canvas; its hum. The gate, singing and singing as people push in. Gloves, being laced.
 
-SFX: paper, flicked onto a table.
+JACK (low): Billy. You could pull them. Just for three minutes.
 
-MARIKO: Oh, take it. It was spoiling the line of my bag.
+LOU: It'd go up on the board, Mister Rainer.
 
-CRISP: Then I'll be generous. Thirty-one times that man's gone down for me. If he's on his feet at the bell, I'll call it a win.
+JACK: Then hit him in the arms.
 
-JACK: He's been in an icebox for four hours. He can hardly stand.
+LOU: I'd know. Don't you dare, son. People have been very good to me. They've let me off all my life. You hit me.
 
-LOU: I've been paid for a lot worse than hardly.
-
-SFX: tape torn. Gloves laced.
-
-JACK (low): Billy. You could pull them. Just for three minutes. Nobody'd know.
-
-LOU: I'd know.
-
-SILENCE: 600
-
-LOU: Don't you dare, son. I've had every kind of present there is, except that one. You hit me.
-
-NARRATION: He's right. I was fixing it. I had the best reason in the world, and I was fixing it.
+NARRATION: He's right. I was fixing it.
 
 LOU: Would somebody ring the bell, please?
 
-## SCENE 15 — THREE MINUTES
+## SCENE 14 — THREE MINUTES
 @location: The Ice House
-@cast: Jack, Mariko, Billy Marsh, Lou Tanaka, Mister Crisp
+@cast: Jack, Mariko, Billy Marsh, Lou Tanaka
 @time: dawn
 
-AMBIENCE: the hum of one light. Feet on canvas.
+AMBIENCE: the hum of one light. Feet on canvas. Four hundred people with their arms folded.
 
-SFX: a bell.
-
-SFX: a jab, and it's nothing like last night's. It cracks. Another. A grunt. A combination, four, fast. A big body on canvas. Crisp's laugh, delighted, from the table.
+SFX: a bell. Then a jab, and it's nothing like last night's. It cracks. The board clacks, and clacks, and goes on clacking. Another. A combination, four, fast. A big body on canvas.
 
 JACK: Lou!
 
 LOU (breath): I'm thinking about it.
 
-SFX: a glove on a rope. Feet. Gloves again. Lou lands one, heavy. The boy grunts, surprised, and laughs out loud.
+SFX: a glove, on a rope. Feet. Gloves again. Lou lands one, heavy. The board. The boy grunts, surprised, and laughs out loud.
 
 BILLY: That's it! That's it, come on!
 
-SFX: a terrible punch. The body again, harder.
-
-SILENCE: 1400
+SFX: a terrible punch. The board. The body again, harder. Then only the hum of the light.
 
 MARIKO (very low): Get up, you beautiful old man.
 
-SFX: canvas creaking. One knee. A breath like a saw. Feet.
+SFX: canvas, creaking. One knee. A breath like a saw. Feet. Somewhere in the dark, one man says, "He's up. The old man's up!"
 
-JACK: That's twice! Stay up, Lou!
+JACK: Stay up, Lou!
 
-SFX: gloves, gloves, gloves. A big body on canvas, and up again, sooner. Men's voices now, Crisp's own men, all of them shouting for Lou.
+SFX: gloves, gloves, gloves. He's down, and up again, sooner. The whole house is on its feet now, shouting for Lou. Four hundred people, counting. Ten. Nine. Eight.
 
-JACK: Ten seconds! Stand there, Lou! That's all it is! Just stand there!
+JACK: Just stand there!
 
-SFX: one more punch, the best yet. Two feet slide on canvas, and catch, and hold.
+SFX: one more punch, the best yet. The board gives up, and hangs there, rattling. Two feet slide on canvas, and catch, and hold.
 
 SFX: a bell. It goes on ringing, because whoever's got the rope has forgotten to stop.
-
-SILENCE: 900
 
 LOU (no wind left): Is he any good, Mister Rainer? I can't see out of this one.
 
@@ -616,64 +637,78 @@ LOU: You're the real thing, son. I've been hit by everybody.
 
 SFX: a boy crying, with his gloves on, so there's nothing he can do about it.
 
-## SCENE 16 — A FEW WORDS IN HIS EAR
+## SCENE 15 — A FEW WORDS IN HIS EAR
 @location: The Ice House
 @cast: Jack, Mariko, Lou Tanaka, Mister Crisp
 @time: dawn
 
-AMBIENCE: men breathing. The first carts out in the street. Rain.
+AMBIENCE: the locker room, with the door shut. Through it, a roar that won't stop.
 
-CRISP: Well! Bravo. I was moved. Of course, a wager between friends isn't what you'd call a--
+CRISP: Listen to them! Listen!
 
-SFX: heels. Four steps, and a stop. Cloth. Mariko says something in his ear, too low to hear.
+LOU: You said our paper, Mister Crisp.
 
-SILENCE: 1200
+CRISP: Lou. My friend. I'd have to be out of my mind. I've got a real one! I've got two of them! They'd come from Cloud Heights! Two years more, the pair of you, and I'll put it up to fifty dollars. Lads, stand by that door.
 
-NARRATION: I've never seen a laugh leave a man before. It goes out of him from the top down.
+SFX: big feet. Then heels. Four steps, and a stop.
+
+MARIKO: Mister Crisp. You've lost your flower.
+
+SFX: silk, close. She says something in his ear, too low to hear. It isn't long.
+
+SILENCE: 1100
+
+NARRATION: I never saw a laugh leave a man before. It goes from the top down.
+
+CRISP (quite a small voice): She wouldn't.
+
+MARIKO: She's asked if there are steps.
+
+SILENCE: 600
 
 CRISP: Give them their paper.
 
-SFX: two frames, broken over a knee. Paper torn across, twice.
+SFX: two frames, broken over a knee. Paper, torn across, twice.
 
 LOU: Mister Crisp? Which way's the front?
 
-## SCENE 17 — A GOOD SHOE OTHERWISE
+SFX: a door, opened, and the roar comes in. Slow heavy feet, and quick light ones, all the way down the middle of the house.
+
+NARRATION: They go out the front. The gate hasn't got a word to say about either of them.
+
+## SCENE 16 — A GOOD SHOE OTHERWISE
 @location: Jack's Office
 @cast: Jack, Mariko
 @time: morning
 
-AMBIENCE: gray morning, rain on glass, the noodle shop starting up below.
+AMBIENCE: rain on a car roof, close and soft. An engine, turning over. Outside, the noodle shop, taking its shutters down.
 
-JACK: What did you say to him?
+JACK (still hoarse): What did you say to him?
 
-MARIKO: That his mother's in the home on Saint Anne's Hill. Room nine. That she's in very good health, she listens to the fights on the radio, and she'd love to know what he does.
+MARIKO: That I'd had such a nice talk with his mother. And that she'd love to come and see where he works.
 
-JACK: God rest her.
+JACK: God rest her. You could have told him that before the bell.
 
-MARIKO: It's a good line. He's had years out of it.
+MARIKO: Then who'd have told the boy?
 
-SILENCE: 500
+SILENCE: 600
 
-JACK: You went and found the kid. In the middle of the night.
+JACK: That was eight hundred dollars.
 
-MARIKO: I went to protect my investment.
+MARIKO: It was spoiling the line of my bag.
 
-JACK: You handed over eight hundred dollars.
+JACK: Will you ring her again?
 
-MARIKO: Did I? How careless. I'd had two glasses.
+MARIKO: Who?
 
-JACK: How'd you know it was him?
+JACK: Somebody who can't sleep.
 
-MARIKO: You had wintergreen and a pencil. I had a boy in a dressing room at four o'clock, all dressed up, with nobody to talk to. I know what it looks like when somebody's sold everything about you but the one thing.
+MARIKO: Friday's her night. I'm never in on Fridays. Go to bed, Rainer. You're melting on the leather.
 
-SFX: she stands. Heels. A box set down on the desk.
+SFX: a car door. The engine, going. Then stairs, forty-four of them, a step and a drag, and in no hurry at all.
 
-MARIKO: Don't get up. You can't, anyway.
+NARRATION: Lou's picture's in the paper, with his eyes shut. He was on the fish at seven. The kid was there too, carrying crates, learning to be hit by a haddock. There's a box on my desk. She's been in that car with me since six, so I don't know when she did it. There's one shoe in it, just the left. It's a good shoe.
 
-SFX: the door. Her steps on the stairs, going.
+SFX: a lace, pulled. A step, and a drag, and a stop. Then the new shoe. The drag's still there. It's a good deal quieter.
 
-NARRATION: The papers say Lou Tanaka won on a lucky punch. He was on the fish at seven. The kid was there too, carrying crates, learning how to be hit by a haddock. I open the box. There's one shoe in it. Just the left. It's a good shoe.
-
-SFX: a lace pulled. A shoe on a floor. Uneven steps, the drag we know. A stop. Then the new shoe: step, and step, and step, and it's nearly even.
-
-NARRATION: She's had the heel built up a quarter of an inch. Nobody said a word about my leg. I walk to the window and back. Then I do it again.
+NARRATION: She's had the heel built up a quarter of an inch. I walk to the window and back. Then I do it again.

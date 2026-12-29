@@ -429,6 +429,7 @@ On this show it's always a wet winter, a dry hour is news, and [there isn't a se
 *Sounds like:* tram cables humming underground, a coin on a counter, a paper bale cut open.
 
 **The quiet lounge.** In Midtown, where discretion is what's for sale. By midnight everyone knows that Jack asked.
+*Episode 1:* the brass door says good evening to everybody but Jack. There's one bare patch of floor, round a corner table, because Midnight likes to be heard coming.
 *Sounds like:* ice in a glass, low voices, a soft synth, a door that shuts out the rain.
 
 **The Black Box.** Police headquarters. Jack needs a file, or they've picked him up. Officer Price is the one he asks for. *Not heard yet.* [What it's like inside](#the-black-box).
@@ -451,18 +452,19 @@ On this show it's always a wet winter, a dry hour is news, and [there isn't a se
 ## Season one, so far
 
 **Pickett House** (episode 3). The recovery service's clinic, built over a basin that was filled in long ago. Kindness that keeps the receipt. The girl who got her voice back is real, and so is the corridor of people talking on telephones.
+There's a wire on the parlor, and a dark room of shelves where everybody who ever came to tea is kept on a spool. Under the passage is an old drain, and once a winter, on the nine-foot tide, they unbolt the cover.
 *Sounds like:* a fire in a grate, soft shoes on carpet, murmuring behind doors.
 
-**The dry-stacks warehouse** (episode 1). At the edge of the Stacks, where the maps don't work well.
+**The dry-stacks warehouse** (episode 1). At the edge of the Stacks, where the maps don't work well. Reeves kept a boy and the debt book in it, and he won't use it twice.
 *Sounds like:* tin, a drip, a forklift far away, and too much quiet.
 
 **Pier Nine** (episode 1). A private berth for boats that don't care to be written down. Heard about, and never visited yet.
 *Sounds like:* slapping water, mooring lines, an engine idling.
 
-**The Ice House** (episode 2). In the Lower Docks. By day it makes ice for the fishing boats. On Friday nights they push the blocks back and hang one light over a square of canvas. Behind the ring is **the ice room:** a thick door that opens inward, one bulb in a cage, no window.
-*Sounds like:* a big cold hall, ice creaking, rain on a high tin roof. Inside the ice room, only breath.
+**The Ice House** (episode 2). In the Lower Docks. By day it makes ice for the fishing boats. On Friday nights they push the blocks back and hang one light over a square of canvas. It's the last ring in the Harbor where bought parts aren't allowed. An iron hoop at the door sings if there's a wire in you, and it's never made a sound for Jack. The canvas weighs the punches, and a board clacks up the number. Behind the ring is **the ice room:** a thick door that opens inward, one bulb in a cage, no window.
+*Sounds like:* a big cold hall, the hoop singing, the board clacking, ice creaking, rain on a high tin roof. Inside the ice room, only breath.
 
-**Ada Amberley's house** (episode 3). A narrow lodging house on Tar Lane. Her kitchen is on the ground floor, and the back door sticks. **Wendell's room** is the second floor back, and a pipe carries every word up to it.
+**Ada Amberley's house** (episode 3). A narrow lodging house on Tar Lane. Her kitchen is on the ground floor, and the back door sticks. **Wendell's room** is the second floor back, and a pipe carries every word up to it, and down again. On Tar Lane you can hear other people's late husbands through the walls, on the program that boils the water.
 *Sounds like:* a kettle, a clock, a door knocking in the wind. Upstairs, one clock and the pipe.
 
 **Harbor Radio, Studio One** (episode 4). Padded walls, a red light, a plate for [the seal](the-city.md#light-and-proof), a green hatch in the ceiling, and a flat roof that leaks into a tin pail.

@@ -71,7 +71,7 @@ Anybody's voice can be copied here, well enough to fool a clerk, and most record
 ## What there is, and what there isn't
 *Proposed.*
 
-- **Everywhere, and nobody looks up:** ears. Programs that talk. Doors, elevators, trams and shop signs that read your face. Taxis and trucks with no driver. Delivery drones, and a courier board anyone can book. A face for the evening. Arms, eyes and voices that were made in a factory. Screens on stairwell walls.
+- **Everywhere, and nobody looks up:** ears. Programs that talk, some of them in a late husband's voice. Doors, elevators, trams and shop signs that read your face. Taxis and trucks with no driver. Delivery drones, and a courier board anyone can book. A face for the evening. Arms, eyes and voices that were made in a factory. Screens on stairwell walls.
 - **If you've got money:** all of the same, and you can't see it. In a rich street it's inside the walls. In a poor one it's screwed on the outside, humming and leaking. ◆
 - **Hardly anywhere, and either a wonder or a crime:** a face for good. A voice that would fool somebody's mother, which costs as much as a house. The seal. A car or a man with no name on him. People who live mostly as data, and a face with nobody behind it.
 - **Not on this show:** cars that fly, machines that work out who did it, and anything like a pocket screen. The wider city has ◆ walking robots and ◆ glims (little flying watches). The show has met neither, so ask the creator before one turns up.

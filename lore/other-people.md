@@ -29,11 +29,11 @@ Owns the noodle shop under Jack's office. "Sit. Eat." Worries in the form of ord
 - **Remember:** she kept nineteen years of a radio show on wire until her shop burned. She'd come back at four in the morning to start the broth. Half the street brought her their spools. She has a son who thinks it's a silly program, and puts sugar in things.
 
 ### Ren Hale
-A bicycle runner, nineteen, honest and quick, with the whole city in one ear. "Yes, sir." Free of the debt book now. (Episodes 1 and 4)
+A bicycle runner, nineteen, honest and quick, with the whole city in one ear. "Yes, sir." Free of the debt book now. (Episodes 1 and 4. In a larder in 3)
 
 - **Wants:** to be good at this. He'd carry Jack's messages for nothing, and Jack won't let him.
 - **Talks:** short and careful. Tells you about the job before he tells you how he feels. He says the odd thing he noticed last, as if it doesn't matter, and it's the one that does.
-- **Remember:** he signed for his mother's hospital bed, and she doesn't know. She sings on Sundays and gets the words wrong. He thinks Midnight just gave him a page. He's Jack's bridge to the machines: he listens to them, and he doesn't believe them.
+- **Remember:** he signed for his mother's hospital bed, and she doesn't know. She sings on Sundays and gets the words wrong. He saw Mariko burn his page. Jack hired him the same night, for soup. He's Jack's bridge to the machines: he listens to them, and he doesn't believe them.
 
 ### Mister Ono
 Harbor Radio's old sound man, out of a job now. Hears what made a noise, and what's missing from it. (Episode 4)
@@ -49,57 +49,64 @@ Runs the newsstand at the foot of the tram hill. Talks in headlines, and every a
 - **Talks:** quick, with hard stops. Never a feeling, and never a long sentence.
 
 ### The Broker
-Sells whispers in the quiet lounge. Soft, fussy and formal, with careful hands. (Episode 1)
+Sells whispers in the quiet lounge. Fussy, quick and anxious, and there's a price on everything. (Episode 1)
 
-- **Wants:** to be paid, and to keep the room quiet. "It isn't gossip if there's a price on it."
-- **Talks:** unhurried, like a good shopkeeper. He names what's extra, and never threatens.
-- **Remember:** he's only been in episode 1, though the lounge is one of Jack's regular places. He told Jack how Midnight walks, and about the tower's owners. He's served Midnight for years. In episode 1 he doesn't know that she's the woman beside Jack.
+- **Wants:** to be paid, and to keep the room quiet. "Softly's extra."
+- **Talks:** like a shopkeeper with a full shop. He tells you what it costs before he tells you what it is, and he never threatens.
+- **Remember:** he's only been in episode 1, though the lounge is one of Jack's regular places. He told Jack how Midnight walks, and about the tower's owners. He's served Midnight for years. In episode 1 he doesn't notice that she's the woman beside Jack, and she teases him for it behind his back. Somebody tried to sell him "yesterday afternoon" that week.
 
 ### The Caseworker
 The kind face of Pickett House. Never raises her voice, and remembers everyone's birthday. (Episode 3)
 
 - **Believes:** if we gave you your life back, you owe us the use of it. She thinks all of it is kindness, and she sits up with the patients who can't sleep.
 - **Talks:** gentle and warm, with endearments. She notices what hurts, and asks how a name is spelled. Never a threat, never sarcasm, never the word *money*.
-- **Remember:** she knows Jack's birthday, and nobody knows how. She's offered to mend his leg. *She's season one's one new regular.*
+- **Remember:** she knows Jack's birthday, and nobody knows how. She's offered to mend his leg. She never sleeps, and nobody but Mariko has ever asked. She listens better than anyone in the city, and she knows both their voices. *She's season one's one new regular.*
 
 ## Guests, by episode
 
 ### Cole Reeves
-Collects for the debt book. Tidy and courteous, like a clerk with a form. (Episode 1)
+Collects for the debt book. Tidy, courteous and very sharp, like a clerk with a form. (Episode 1)
 
 - **Believes:** if there's a page, it's allowed.
 - **Talks:** even and businesslike. He names the hour and never the feeling.
-- **Remember:** he lost Ren's page to a fire. He has nothing to do with Pickett House.
+- **Remember:** he lost Ren's page to a fire, and the use of his writing hand under the lid of the box. Mariko could have waited, and didn't. He's written Jack's name in ink. He never saw her real face. He has nothing to do with Pickett House.
 
-### The guard at Pier Nine
-Carried the debt book in its box. Never heard. Mariko crippled his hand. (Episode 1)
+### Mister Pell
+Inspected the debt book for thirty-one years, and never once stopped counting. Retired, bored, with a wet cough. (Episode 1)
 
-- **Remember:** he's alive. The harm was real, and Jack made her hear about it.
+- **Talks:** precise and old-fashioned, and delighted that somebody wants to know. "My dear."
+- **Remember:** he told Mariko how an inspection's done, and she went as his daughter. He's at a hotel up the coast now, with a tea dance and a dashing new name.
 
 ### Lou Tanaka
 A fighter, forty-one, huge and gentle, paid for years to fall down. "No, sir." Free now, and works on the fish. (Episode 2)
 
 - **Talks:** plain, polite and slow. Says "see" in the middle of an explanation, and calls a skill a trade. Never sorry for himself.
-- **Remember:** thirty-one fights and thirty-one falls before the night he won. He can't write, and signs a neat X that he's proud of. He has one bad eye. He could come back in episode 9.
+- **Remember:** twenty-six fights and twenty-six falls before the night he won. He can't write, and signs a neat X that he's proud of. He has one bad eye. He could come back in episode 9.
 
 ### Billy Marsh
 A fighter, twenty, fast and ashamed. Quit, and carries crates beside Lou. (Episode 2)
 
 - **Talks:** three explanations in one breath, then he starts again.
-- **Remember:** all fourteen of his wins were bought, and he hadn't known. Lou says he's the real thing.
+- **Remember:** all fourteen of his wins were bought, and he hadn't known. He bet on Lou, as a present. Lou says he's the real thing.
 
 ### Mister Crisp
 Sells ice, and sells fights. Laughs too much, and quotes his mother, God rest her. She's alive. (Episode 2)
 
 - **Wants:** four hundred people to think he's honest. "It's only crooked if they find out."
 - **Talks:** warm and rolling, then suddenly short. Calls everyone "my friend". Never a plain threat.
-- **Remember:** he's fixed so many fights that he hadn't seen a real one in twenty years. His mother is in room nine of the home on Saint Anne's Hill, and Mariko knows it.
+- **Remember:** he's fixed so many fights that he'd forgotten what a real one sounds like. He gave everybody their money back, and broke his word to Lou five minutes later. He still sells ice.
+
+### Mister Crisp's mother
+Room six, Saint Anne's Hill. Wide awake on a Friday with the fights on under her pillow. (Episode 2)
+
+- **Talks:** quick, loud and nosy. She laughs until the nurse comes.
+- **Remember:** she thinks her son's in cold storage, and that this Crisp person wants locking up. Mariko rings her on Fridays, and denies it.
 
 ### Ada Amberley
 A widow of seventy, brisk and kind, with a pie. Knows the tides by heart. (Episode 3)
 
 - **Talks:** trots along, then stops dead on the word that matters. Feeds people instead of answering. Never pitiful.
-- **Remember:** she lives on Tar Lane and lets out the rooms upstairs. She has always known.
+- **Remember:** she lives on Tar Lane and lets out the rooms upstairs. She has always known. She's a shocking actress.
 
 ### George Amberley
 Ada's husband, two years dead. His warm radio voice still signs off the tides every night. (Episode 3)
@@ -131,9 +138,11 @@ Somebody in a script has already said these people exist. They're the cheapest g
 - **The dispatcher** who tells Jack about Ren, on a bad line. He used to know her. That's all he says. (Episode 1)
 - **Ren's mother,** who sings when she does the washing. He's been asked for Sundays. (Episode 1)
 - **The skipper of the *Second Wind*,** who owes Jack for something. That's [Mack Doyle](major-players.md#mack-doyle-and-the-second-wind). (Episode 2)
-- **Mister Crisp's mother,** who loves the fights. (Episode 2)
+- **Harold and Walter,** Reeves's two big men. Harold carried Jack's empty gun and never asked why he didn't need it. (Episode 1)
 - **The new man who reads the tides,** after George. Forty captains don't like him yet. (Episode 3)
 - **The girl at Pickett House** who got her voice back, and her father. (Episode 3)
+- **The man in felt shoes** from Pickett House, who helped Ada with the dishes and asked if he could come again. (Episode 3)
+- **Mrs. Kettering,** first on the list of forty. She likes to hear about trains. (Episode 3)
 - **Mrs. Aoki's son,** who thinks it's a silly program. (Episode 4)
 - **The big man in the nice suit,** who came to the Anchor Hotel for Gage, and got away with a polka. He never says a word. (Episode 4)
 - **[The Charming Fellow](../story-engine/season-notes/slow-stories.md)** on the telephone, who sold Lionel Gage an hour. Never met, and never named. (Episode 4)
