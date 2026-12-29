@@ -79,7 +79,7 @@ How the book works is on [its own page](the-debt-book.md).
 
 - **Want:** everything in order. A page is a promise somebody made, and they're only the ones who remember it.
 - **How they work:** on paper, in a city that isn't. Midnight can change anything on a wire, so nothing of theirs has ever touched one. They come to the door in pairs, on foot, with an umbrella. They tell you the date you signed, what you were wearing and how it was raining. They take work, silence or a son, and give you a receipt.
-- **[Cole Reeves](other-people.md#cole-reeves)** is a collector. He lost a page in episode 1, and he's had to write the letter explaining it.
+- **[Cole Reeves](other-people.md#cole-reeves)** is a collector. He lost a page in episode 1, and the use of the hand he'd have written the letter with.
 - **Miss Adeline Crewe,** the senior clerk. About sixty, gray gloves, ink on one cuff. She's written every page for twenty-six years. She doesn't know a single face, and she knows everybody.
   - **Talks:** about you, to you, in the past tense, as if she were entering it. Never raises her voice, and never says "sorry".
   - > MISS CREWE: He was surprised. He asked how long he had. He was told until Friday, and he said that was fair.
@@ -316,7 +316,7 @@ Every stairwell in the Stacks elects one, by shouting. They hold the spare keys 
 
 ## Heard, and hardly ever met
 - **The League.** ◆ Illegal car races on the high roads, a few nights a year. On this show it's thunder overhead, and people stopping in the middle of a sentence to listen. The racers have a story of their own elsewhere.
-- **The Assembly.** The city council, in Midtown. Argues all day, and nothing it passes has reached the Stacks yet. When the show needs a politician, that's where to find one.
+- **The Assembly.** The city council, in [the Forum](places.md#the-forum). Argues all day, and nothing it passes has reached the Stacks yet. When the show needs a politician, that's where to find one.
 - **The feeds, and the papers.** The feeds are instant, endless, and mostly written by nobody. The papers are a day late and half right, and people still buy one, because it says the same thing tomorrow. All of them like Captain Saito.
 
 ## Who can't stand whom

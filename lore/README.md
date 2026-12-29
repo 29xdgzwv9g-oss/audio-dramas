@@ -13,8 +13,8 @@ Everything we know about the show's people and their city. Each fact lives on on
 - [Everybody else](other-people.md): Mrs. Aoki, Nickel, the Caseworker, and the guests so far
 
 **The city**
-- [Emerald Harbor](the-city.md): its streets, its classes, its law and its machines
-- [Places](places.md): the parts of the city, the rooms in them, and where to set a scene
+- [Emerald Harbor](the-city.md): how she grew, what machines there are, why the old things are still about, and who's who
+- [Places](places.md): each part of the city, why it looks like that, what it sounds like, what's in it, and where to set a scene
 - [The Mist](the-mist.md)
 - [The debt book](the-debt-book.md), and bell night
 
